@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the side Oval Office in <Picture 1>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the reverse Oval Office in <Picture 3>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the 5-year-old East Asian boy in <Picture 5>, with short black hair, a yellow sweatshirt, and blue denim overalls.
+<Subject 6> is the heavyset older Western man in <Picture 6>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 7> is the plump white steamed pork bun in <Picture 7>.
+<Audio 1> is the voice-timbre reference for <Subject 5> (S1).
+
+summary:
+[reference generation + audio reference] After a three-way standoff, <Subject 5> toddles closer with <Subject 7> to compare <Subject 6>'s hair to grilled corn, leaving <Subject 6> petrified.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1]): fully_preserved.
+<Subject 5> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 6> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 7> ([Shot 1], [Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] An eye-level wide shot in <Subject 1> framing a balanced triangle: beside the back-left Resolute Desk, <Subject 4> shields <Subject 5> with knitted, wary brows glaring right; <Subject 5> hugs <Subject 7> at lower center, gazing up right in wide-eyed innocence; <Subject 6> stands on the right, hands on hips, one brow cocked as he sizes them up. The camera holds a static shot in a charged standoff.
+[Shot 2] At 00:02.100, the camera cuts to a 20-degree high-angle medium shot in <Subject 2> looking down at <Subject 5> at center-left gazing upper right. The camera pushes in steadily. <Subject 5> (S1), whose timbre follows <Audio 1>, chirps in a sweet, innocent, squeaky tone at a fast pace, <d>[Chinese] 叔叔，你头发像烤玉米！</d> Taking three bouncy steps right with quick pattering sneaker footsteps on parquet, he cradles <Subject 7> in his left hand and points eagerly upper right.
+[Shot 3] At 00:04.500, the camera cuts to a 10-degree right-tilted Dutch-angle close-up in <Subject 3> of <Subject 6> at center-right, facing left. The camera shakes slightly. <Subject 6> freezes stone-still with stunned eyes, stiff jaw, and locked brows, then gingerly lifts his right hand to lightly pat his swept-back front blonde hair, hovering cautiously to keep every strand in place.
+
+overall_soundscape:
+Quiet standoff stillness, three bouncy toddler footsteps on parquet, soft denim rustle, faint sleeve lift and hair pat, calm room tone.
+
+non_diegetic_music:
+N/A

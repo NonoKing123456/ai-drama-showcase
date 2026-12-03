@@ -1,0 +1,71 @@
+{
+  "project": "十亿开凶匣_EP01_Ref2VA_音画同出",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "turbo_steps": 4,
+    "standard_steps": 20,
+    "sampler": "res_multistep",
+    "scheduler": "beta"
+  },
+  "scenes": [
+    {
+      "shot": "SCENE01_开篇对峙正反打",
+      "length_frames": 294,
+      "ref_images": [
+        "outputs/planA_keyframes/S01A.png",
+        "outputs/planA_keyframes/S01B.png",
+        "outputs/planA_keyframes/S02A.png",
+        "inputs/prop_forbidden_casket.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav",
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Stylized 2.5D semi-impasto 3D Chinese urban xianxia donghua cinema, 9:16 vertical framing, PBR dark obsidian and gold-embroidered velvet textures, dramatic rainy penthouse auction hall lighting. Identity lock: use <Picture 1> for the overall hall and heroine posture on the right, <Picture 2> for the arrogant young man in a black tailored suit and antique gold watch on the left, <Picture 3> for the solitary heroine's face, cold amber eyes, and white-jade dragon hairpin, and <Picture 4> for the black sandalwood casket sealed with dark-gold talisman strips. Voice lock: the young man speaks with the exact arrogant young male timbre of <Audio 1>; the heroine speaks with the exact cold, low, regal commanding female timbre of <Audio 2>. Keep one unique character per identity with clear 180-degree spatial consistency.\n[Shot 1] (0.0s-2.0s) Wide low-angle establishing shot matching <Picture 1> with a slow steady push-in. Heavy rain streams down towering floor-to-ceiling glass windows as distant cold-blue lightning flickers. On the right stands the heroine in dark crimson gold-embroidered attire, lips gently closed in poised silence, black-gold sheer sleeves and hair trembling slightly. In the center-left on the obsidian pedestal sits the sealed casket from <Picture 4>. As the camera pushes in, the arrogant young man speaks off-screen in <Audio 1>'s smug voice: <d>[Chinese] \"十个亿！这只古匣我林少包了——\"</d>.\n[Shot 2] (2.0s-5.2s) Hard cut to a medium close-up of the young man matching <Picture 2>, subtle handheld breathing, holding steadily on his face for the full line. He raises his left hand to adjust his cuff, flashing his antique gold watch, lifting his brow with mocking disdain as he glances front-right. After a brief 0.3s scoffing breath, he speaks in <Audio 1>'s voice with crisp synchronized jaw and lip motion, emphasizing the stressed words: <d>[Chinese] \"怎么，一个穷酸修复师，也想截胡？\"</d>. After finishing, his lips hold a smug 0.35s smirk.\n[Shot 3] (5.2s-10.2s) Hard cut to a chest-up close-up of the solitary heroine matching <Picture 3>, slow restrained push-in, holding uninterrupted on her face. For the first 0.4s she remains silent as her cold amber eyes glance down-left, then lift calmly toward the front-left. She speaks slowly and authoritatively in <Audio 2>'s icy low commanding female voice with crystal-clear lip-sync, pausing deliberately for 0.5s after the first sentence: <d>[Chinese] \"林少，匣里镇着江城百年前的怨煞。钱可以花，封条一撕，神仙也救不了你。\"</d>. Her expression remains icy and unbothered, settling into silent closed lips for 0.3s.\n[Shot 4] (10.2s-12.25s) Hard cut to a 45-degree overhead close-up of the black sandalwood casket from <Picture 4> on the obsidian pedestal, slow clockwise push-in. Warm spotlight dust drifts in the air as a thin tendril of ominous dark-red black mist slowly seeps from the sealed lid seam.\noverall_soundscape: Clean close-mic dialogue matching <Audio 1> and <Audio 2> with natural vocal breath, steady muffled heavy rain tapping against skyscraper glass, distant low thunder rumble, faint crisp sleeve rustle, and an eerie low-frequency breeze as crimson mist leaks from the casket.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "SCENE02_撕封反噬爆发",
+      "length_frames": 294,
+      "ref_images": [
+        "outputs/planA_keyframes/S03.png",
+        "outputs/planA_keyframes/S04.png",
+        "outputs/planA_keyframes/S05.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Stylized 2.5D semi-impasto 3D Chinese urban xianxia donghua cinema, 9:16 vertical framing, high-impact dark-red and ink-black spiritual energy fluid simulation, crisp filmic motion blur and impact frames. Visual lock: <Picture 1> anchors the close-up hand tearing the casket seal, <Picture 2> anchors the heroine's extreme right-face golden-rune eye close-up, and <Picture 3> anchors the wide explosive backlash in the auction hall. Voice lock: the young man uses the exact timbre of <Audio 1>, shifting sharply from mocking arrogance to raw panicked terror.\n[Shot 1] (0.0s-4.2s) Extreme close-up of the obsidian pedestal and casket matching <Picture 1>, framing strictly on the hands and wooden box. Over 0.0s-2.2s, the young man's left hand wearing the antique gold watch reaches in from the left and violently rips the dark-gold paper talisman seal in half while he scoffs off-screen in <Audio 1>'s cocky voice, pausing 0.3s before barking the final command: <d>[Chinese] \"装神弄鬼吓唬谁呢？给我开！\"</d>. Over 2.2s-4.2s his fingers wrench the heavy black sandalwood lid open; dense ink-black and crimson evil miasma erupts violently upward as the camera trembles.\n[Shot 2] (4.2s-6.8s) Hard cut to an extreme close-up of the heroine's right cheek and eye matching <Picture 2>, dead-steady slow push-in. Top visual priority: her cold amber eye and glowing molten-gold ancient rune sigil inside the pupil remain crystal clear and completely unobstructed at all times. Violent strands of crimson-black mist whip past her pale cheek from left to right; her lips remain gently closed in icy silence as her pupil suddenly contracts and the molten-gold talisman sigil flares brilliantly.\n[Shot 3] (6.8s-12.25s) Hard cut to a dynamic low-angle wide action shot matching <Picture 3> with heavy impact shockwave, brief 0.1s impact flash frame, and controlled camera shake. A colossal roaring dragon-like torrent of ink-black and crimson resentment mist explodes out of the right-side casket toward the left; warm hall lights burst and die while spiderweb cracks race across the massive rain-drenched glass windows behind them. The black-suited young man on the left is violently blasted off his feet, slamming hard onto the marble floor and scrambling backward in terror, screaming desperately in <Audio 1>'s panicked voice with wide-open frantic lip-sync: <d>[Chinese] \"啊——什么鬼东西！滚开！救命啊！\"</d>.\noverall_soundscape: Sharp tearing of thick aged paper seal, heavy wooden casket lid slamming open, sudden pressurized vacuum hush with a single deep tense heartbeat during Shot 2, followed by a massive explosive shockwave blast, cracking skyscraper glass, heavy body thud sliding on marble, and frantic terrified male screams matching <Audio 1>.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "SCENE03_拔簪镇压求饶",
+      "length_frames": 277,
+      "ref_images": [
+        "outputs/planA_keyframes/S06.png",
+        "outputs/planA_keyframes/S07.png",
+        "outputs/planA_keyframes/S08B.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Stylized 2.5D semi-impasto 3D Chinese urban xianxia donghua cinema, 9:16 vertical framing, dramatic high-contrast dark-gold talisman energy clashing against ink-black crimson miasma, 3A inertial camera dynamics with crisp impact frames. Visual lock: <Picture 1> anchors the heroine drawing her white-jade dragon hairpin, <Picture 2> anchors the grand low-angle full-body suppression formation, and <Picture 3> anchors the high-angle close-up of the terrified kneeling young man. Top visual priority: the glowing white-jade dragon hairpin and the heroine's poised face remain sharply visible through all energy effects. Voice lock: the young man speaks in <Audio 1>'s timbre, broken and quivering with abject fear.\n[Shot 1] (0.0s-3.6s) Slight low-angle chest-up beauty close-up of the heroine matching <Picture 1>, slow push-in. Swirling crimson-black miasma halts dead three inches before her face against an invisible golden barrier. Her lips curve into a faint, icy closed-mouth smirk as her slender right hand cleanly draws the glowing white-jade dragon hairpin completely out of her hair; her long jet-black hair unfurls and whips dramatically in a surge of spiritual wind while radiant dark-gold light ignites along the hairpin.\n[Shot 2] (3.6s-7.6s) Hard cut to a monumental low-angle full-body shot matching <Picture 2>, majestic slow pull-out with brief 0.15s impact flash, bloom glow, and subtle shockwave tremor. The heroine's dark crimson gold-embroidered gown and sheer black-gold sleeves billow fiercely in the spiritual storm; she points the blazing white-jade dragon hairpin decisively downward toward the casket. A colossal intricate dark-gold ancient Bagua sword-rune formation erupts and spins rapidly across the air and marble floor, slamming the roaring ink-black crimson miasma relentlessly back down into the casket until the storm collapses into eerie stillness.\n[Shot 3] (7.6s-11.54s) Hard cut to a high-angle downward close-up matching <Picture 3>, pushing slowly down onto the pale, sweat-drenched young man collapsed on his knees among shattered auction paddles and drifting golden embers. Damp disheveled hair clings to his forehead, his eyes wide and trembling as he looks desperately up-right. After a 0.3s ragged gasp, he stammers and begs frantically in <Audio 1>'s trembling broken voice with exact frame-accurate jaw and lip motion, holding continuously on his face: <d>[Chinese] \"大、大师饶命！十亿、二十亿我都给，求您收手！\"</d>.\noverall_soundscape: Pure resonant metallic sword-ringing chime as the jade hairpin is drawn, roaring spiritual gale, thunderous golden formation resonance slamming and sealing the growling black mist back into the box, sudden echoing hall silence with shattered debris clinking, followed by ragged panicked breathing and desperate trembling male begging matching <Audio 1>.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "SCENE04_高跟逼近血印断章",
+      "length_frames": 311,
+      "ref_images": [
+        "outputs/planA_keyframes/S09.png",
+        "outputs/planA_keyframes/S10.png",
+        "inputs/hero_jiangsha_4view_master.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Stylized 2.5D semi-impasto 3D Chinese urban xianxia donghua cinema, 9:16 vertical framing, backlit dark-gold floating embers and cold-blue storm rain through cracked glass. Visual lock: <Picture 1> anchors the strict below-the-knee stiletto walk close-up, <Picture 2> anchors the final backlit low-angle heroine close-up, and <Picture 3> locks ONLY the heroine's facial features, crimson gold-embroidered outfit, and white-jade dragon hairpin. Voice lock: the heroine speaks strictly in the icy, low, commanding regal female voice of <Audio 1>, with crisp articulation and heavy dramatic pauses.\n[Shot 1] (0.0s-3.8s) Ground-level low-angle tracking close-up matching <Picture 1>, framing strictly below the knees with clear 45-degree staggered stride. The heroine's dark-crimson gold-embroidered high-slit velvet skirt sways smoothly as her sleek 10cm black-gold stiletto heels step unhurriedly from right toward front-left across shattered auction cards and ash; each heel strike sends a faint dark-gold spiritual ripple across the dark marble. After 0.4s of crisp footsteps, her voice speaks off-screen in <Audio 1>'s cold scornful tone: <d>[Chinese] \"林家的臭钱，我一分不要。\"</d>.\n[Shot 2] (3.8s-11.2s) Hard cut to a slight low-angle chest-up hero close-up matching <Picture 2>, slow ominous push-in, holding uninterrupted on her face for the entire speech. Floating dark-gold embers and cold-blue storm backlight halo her flowing jet-black hair. From 3.8s to 4.35s she stares coldly down into the lens in heavy silence while her slender fingers slowly twirl the glowing white-jade dragon hairpin before her chest. From 4.35s to 11.2s she delivers her chilling ultimatum in <Audio 1>'s deep, slow, regal commanding voice with razor-sharp lip-sync, deliberately pausing 0.7s while stopping the hairpin spin after the first clause, then dropping her pitch colder and pausing 0.45s before landing the final stressed words: <d>[Chinese] \"我要的，是你们林家十年前——从谢家老宅偷走的……那半块，血印。\"</d>.\n[Shot 3] (11.2s-12.96s) Immediately as her final syllable lands, lethal golden light flashes in her cold amber eyes; her expression freezes in absolute dominance as she flicks the white-jade dragon hairpin smoothly across the frame, unleashing a blinding razor-sharp dark-gold sword arc that slashes cleanly across the camera lens in a brilliant flash.\noverall_soundscape: Crisp rhythmic stiletto heels clicking across marble and scattered card fragments, faint mystical golden chime ripples, icy commanding female voice matching <Audio 1> with clear breath pauses, low resonant spiritual hum, culminating at 11.3s in a sharp, lethal metallic sword-slash whoosh cutting cleanly through the air.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

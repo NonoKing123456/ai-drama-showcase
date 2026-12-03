@@ -1,0 +1,27 @@
+{
+  "seg_id": "EP01_G14",
+  "summary": "In the sunlit wooden corridor, <Subject 1>'s smile freezes and her hand clenches beneath her sleeve as <Subject 2> locks onto her cuff.",
+  "env_details": {
+    "CORR": "dark wooden corridor planks, right-side carved lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR_180": "reverse corridor archway, left-side carved lattice windows, tall vermilion pillars, warm golden side light"
+  },
+  "line_tones": {
+    "L1": "cold, slow, commanding"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A slightly high-angle medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter left, framed between the left vermilion pillar and right lattice windows.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 1>'s gentle smile visibly stiffens and her pupils tighten. Her lowered left fingers clench abruptly inside her pale wide sleeve. Then she lowers her lashes with a composed face as a faint dry matte vermilion seal-paste smudge peeks at her left sleeve hem."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a slightly low-angle close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, rim-lit from the left windows.",
+      "camera": "The camera tilts down slowly.",
+      "beats": "<Subject 2>'s cold pale gaze shifts steadily downward, locking sharply toward lower frame right. {{L1}} His lips move slightly with cold restraint, jawline taut and expressionless."
+    }
+  ],
+  "soundscape": "Quiet wooden corridor ambience with a subtle silk sleeve rustle and still indoor air.",
+  "upstream_flags": []
+}

@@ -1,0 +1,33 @@
+{
+  "seg_id": "EP01_G04",
+  "summary": "On the jade stairway, <Subject 1> coldly sends <Subject 2> to the accounting hall; clutching <Subject 5> and <Subject 6>, she darts off while he follows behind.",
+  "env_details": {
+    "WSTEPS_180": "elevated pale jade steps, carved white balustrades, drifting mountain mist, crisp morning sunlight",
+    "WSTEPS_0": "pale jade stone stairway, carved jade gate corner, side corridor archway, drifting mist, bright morning sunbeams"
+  },
+  "line_tones": {
+    "L1": "cold, deliberate, commanding"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A low-angle medium close-up in <Subject 3> of <Subject 1> on the high steps, facing three-quarter left.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 1> drops his fingertips beside his sleeve, locking his icy gaze downward toward frame left. {{L1}} As his command lands, he lowers his chin slightly, holding a cold, unyielding stance."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a high-angle medium shot in <Subject 4> of <Subject 2> half-risen on the steps at frame left, facing three-quarter right.",
+      "camera": "The camera tracks alongside <Subject 2> to the right.",
+      "beats": "Already half-risen, <Subject 2> flashes a forced flattering smile while hugging <Subject 5> and folded <Subject 6> tight to her chest. Immediately pivoting, she bolts briskly toward the corridor entrance at frame right."
+    },
+    {
+      "shot_index": 3,
+      "framing": "a low-angle medium long shot in <Subject 3> of <Subject 1> on the upper steps, hands clasped behind his back, facing three-quarter left.",
+      "camera": "The camera pushes in.",
+      "beats": "Watching the side corridor at frame left, <Subject 1> narrows his icy eyes in cool suspicion, then steps down the stone stairs in crisp, deliberate strides."
+    }
+  ],
+  "soundscape": "Crisp morning mountain stairway ambience with a mountain breeze, brisk boot steps scuffing and pattering across jade stone, rustling robes and paper, and steady footsteps following behind.",
+  "upstream_flags": []
+}

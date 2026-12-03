@@ -1,0 +1,12 @@
+{
+  "seg_id": "EP01_G17",
+  "length_frames": 124,
+  "shot_count": 2,
+  "total_words": 407,
+  "detail_words": 180,
+  "ref_image_count": 5,
+  "prompt_sha256": "bd7b4fddb55b3e59",
+  "status": "PASS",
+  "errors": [],
+  "warnings": []
+}

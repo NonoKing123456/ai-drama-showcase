@@ -1,0 +1,62 @@
+{
+  "project": "十亿开凶匣_EP01_Ref2VA_v4红果快节奏短剧版",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "pacing_spec": "RedFruit / SunWukong short-drama standard: 4.5-5.2 chars/s brisk speech, 0.1s instant entry, tight 3.0s-5.8s frames, zero slow theatrical drag",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "S01B_v4快节奏挑衅",
+      "length_frames": 73,
+      "ref_images": [
+        "outputs/planA_keyframes/S01B.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken short-drama shot strictly matching <Picture 1> in composition, dark rainy penthouse lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Brisk, high-energy Chinese short-drama pacing. Medium close-up on the left of the arrogant young man in a black tailored suit, tight energetic camera with slight subtle forward pressure. Voice lock: crisp, fast, mocking young male voice matching <Audio 1> at brisk 4.8 characters per second with sharp intonation and zero sluggish pauses. Immediately at 0.1s he flicks his left cuff to flash his antique gold watch, eyebrow snapping up with arrogant disdain as he shoots a mocking glance front-right and delivers his line fast and punchy with razor-sharp lip-sync: <d>[Chinese] \"怎么，一个穷酸修复师，也想截胡？\"</d>. At 2.8s his lips snap into a cocky smirk.\noverall_soundscape: Crisp fast-paced arrogant male voice matching <Audio 1>, brisk cuff rustle, subtle muffled storm rain outside glass.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S02A_v4快节奏冷警告",
+      "length_frames": 73,
+      "ref_images": [
+        "outputs/planA_keyframes/S02A.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken short-drama shot strictly matching <Picture 1> in composition, dark rainy penthouse lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Brisk, punchy Chinese short-drama pacing with zero slow drag. Chest-up close-up of the solitary heroine in dark crimson gold-embroidered velvet attire, crisp steady micro push-in with clean matte-porcelain skin lighting. Voice lock: icy, sharp, commanding low female voice matching <Audio 1> delivered at a crisp brisk 4.8 characters per second — decisive, biting, and authoritative with zero slow lingering pauses. Immediately at 0.12s her cold amber eyes snap cleanly up toward the front-left and she fires off her warning briskly with crisp synchronized lip motion: <d>[Chinese] \"林少，匣里镇着江城百年前的怨煞！\"</d>. At 2.85s her lips close sharply in cold dominance as her jade hairpin tassels sway faintly.\noverall_soundscape: Crisp fast-paced icy commanding female voice strictly matching <Audio 1>, faint muffled rain on glass.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S08B_v4快节奏崩溃求饶",
+      "length_frames": 90,
+      "ref_images": [
+        "outputs/planA_keyframes/S08B.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken short-drama shot strictly matching <Picture 1> in composition, moody dark-blue and ember lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Urgent high-intensity short-drama pacing. High-angle close-up pushing briskly downward onto the terrified young man collapsed on his knees, damp disheveled hair clinging to his pale sweat-drenched forehead, bloodshot eyes wide in raw mortal terror staring desperately up-right. Voice lock: strictly matching <Audio 1>'s frantic, cracking, terrified sobbing male voice delivered at rapid breathless panicked speed (5.2 characters per second), voice shaking and breaking with sheer dread and zero calmness. Immediately at 0.1s he gasps sharply in panic and blurts out his desperate stammering plea rapidly with urgent synchronized lip and jaw motion: <d>[Chinese] \"大、大师饶命！十亿、二十亿我都给，求您收手！\"</d>. At 3.55s he shudders violently with ragged panicked breath.\noverall_soundscape: Frantic fast-paced terrified cracking male voice strictly matching <Audio 1>, sharp panicked gasp, shaky breath, faint muffled rain.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S10_v4快节奏血印绝杀",
+      "length_frames": 141,
+      "ref_images": [
+        "outputs/planA_keyframes/S10.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken short-drama climax shot strictly matching <Picture 1> in composition, backlit dark-gold ember rim lighting, cold stormy glass, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. High-tension brisk Chinese short-drama climax pacing with crisp decisive push-in and zero color distortion. Slight low-angle chest-up close-up of the solitary heroine holding her glowing white-jade dragon hairpin. Voice lock: icy, commanding, razor-sharp low female voice matching <Audio 1>, delivered briskly and forcefully at 4.8 characters per second with tight momentum. Immediately at 0.15s she locks her cold amber gaze onto the lens and speaks swiftly and ruthlessly with exact synchronized lip motion, inserting only ONE sharp 0.35s tension pause right before the final four words to punch the cliffhanger home: <d>[Chinese] \"我要的，是你们林家十年前从谢家老宅偷走的——那半块，血印！\"</d>. Immediately at 4.9s as the final syllable lands, golden fierceness flashes in her eyes and she swiftly flicks the white-jade dragon hairpin across the foreground, sweeping a crisp, controlled dark-gold blade arc cleanly across the lens.\noverall_soundscape: Crisp fast-paced commanding icy female voice strictly matching <Audio 1>, subtle low spiritual hum, culminating at 4.95s in a sharp, lethal metallic sword-slash whoosh cutting through the air.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

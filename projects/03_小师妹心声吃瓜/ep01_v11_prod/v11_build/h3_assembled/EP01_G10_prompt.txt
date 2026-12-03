@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the gentle senior female disciple, as shown in <Picture 4>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden planks, lattice windows, vermilion pillars.
+<Subject 4> is the side-angle wooden palace corridor environment shown in <Picture 2>, featuring long wooden planks, lattice windows, vermilion pillars.
+<Subject 5> is the oil paper sheet with a plump roast duck sketch and bold red "300" stamp, as shown in <Picture 5>.
+<Subject 6> is the worn blue-cloth bound sect ledger, as shown in <Picture 6>.
+<Subject 7> is the vermilion lacquer spirit-stone box, as shown in <Picture 7>.
+
+summary:
+[reference generation] <Subject 1> kneels clutching <Subject 6> and <Subject 5>, then glances ruefully at <Subject 2> holding <Subject 7>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Subject 7> (appears in [Shot 2]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A high-angle medium shot in <Subject 3> of <Subject 1> kneeling centered facing three-quarter left, clutching <Subject 6> and flat <Subject 5> with its dry square vermilion stamp mark against her chest. The camera pulls out steadily. Quiet and guarded, her bright eyes glance down protectively. Her head dips in a meek crouch.
+[Shot 2] At 00:02.083, the camera cuts to an eye-level medium two-shot in <Subject 4> with corridor entrance at frame left, inner palace exit at frame right, and <Subject 1> kneeling center facing right. The camera pans right steadily. <Subject 1> darts a timid, rueful glance rightward. Following her gaze, <Subject 1> shifts to left foreground; <Subject 2> stands at right mid-background, left arm relaxed, right hand holding <Subject 7> steady, keeping a quiet, composed expression with a still, unmoving mouth and mild modest smile.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a soft rustle of oil paper, cloth ledger edges, and silk sleeves against wooden floorboards.
+
+non_diegetic_music:
+N/A

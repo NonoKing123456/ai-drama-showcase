@@ -1,0 +1,34 @@
+{
+  "seg_id": "EP01_G22",
+  "summary": "In the golden sunlit corridor, <Subject 1> rubs her hands in mischievous glee while <Subject 2> strides rightward, catches mid-step at her vow, and hides a telltale ear blush.",
+  "env_details": {
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light",
+    "CORR_90": "side-angle wooden corridor, receding vermilion pillars, carved side windows, slanted golden sunset light"
+  },
+  "line_tones": {
+    "L1": "mischievous, gleeful, scheming",
+    "L2": "eager, playful, thrilled"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium close-up in <Subject 3> of <Subject 1> centered chest-up, facing three-quarter right, both empty hands raised near her chest.",
+      "camera": "The camera pedestals up briskly.",
+      "beats": "<Subject 1>'s shoulders jolt at the threat before her eyes snap wide with gleeful mischief. Holding back a grin, she rubs her palms together briskly near her chest. {{L1}} Her bright fox eyes lock eagerly toward frame right down the corridor."
+    },
+    {
+      "shot_index": 2,
+      "framing": "an eye-level wide shot in <Subject 4> of <Subject 2> from behind, striding rightward toward the inner palace exit at frame right with hands clasped behind his back.",
+      "camera": "The camera holds a static shot.",
+      "beats": "Golden sunset rays slice across <Subject 2>'s cold pale robe and cast a long shadow down the planks. {{L2}} Mid-stride, his stepping foot catches sharply for a half-beat and his wide sleeves snap taut before his tense shoulders square and he marches onward."
+    },
+    {
+      "shot_index": 3,
+      "framing": "an eye-level extreme close-up in <Subject 4> tight on <Subject 2>'s neck, silver temple hair, pale ear, and crisp jawline facing right.",
+      "camera": "The camera pushes in crisply.",
+      "beats": "Warm sunset light gilds his silver strands and crisp white collar as he marches on. Loose silver strands sweep aside in his stride, uncovering his pale ear tip as a telltale faint pink blush spreads across it against his rigidly set jawline."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a brisk rub of palms, crisp footsteps hitching abruptly on wooden planks, and a sharp silk sleeve swish.",
+  "upstream_flags": []
+}

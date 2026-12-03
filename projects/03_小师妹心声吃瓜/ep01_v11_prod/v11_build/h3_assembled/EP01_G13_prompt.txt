@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the gentle senior female disciple, as shown in <Picture 4>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 3> is the side-angle wooden palace corridor environment shown in <Picture 1>, featuring dark wooden floorboards, carved lattice windows, tall vermilion pillars, warm golden sunbeams.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring carved left lattice windows, dark wooden planks, vermilion right pillars, warm golden sidelight.
+<Subject 5> is the dark matte cold iron token with fine ash and a dry square vermilion stamp mark, as shown in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] In the wooden corridor, <Subject 1> inspects ash on <Subject 5> up close, then straightens to confront <Subject 2> with the warm token.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1], [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level macro extreme close-up in <Subject 3> of <Subject 1>'s pale fingers holding <Subject 5> centered and angled right against the blurred corridor spanning left to right. The camera pushes in slowly. Lifting <Subject 5> into golden sunlight, <Subject 1> rubs his thumb firmly across the matte dark iron, dusting his fingertip with fine grey ash beside the dry square vermilion stamp mark. His fingers pause over the warm metal in crisp sidelight.
+[Shot 2] At 00:02.250, the camera cuts to a low-angle over-the-shoulder medium shot in <Subject 4>, looking past the blurred pale-pink silk shoulder and rear hair silhouette of <Subject 2> facing away at frame right foreground toward <Subject 1> at center-left facing three-quarter right. The camera tilts up steadily. Straightening to his full height, <Subject 1> turns his wrist to extend <Subject 5> level toward frame right, displaying its ash and dry square vermilion stamp mark before <Subject 2>. His cold pale gaze locks onto her with slight lip movement. <Subject 1> (S1), a man in his late twenties with a deep, cool, low-pitched voice whose timbre follows <Audio 1>, says in a cold, stern, incisive tone at a natural pace, <d>[Chinese] 寒铁牌向来冰寒。何以温热带灰？</d> He holds <Subject 5> steady at chest height in golden sidelight.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a faint gritty rub of fingertip across ash-dusted iron and a crisp rustle of silk sleeves.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the heavyset older Western man in <Picture 2>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 3> is the Presidential Order stamped "YES" with its wood-and-brass stamp in <Picture 3>.
+<Subject 4> is the half-bitten steamed pork bun exposing pork-scallion filling in <Picture 4>.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] Standing by the side table beside <Subject 4>, <Subject 2> slams the stamp onto <Subject 3>, reveals crimson "YES", and brandishes <Subject 3> playfully.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] A 15-degree low-angle medium close-up in <Subject 1>: <Subject 2> stands at the carved side table at center-right, facing three-quarter left, with half-bitten <Subject 4> resting on the tabletop beside <Subject 3>. The camera pedestals down briskly with small amplitude. Hoisting the wood-and-brass stamp of <Subject 3> high with a solemn glare, <Subject 2> slams it onto the paper with a heavy wooden thud and sharp air whoosh, his suit jacket flaring, red tie swinging, and golden hair lifting through sunlit dust motes.
+[Shot 2] At 00:02.200, the camera cuts to a 90-degree top-down extreme close-up over sunlit dark carved wood: <Subject 3> centered tightly. The camera holds a static shot. <Subject 2>'s right hand lifts the stamp crisply out of frame, revealing bold crimson letters reading "YES" centered on the cream Presidential Order.
+[Shot 3] At 00:04.300, the camera cuts to a 10-degree low-angle medium close-up in <Subject 1>: <Subject 2> steps half a pace left from the side table with a firm shoe step, thrusting <Subject 3> toward the left edge. The camera pushes in steadily. First, his brows drop in mock stern authority; then his eyes glint warmly and one brow arches playfully as he slaps <Subject 3> back onto the right table with a crisp paper slap and wood thump. <Subject 2> (S1), whose timbre follows <Audio 1>, delivers in a booming voice with stern weight lifting into playful teasing at a steady pace, <d>[Chinese] 你被解雇——保洁岗！</d>
+
+overall_soundscape:
+Sharp air whoosh, heavy wooden stamp thud, crisp paper lift, firm shoe step, crisp paper slap and wood thump, calm room tone.
+
+non_diegetic_music:
+N/A

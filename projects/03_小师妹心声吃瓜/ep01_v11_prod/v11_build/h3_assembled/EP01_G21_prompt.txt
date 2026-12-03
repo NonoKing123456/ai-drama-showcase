@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the young female disciple, as shown in <Picture 4>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 3> is the side-angle wooden palace corridor environment shown in <Picture 1>, featuring dark wooden corridor planks, carved side lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 4> is the wooden palace corridor environment shown in <Picture 2>, featuring dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 5> is the worn blue-cloth bound sect ledger, as shown in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] In the sunlit wooden corridor, <Subject 1> whips around to freeze <Subject 2> mid-glare, then delivers an icy warning before sweeping away.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level medium two-shot in <Subject 3>, corridor entrance at frame left and inner palace exit at frame right: <Subject 2> stands left clutching <Subject 5> facing right, while <Subject 1> pauses right turning three-quarter left. The camera arcs left steadily. <Subject 2> glares at <Subject 1>'s back with puffed cheeks, clutching <Subject 5>. Instantly, <Subject 1> whips half-left with jaw set rigid, locking a cold gaze onto <Subject 2> as <Subject 2> freezes wide-eyed.
+[Shot 2] At 00:02.542, the camera cuts to a low-angle close-up in <Subject 4> of <Subject 1> centered, facing front. The camera pushes in crisply. <Subject 1> narrows his eyes coldly downward as warm golden rim light traces his sharp jaw. <Subject 1> (S1), a man in his late twenties with a deep, cool, low-pitched voice whose timbre follows <Audio 1>, says in a sharp, cutting, stern tone at a brisk pace, <d>[Chinese] 入夜敢越屏风近软榻半步——腿打断。</d> Delivering the warning crisply, his gaze sharpens on the final word before he lowers his eyes, pivots decisively away, and sweeps his sleeve across the frame edge.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a brisk whip of silk sleeves, a faint stifled catch of breath, and a crisp final sleeve sweep.
+
+non_diegetic_music:
+N/A

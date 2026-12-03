@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the heavyset older Western man in <Picture 3>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the gold-trimmed black metal card reading "100" in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 4> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 3> thrusts <Subject 5> at <Subject 4>, who flicks it back, leaving <Subject 3> starry-eyed.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Subject 5> ([Shot 1], [Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] A 10-degree low-angle medium close-up in <Subject 1>: <Subject 3> stands right facing left. The camera trucks left. <Subject 3> (S1), whose timbre follows <Audio 1>, declares in a grand, domineering tone steadily, <d>[Chinese] 这卡归你，别干了！</d> Stepping left with a firm leather footstep, he snaps his wrist cleanly with a brisk wool sleeve swish to extend <Subject 5> left, chin raised high with smug arched brows.
+[Shot 2] At 00:02.200, the camera cuts to an eye-level close-up in <Subject 2> of <Subject 4> left, facing right. The camera holds static. <Subject 4> (S2), whose timbre follows <Audio 2>, replies briskly in an impatient, dismissive tone, <d>[Chinese] 我有社保，别挡道。</d> Eyes lowered, brows flat, she pinches <Subject 5> from right between two fingers, snaps it crisply back out of frame right with a sharp metallic flick off her rubber gloves, and turns left with a dismissive side-glance.
+[Shot 3] At 00:04.100, the camera cuts to an eye-level close-up in <Subject 1> of <Subject 3> at center-right, facing left, warm golden sunset rim light outlining his hair and dark navy shoulders. The camera pulls out slowly. Fresh from the flicked card, <Subject 3> stops dead in place, both hands stiffening slightly before hanging loosely at his sides, his chest pausing in a slow caught breath as his jaw slackens gently and his eyes widen and shine, locked left.
+
+overall_soundscape:
+Brisk wool sleeve swish, sharp metallic card flick off rubber gloves, leather step on parquet wood, quiet breath, calm room tone.
+
+non_diegetic_music:
+N/A

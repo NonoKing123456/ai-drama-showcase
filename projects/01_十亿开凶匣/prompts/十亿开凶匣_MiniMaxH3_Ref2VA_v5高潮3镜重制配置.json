@@ -1,0 +1,48 @@
+{
+  "project": "十亿开凶匣_EP01_v5.2_高潮3镜顶流国漫重制版",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "pacing_spec": "High-impact 3-shot sakuga climax replacement (M06_new + M07A + M07B = 185 frames, ~9min/round on RTX 4090 at 20 steps simple)",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "M06_新_疾冲拔簪化剑",
+      "length_frames": 56,
+      "cut_sec": 1.4,
+      "ref_images": [
+        "inputs/v5_keyframes/M06_new.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken ultra-kinetic anime battle cut strictly matching <Picture 1> in extreme 40-degree Dutch tilt composition, stormy dark lighting, shattered flying glass, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Blistering high-speed action pacing with intense kinetic motion blur and dynamic camera surge. Immediately at 0.05s the crimson-gowned heroine lunges explosively forward toward the camera at flash-step speed through swirling crimson-black wind, her dark crimson high-slit dress and unleashed jet-black hair whipping furiously backward while golden lightning trails blaze from her cold amber eyes; in one fluid blistering arc her right hand whips the white-jade dragon hairpin forward as its blazing molten-gold lightning blade slashes diagonally across the lower foreground, shattering glass dust and fiery golden sparks spraying right past the lens.\noverall_soundscape: Deep tense shockwave whoosh, blistering golden lightning crackle, razor-sharp crystalline sword-unsheathing metallic ring, roaring storm wind and glass shards zipping past.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M07A_贴脸鱼眼斩龙头",
+      "length_frames": 56,
+      "cut_sec": 2.0,
+      "ref_images": [
+        "inputs/v5_keyframes/M07A.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken extreme 18mm fisheye low-angle 40-degree Dutch-tilt battle clash strictly matching <Picture 1> in composition, blazing gold versus ink-black high-contrast lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, crisp impact frames and heavy kinetic camera shake. Maximum violence and weight from frame one: as the colossal roaring ink-black dragon head lunges downward toward the terrified black-suited young man cowering in the lower-right corner, the crimson-gowned heroine slides powerfully across the shattered wet marble floor in center foreground and whips her hand decisively across, driving the colossal blazing molten-gold white-jade dragon spirit sword horizontally with devastating force straight across the dragon's open fanged jaws! At 0.6s the point of impact detonates in a blinding golden shockwave ring, spraying torn black-crimson dragon scales, molten golden lightning sparks, and shattered glass as the massive dragon head is violently blasted backward and upward off balance.\noverall_soundscape: Deafening metallic dragon-sword slash impact, thunderous golden lightning detonation shockwave, ferocious agonizing dragon roar blasted backward, flying shattered glass and sizzling sparks.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M07B_虫眼踏地压阵封匣",
+      "length_frames": 73,
+      "cut_sec": 2.2,
+      "ref_images": [
+        "inputs/v5_keyframes/M07B.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken extreme worm's-eye low-angle climax finisher strictly matching <Picture 1> in composition, blazing molten-gold heavenly array lighting, flying shattered floor slabs, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, visceral weight and thunderous camera quake. Immediately at 0.05s the crimson-gowned heroine slams her black-gold stiletto heel violently downward onto the dark marble floor, blasting molten-gold spiderweb cracks outward as broken stone chunks and glass shards leap into the air while her red silk skirt and jet-black hair billow skyward like flames; at 0.5s she drives her open right palm ruthlessly downward as the orbiting white-jade dragon hairpin flares blinding gold, commanding the colossal blazing molten-gold Bagua array and pillars of heavenly fire overhead to crash down like a falling meteor! From 0.9s to 2.4s the writhing shrieking black dragon is violently crushed and compressed headfirst straight down into the open black purple-sandalwood casket on the lower right, and at 2.4s the heavy wooden casket lid slams violently shut in a sweeping shockwave of golden embers and drifting gold dust.\noverall_soundscape: Heavy thunderous marble floor stomp cracking stone, roaring heavenly golden Bagua array descending crash, shrieking black dragon violently compressed downward, colossal heavy wooden casket lid slamming shut with resonant boom, settling glass tinkles and embers.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

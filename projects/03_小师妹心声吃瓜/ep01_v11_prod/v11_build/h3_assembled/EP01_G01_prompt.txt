@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the jade stone stairway environment shown in <Picture 1>, featuring jade steps, balustrades, vermilion archway, mist.
+<Subject 4> is the reverse jade stone stairway environment shown in <Picture 2>, featuring reverse archway, jade steps, stone pillars.
+<Subject 5> is the worn blue-cloth bound sect ledger, as shown in <Picture 5>.
+<Subject 6> is the folded sect-withdrawal contract paper, as shown in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 1> sprints hugging <Subject 5> and <Subject 6> until <Subject 2> catches her collar.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Crisp morning sunlight falls at a 45-degree angle from a clear sapphire sky across the pale jade stone stairway and drifting mountain mist, creating clean specular highlights.
+[Shot 1] Eye-level medium close-up in <Subject 3>: <Subject 1> centered, facing three-quarter right, sprints hugging <Subject 5> and <Subject 6>. The camera pulls out. <Subject 6> bounces, showing its dry square vermilion stamp mark. <Subject 1> (S1), a girl of about eighteen with a bright, sweet, lively voice whose timbre follows <Audio 1>, says in a gleeful, playful tone at a brisk pace, <d>[Chinese] 三百灵石退休，下山开烤鸭店咯！</d> Beaming with lively expressive delivery, she eyes <Subject 6> in her arms while hurrying straight toward the stone step corner.
+[Shot 2] At 00:03.083, the camera cuts to a low-angle medium long shot in <Subject 4> of <Subject 2> centered, facing three-quarter left, stepping out. The camera pushes in. Stepping out from behind the stone corner with a cool, composed expression as wind stirs his hem, <Subject 2> drops his glance and lifts his right hand to intercept.
+[Shot 3] At 00:05.042, the camera cuts to a high-angle medium two-shot in <Subject 3> with <Subject 1> lunging forward from frame left hugging <Subject 5> and <Subject 2> angled at frame right. The camera shakes slightly. <Subject 2> sidesteps half a pace, reaches over her shoulder, and snatches <Subject 1> cleanly by the back collar with his right hand, yanking her to an abrupt midair halt. <Subject 1> freezes suspended off the steps, clutching <Subject 5> tightly as she tilts her chin up wide-eyed.
+
+overall_soundscape:
+Mountain breeze across stone steps, brisk footsteps, fluttering paper, silk swish, sharp collar tug, faint boot scuff.
+
+non_diegetic_music:
+N/A

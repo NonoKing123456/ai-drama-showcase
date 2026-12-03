@@ -1,0 +1,211 @@
+{
+  "schema_version": "v8.2",
+  "project": "03_小师妹心声吃瓜",
+  "series_title": "小师妹她表面乖巧，心里全在吃瓜",
+  "fps": 24,
+  "lead_character": "jiang_li",
+  "assets": {
+    "E0": "ENV_0_太清问心台_0度正向.png",
+    "E180": "ENV_180_太清问心台_180度反向.png",
+    "E90": "ENV_90_太清问心台_90度侧斜.png",
+    "CORR": "ENV_CORRIDOR_REF.png",
+    "JL": "CHAR_JL_姜离_四视图.png",
+    "SQH": "CHAR_SQH_沈清寒_四视图.png",
+    "SWE": "CHAR_SWE_苏婉儿_四视图.png",
+    "TEA_N": "PROP_01_墨玉茶盏_北向.png",
+    "TEA_S": "PROP_01_墨玉茶盏_南向.png",
+    "BOWL": "PROP_02_碎青玉药碗.png"
+  },
+  "characters": {
+    "jiang_li": {
+      "name_cn": "姜离",
+      "asset_key": "JL",
+      "brief_desc": "高马尾红丝带、黑红劲装、狐狸眼",
+      "ots_fg_anti_bleed": "前景极度虚化仅见纯乌黑高马尾发顶与暗红丝带纯背影，前景严禁银白发与白衣，人物完全背对镜头绝不转头露脸",
+      "voice": {
+        "minimax_preset": "lively_heroine",
+        "emotions": {
+          "sweet": {
+            "minimax_emotion": "happy",
+            "speed": 1.12,
+            "intensity": 54
+          },
+          "pleading": {
+            "minimax_emotion": "sad",
+            "speed": 1.14,
+            "intensity": 52
+          },
+          "greedy": {
+            "minimax_emotion": "happy",
+            "speed": 1.1,
+            "intensity": 60
+          },
+          "forced_smile": {
+            "minimax_emotion": "happy",
+            "speed": 0.9,
+            "intensity": 56
+          },
+          "smug_vo": {
+            "minimax_emotion": "happy",
+            "speed": 1.07,
+            "intensity": 56
+          },
+          "soft_vo": {
+            "minimax_emotion": "calm",
+            "speed": 0.92,
+            "intensity": 50
+          },
+          "angry_vo": {
+            "minimax_emotion": "angry",
+            "speed": 1.14,
+            "intensity": 62
+          },
+          "sly_vo": {
+            "minimax_emotion": "happy",
+            "speed": 1.08,
+            "intensity": 54
+          }
+        }
+      }
+    },
+    "shen_qinghan": {
+      "name_cn": "沈清寒",
+      "asset_key": "SQH",
+      "brief_desc": "银发玉冠、霜白银纹仙袍、冰蓝凤眸",
+      "ots_fg_anti_bleed": "前景极度奶油虚化裁入一角纯雪白暗银纹丝绸宽袖与高大雪白宽肩，严禁黑发与黑红衣甲，绝不露前景头部",
+      "voice": {
+        "minimax_preset": "badao_xianjun",
+        "emotions": {
+          "cold": {
+            "minimax_emotion": "disgusted",
+            "speed": 1.02,
+            "intensity": 65
+          }
+        }
+      }
+    },
+    "su_waner": {
+      "name_cn": "苏婉儿",
+      "asset_key": "SWE",
+      "brief_desc": "粉白莲花仙裙、珍珠粉钗",
+      "ots_fg_anti_bleed": "前景极度虚化仅见粉白轻纱肩背背影，绝不转头露脸",
+      "voice": {
+        "minimax_preset": "greentea_senior",
+        "emotions": {
+          "tearful": {
+            "minimax_emotion": "sad",
+            "speed": 1.13,
+            "intensity": 60
+          },
+          "eager": {
+            "minimax_emotion": "happy",
+            "speed": 0.98,
+            "intensity": 56
+          },
+          "shocked": {
+            "minimax_emotion": "angry",
+            "speed": 1.04,
+            "intensity": 74
+          }
+        }
+      }
+    }
+  },
+  "env_zones": {
+    "plaza_N": {
+      "name_cn": "北向高台",
+      "asset_key": "E0",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，无文字。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，无文字。"
+    },
+    "plaza_S": {
+      "name_cn": "南向广场",
+      "asset_key": "E180",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，无文字。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，无文字。"
+    },
+    "plaza_side": {
+      "name_cn": "侧向广场",
+      "asset_key": "E90",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，无文字。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，无文字。"
+    },
+    "corridor_interior": {
+      "name_cn": "大殿长廊",
+      "asset_key": "CORR",
+      "is_indoor": true,
+      "banned_outdoor_words": [
+        "青白玉砖广场",
+        "宝石蓝晴空"
+      ],
+      "banned_outdoor_asset_prefixes": [
+        "E0",
+        "E90",
+        "E180"
+      ],
+      "style_wide": "木构暗朱红廊柱建筑承<image1>，太清殿深幽木构长廊，侧方窗格暖金斜射光束清晰打亮人物面颊与衣纹轮廓（绝无露天蓝天、暗部层次通透不死黑），UE5国漫3D影视静帧，无文字。",
+      "style_tight": "木构暗朱红廊柱建筑承<image1>，太清殿深幽木构长廊，侧方窗格暖金斜射光束清晰打亮人物面颊与衣纹轮廓（绝无露天蓝天、暗部层次通透不死黑），UE5国漫3D电影特写，无文字。"
+    },
+    "macro_clean": {
+      "name_cn": "纯虚微距",
+      "asset_key": "",
+      "is_indoor": false,
+      "style_wide": "背景极致奶油虚化，暖金斜阳写实PBR材质，UE5国漫3D电影微距，无文字。",
+      "style_tight": "背景极致奶油虚化，暖金斜阳写实PBR材质，UE5国漫3D电影微距，无文字。"
+    }
+  },
+  "props": {
+    "TEA_N": {
+      "asset_file": "PROP_01_墨玉茶盏_北向.png",
+      "keyword": "墨玉茶盏",
+      "clause_tpl": "（茶盏承{tag}）"
+    },
+    "TEA_S": {
+      "asset_file": "PROP_01_墨玉茶盏_南向.png",
+      "keyword": "",
+      "clause_tpl": ""
+    },
+    "BOWL": {
+      "asset_file": "PROP_02_碎青玉药碗.png",
+      "keyword": "",
+      "clause_tpl": ""
+    }
+  },
+  "state_visual_rules": {
+    "su_left_down": {
+      "subject": "su_waner",
+      "shot_sizes": [
+        "WS",
+        "MLS",
+        "MS",
+        "MCU"
+      ],
+      "clause": "苏婉儿左手自然垂侧绝不抬起。"
+    },
+    "jl_kneel": {
+      "subject": "jiang_li",
+      "shot_sizes": [
+        "WS",
+        "MLS",
+        "MS",
+        "MCU"
+      ],
+      "clause": "姜离双膝规矩跪在暖金阳光青白玉砖地面上（低姿跪立绝不站起）。"
+    }
+  },
+  "extra_unfilmable_words": [
+    "烤鸭梦碎",
+    "满脑烤鸭",
+    "满脑吃瓜",
+    "拍桌骂资本家",
+    "打工人反客为主",
+    "摩拳擦掌准备挖瓜",
+    "熊熊八卦战意",
+    "八卦之火",
+    "拿捏吃瓜主动权",
+    "审视小财迷"
+  ]
+}

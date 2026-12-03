@@ -1,0 +1,305 @@
+{
+  "schema": "v11_native_av_segments",
+  "episode": "EP01",
+  "assets_dir": "D:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\assets",
+  "total_segments": 22,
+  "total_shots": 53,
+  "total_sec": 139.17,
+  "segments": [
+    {
+      "seg_id": "G01",
+      "full_seg_id": "EP01_G01",
+      "length_frames": 175,
+      "gen_sec": 7.292,
+      "shot_count": 3,
+      "shots": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G02",
+      "full_seg_id": "EP01_G02",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 3,
+      "shots": [
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G03",
+      "full_seg_id": "EP01_G03",
+      "length_frames": 192,
+      "gen_sec": 8.0,
+      "shot_count": 3,
+      "shots": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G04",
+      "full_seg_id": "EP01_G04",
+      "length_frames": 158,
+      "gen_sec": 6.583,
+      "shot_count": 3,
+      "shots": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G05",
+      "full_seg_id": "EP01_G05",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S13",
+        "S14"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G06",
+      "full_seg_id": "EP01_G06",
+      "length_frames": 192,
+      "gen_sec": 8.0,
+      "shot_count": 3,
+      "shots": [
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G07",
+      "full_seg_id": "EP01_G07",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S18",
+        "S19"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G08",
+      "full_seg_id": "EP01_G08",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 2,
+      "shots": [
+        "S20",
+        "S21"
+      ],
+      "ref_image_count": 4,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G09",
+      "full_seg_id": "EP01_G09",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 2,
+      "shots": [
+        "S22",
+        "S23"
+      ],
+      "ref_image_count": 4,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G10",
+      "full_seg_id": "EP01_G10",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S24",
+        "S25"
+      ],
+      "ref_image_count": 7,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G11",
+      "full_seg_id": "EP01_G11",
+      "length_frames": 175,
+      "gen_sec": 7.292,
+      "shot_count": 3,
+      "shots": [
+        "S26",
+        "S27",
+        "S27A"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G12",
+      "full_seg_id": "EP01_G12",
+      "length_frames": 192,
+      "gen_sec": 8.0,
+      "shot_count": 3,
+      "shots": [
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G13",
+      "full_seg_id": "EP01_G13",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S31",
+        "S32"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G14",
+      "full_seg_id": "EP01_G14",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 2,
+      "shots": [
+        "S33",
+        "S34"
+      ],
+      "ref_image_count": 4,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G15",
+      "full_seg_id": "EP01_G15",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S35",
+        "S36"
+      ],
+      "ref_image_count": 4,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G16",
+      "full_seg_id": "EP01_G16",
+      "length_frames": 158,
+      "gen_sec": 6.583,
+      "shot_count": 3,
+      "shots": [
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G17",
+      "full_seg_id": "EP01_G17",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 2,
+      "shots": [
+        "S40",
+        "S41"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G18",
+      "full_seg_id": "EP01_G18",
+      "length_frames": 175,
+      "gen_sec": 7.292,
+      "shot_count": 2,
+      "shots": [
+        "S42",
+        "S43"
+      ],
+      "ref_image_count": 6,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G19",
+      "full_seg_id": "EP01_G19",
+      "length_frames": 124,
+      "gen_sec": 5.167,
+      "shot_count": 2,
+      "shots": [
+        "S44",
+        "S45"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G20",
+      "full_seg_id": "EP01_G20",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S46",
+        "S47"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 0
+    },
+    {
+      "seg_id": "G21",
+      "full_seg_id": "EP01_G21",
+      "length_frames": 141,
+      "gen_sec": 5.875,
+      "shot_count": 2,
+      "shots": [
+        "S48",
+        "S49"
+      ],
+      "ref_image_count": 5,
+      "ref_audio_count": 1
+    },
+    {
+      "seg_id": "G22",
+      "full_seg_id": "EP01_G22",
+      "length_frames": 192,
+      "gen_sec": 8.0,
+      "shot_count": 3,
+      "shots": [
+        "S50",
+        "S51",
+        "S52"
+      ],
+      "ref_image_count": 4,
+      "ref_audio_count": 0
+    }
+  ]
+}

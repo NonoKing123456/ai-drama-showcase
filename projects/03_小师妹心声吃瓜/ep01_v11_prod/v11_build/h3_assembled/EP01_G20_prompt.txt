@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the reverse wooden palace corridor environment shown in <Picture 1>, featuring reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light.
+<Subject 4> is the side-angle wooden palace corridor environment shown in <Picture 2>, featuring side-angle dark wooden corridor planks, carved lattice windows, vermilion columns, warm golden light bands.
+<Subject 5> is the worn blue-cloth bound sect ledger, as shown in <Picture 5>.
+
+summary:
+[reference generation] In the sunlit wooden corridor, <Subject 1> springs up clutching <Subject 5> and glares after <Subject 2>, whose retreating figure abruptly freezes mid-stride.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter right, clutching <Subject 5>. The camera shakes slightly. Springing upright, <Subject 1> hugs <Subject 5> tight against her chest as her ponytail and red ribbons whip up. With cheeks puffed out, she knits her brows, glares fiercely toward frame right, and huffs her shoulders, creasing <Subject 5>.
+[Shot 2] At 00:03.042, the camera cuts to an eye-level medium long shot in <Subject 4> of <Subject 2> from behind, walking toward the inner palace exit at frame right. The camera holds a static shot. Hands clasped behind his back, <Subject 2> strides into golden window light. Mid-stride, his stepping foot halts abruptly on the wooden planks; his swaying wide sleeves and silver hair ends snap still, his shoulders stiffen taut, and his clasped fingers quietly clench.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a brisk robe rustle, a soft crinkle of the ledger, and a single boot step halting abruptly on wooden planks.
+
+non_diegetic_music:
+N/A

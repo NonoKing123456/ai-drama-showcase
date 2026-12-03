@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light.
+
+summary:
+[reference generation] In the sunlit corridor, kneeling <Subject 1> sneaks starstruck glances upward while <Subject 2>'s brow twitches and his cold gaze locks downward.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A high-angle medium close-up in <Subject 3> of <Subject 1> centered, facing three-quarter left, kneeling neatly with arms tucked close. The camera pushes in. Keeping her head bowed and mouth tightly shut, <Subject 1> darts a sneaky upward glance toward upper frame left. Starry awe flashes in her tear-bright fox eyes while her expression stays stiffly obedient.
+[Shot 2] At 00:02.500, the camera cuts to a low-angle medium close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, standing upright in golden side light. The camera holds a static shot. <Subject 2> snaps his jaw shut as his cold expression freezes. His brow gives a sharp twitch; then his pale cool eyes narrow and lock downward toward lower frame right.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with subtle knee weight on wooden planks and a light silk sleeve rustle.
+
+non_diegetic_music:
+N/A

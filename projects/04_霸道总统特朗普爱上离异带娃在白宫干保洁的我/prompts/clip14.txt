@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the side Oval Office in <Picture 3>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 4> is the heavyset older Western man in <Picture 4>, swept-back golden-blonde hair, dark navy suit, bright red tie.
+<Subject 5> is the young East Asian housekeeper in <Picture 5>, low dark ponytail, light-blue white uniform, yellow rubber gloves.
+<Subject 6> is the 5-year-old East Asian boy in <Picture 6>, short black hair, yellow sweatshirt, blue denim overalls.
+<Subject 7> is the half-bitten steamed pork bun with pork-scallion filling in <Picture 7>.
+<Audio 1> is <Subject 4> (S1)'s voice reference.
+<Audio 2> is <Subject 6> (S2)'s voice reference.
+
+summary:
+[reference generation + audio reference] <Subject 4> kneels proposing with <Subject 7>, <Subject 5> freezes stunned, and <Subject 6> hugs <Subject 4> joyfully.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 6> ([Shot 3]): fully_preserved.
+<Subject 7> ([Shot 1], [Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] A 10-degree high-angle medium full shot in <Subject 1>: <Subject 4> stands right beside the side table, facing left. The camera arcs clockwise slightly. Snatching <Subject 7> off the table, he steps half-left with a firm shoe step, drops to one knee with a muffled thud and suit rustle on the parquet, lifting <Subject 7> solemnly with both hands like a ring box left, eyes ardent. <Subject 4> (S1), whose timbre follows <Audio 1>, declares in a booming, lovestruck voice at a brisk pace, <d>[Chinese] 来当我夫人，再蒸十笼！</d>
+[Shot 2] At 00:02.400, the camera cuts to an eye-level close-up in <Subject 2>: <Subject 5> stands center-left, facing right. The camera pushes in smoothly. Frozen silently, <Subject 5> stares wide-eyed with high frozen brows and slack jaw, loose strands stirring as her shoulders jolt once and drop softly in stunned disbelief.
+[Shot 3] At 00:04.600, the camera cuts to an eye-level wide shot in <Subject 3> across the oval rug: <Subject 5> left, kneeling <Subject 4> right. The camera pulls out smoothly. Charging rightward with quick pattering sneaker footsteps across the rug, <Subject 6> leaps to hug <Subject 4>'s neck with a lively fabric rustle; <Subject 5> buries her face in her hands, and <Subject 4> steadies <Subject 6> while hoisting <Subject 7> triumphantly. <Subject 6> (S2), whose timbre follows <Audio 2>, cheers briskly in a bright child voice, <d>[Chinese] 我有金毛新爸啦！</d>
+
+overall_soundscape:
+Firm shoe step, muffled knee-drop, suit rustle on parquet, soft breath, pattering rug footsteps, hug rustle, room tone.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G21",
+  "summary": "In the sunlit wooden corridor, <Subject 1> whips around to freeze <Subject 2> mid-glare, then delivers an icy warning before sweeping away.",
+  "env_details": {
+    "CORR_90": "dark wooden corridor planks, carved side lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR": "dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams"
+  },
+  "line_tones": {
+    "L1": "feisty, indignant, scheming",
+    "L2": "sharp, cutting, stern"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium two-shot in <Subject 3>, corridor entrance at frame left and inner palace exit at frame right: <Subject 2> stands left clutching <Subject 5> facing right, while <Subject 1> pauses right turning three-quarter left.",
+      "camera": "The camera arcs left steadily.",
+      "beats": "<Subject 2> glares at <Subject 1>'s back with puffed cheeks, clutching <Subject 5>. {{L1}} Instantly, <Subject 1> whips half-left with jaw set rigid, locking a cold gaze onto <Subject 2> as <Subject 2> freezes wide-eyed."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle close-up in <Subject 4> of <Subject 1> centered, facing front.",
+      "camera": "The camera pushes in crisply.",
+      "beats": "<Subject 1> narrows his eyes coldly downward as warm golden rim light traces his sharp jaw. {{L2}} Delivering the warning crisply, his gaze sharpens on the final word before he lowers his eyes, pivots decisively away, and sweeps his sleeve across the frame edge."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a brisk whip of silk sleeves, a faint stifled catch of breath, and a crisp final sleeve sweep.",
+  "upstream_flags": []
+}

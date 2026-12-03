@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the Oval Office in <Picture 1>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 2> is the reverse Oval Office in <Picture 2>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 3> is the young East Asian housekeeper in <Picture 3>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 4> is the heavyset older Western man in <Picture 4>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 5> is the silver-pole wet cotton mop in <Picture 5>.
+<Subject 6> is the gold-trimmed black metal card reading "100" in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 3> nudges <Subject 4>'s foot aside with <Subject 5>; <Subject 4> hops in thrilled shock before drawing <Subject 6>.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 1]): fully_preserved.
+<Subject 6> ([Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] An eye-level wide shot in <Subject 1>: <Subject 3> stands full-body on the left facing right, angling <Subject 5> toward <Subject 4>'s left black shoe at lower right. The camera tracks right alongside her. <Subject 3> (S1), whose timbre follows <Audio 1>, says in a cool, pragmatic tone at a steady pace, <d>[Chinese] 林小芳，麻烦抬下脚。</d> With level brows and eyes glancing down-right at his shoe, she sidesteps half a pace back from his close hover, crisply nudges his left shoe aside with a wet mop swish and leather scuff, and smoothly leans <Subject 5> against the back-left Resolute Desk with a light metallic tap.
+[Shot 2] At 00:02.500, the camera cuts to an eye-level wide shot in <Subject 2> of <Subject 4> full-body at center-right, facing left. The camera holds a static shot. Balancing comically on his right leg alone, <Subject 4> yanks his left knee high to waist height with his left black shoe dangling two feet above the dark parquet floor, flinging both arms wide out to his sides like wings with a sharp leather scuff and brisk wool rustle as his suit jacket flares. Wobbling slightly on one foot, his brows shoot up in shock before melting into wide-eyed, exhilarated delight, jaw set tight in silent fascination.
+[Shot 3] At 00:04.600, the camera cuts to a crisp 15-degree high-angle extreme close-up centered on <Subject 6> diagonally against softly blurred navy wool and golden bokeh. The camera pushes in steadily. <Subject 4>'s right hand sweeps cleanly upward from his inner breast pocket with a crisp wool rustle and subtle metallic click, drawing <Subject 6> decisively into sunlight so a bright glint flashes across the gold trim and "100".
+
+overall_soundscape:
+Crisp wet mop swish, leather shoe scuff, light metallic pole tap, brisk wool rustle, subtle metallic click, calm room tone.
+
+non_diegetic_music:
+N/A

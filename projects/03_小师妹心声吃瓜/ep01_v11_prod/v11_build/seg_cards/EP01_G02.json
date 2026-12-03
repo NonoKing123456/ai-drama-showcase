@@ -1,0 +1,357 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G02",
+  "short_seg_id": "G02",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G01",
+    "shot": "S03",
+    "intent": "急刹拎领悬空制造三寸贴脸喜剧张力",
+    "end_state": "姜离如小猫般被单手拎悬在半空，瞪圆狐狸眼与面前沈清寒鼻尖相距三寸，怀里旧账册倾斜散开缝隙",
+    "physical_action": "姜离收脚不及炮弹般直扑过去，沈清寒面不改色反手一把薅住她后衣领急刹拎起，姜离脚尖擦地险险悬空、双手紧抓旧账册僵住，两人鼻尖相距三寸形成强烈身高与气场反差。",
+    "characters": [
+      "jiang_li",
+      "shen_qinghan"
+    ],
+    "props": [
+      "OLD_LEDGER"
+    ],
+    "facing": "three_quarter_right",
+    "cam_view": "0",
+    "composition_type": "two_shot",
+    "caption_mode": "silent",
+    "dialogue": "",
+    "summary": "紧承上段 G01 末镜 S03（急刹拎领悬空制造三寸贴脸喜剧张力） 空间:0°/three_quarter_right/two_shot"
+  },
+  "next_beat_preview": {
+    "seg_id": "G03",
+    "shot": "S07",
+    "intent": "落地护胸紧抱账册油纸利落滑跪甜笑赔礼",
+    "start_state": "姜离双脚脚跟刚稳稳落回青白玉阶，双臂已将旧账册连同贴在其上的烤鸭300油纸死死搂紧护在胸前",
+    "physical_action": "姜离落地护胸紧抱旧账册与烤鸭300油纸，顺势一次利落滑跪于青白玉阶，低头一礼后立刻仰脸甜笑，语速飞快地赔礼开口。",
+    "characters": [
+      "jiang_li"
+    ],
+    "props": [
+      "DUCK_PAPER",
+      "OLD_LEDGER"
+    ],
+    "facing": "three_quarter_right",
+    "cam_view": "0",
+    "composition_type": "single",
+    "summary": "衔接下段 G03 首镜 S07（落地护胸紧抱账册油纸利落滑跪甜笑赔礼） 空间:0°/three_quarter_right/single"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "wenxin_steps",
+  "indoor": false,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Crisp morning sunlight falls at a 45-degree angle from a clear sapphire sky across the pale jade stone stairway and drifting mountain mist, creating clean specular highlights.",
+  "length_frames": 124,
+  "raw_frames": 122,
+  "gen_sec": 5.167,
+  "shot_count": 3,
+  "has_ref_audio": false,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "180",
+        "asset_key": "WSTEPS_180",
+        "file": "ENV_WENXIN_STEPS_180_问心长阶反向.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "WSTEPS_0",
+        "file": "ENV_WENXIN_STEPS_问心长阶与玉门拐角.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "shen_qinghan",
+        "costume_state": "base",
+        "file": "char_shen_qinghan_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "prop",
+        "prop_key": "DUCK_PAPER",
+        "file": "PROP_03_烤鸭300油纸.png"
+      },
+      {
+        "tag": "<Picture 6>",
+        "role": "prop",
+        "prop_key": "OLD_LEDGER",
+        "file": "PROP_05_宗门旧账册.png"
+      }
+    ]
+  },
+  "ref_audios": [],
+  "lines": {},
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "shen_qinghan",
+      "name_cn": "沈清寒",
+      "who_en": "the tall young immortal master",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery",
+      "pronoun": "he",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "wenxin_steps",
+      "cam_view": "180",
+      "asset_key": "WSTEPS_180",
+      "name_en": "reverse jade stone stairway",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "wenxin_steps",
+      "cam_view": "0",
+      "asset_key": "WSTEPS_0",
+      "name_en": "jade stone stairway",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "prop",
+      "prop_key": "DUCK_PAPER",
+      "name_cn": "烤鸭油纸",
+      "desc_en": "the oil paper sheet with a plump roast duck sketch and bold red \"300\" stamp",
+      "picture_tag": "<Picture 5>",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 6>",
+      "kind": "prop",
+      "prop_key": "OLD_LEDGER",
+      "name_cn": "旧账册",
+      "desc_en": "the worn blue-cloth bound sect ledger",
+      "picture_tag": "<Picture 6>",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S04",
+      "shot_index": 1,
+      "act": "act1",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 39,
+      "gen_sec": 1.625,
+      "edit_sec": 1.6,
+      "cam_view": "180",
+      "env_subject": "<Subject 3>",
+      "shot_size": "ECU",
+      "camera_height_angle": "eye_level",
+      "composition_type": "insert_macro",
+      "facing": "front",
+      "camera_move": "static",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [
+        "DUCK_PAPER"
+      ],
+      "prop_subjects": [
+        "<Subject 5>"
+      ],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "纯虚微距拍烤鸭油纸啪贴雪白胸襟打爆笑点",
+      "start_state": "纯虚暖金斜阳背景中，一页画着肥硕简笔烤鸭、盖着醒目大红印“300”的微黄油纸正随惯性自下方斜飞翻卷",
+      "action_beat": "烤鸭“300”油纸迎风翻卷半圈，“啪”地一声清脆贴死在沈清寒一尘不染的雪白暗银纹胸襟正中（纯衣襟微距不露人脸）",
+      "end_state": "皱巴巴的烤鸭300油纸稳稳贴附在雪白丝绸胸襟上，鲜红“300”印章与简笔肥鸭格外刺眼",
+      "physical_action": "纯虚微距特写，烤鸭300油纸因惯性滑飞而出，啪地严丝合缝贴上沈清寒一尘不染的雪白银纹胸襟，纸角随风轻颤。"
+    },
+    {
+      "shot": "S05",
+      "shot_index": 2,
+      "act": "act1",
+      "cut_frame": 39,
+      "cut_ts": "00:01.625",
+      "gen_frames": 44,
+      "gen_sec": 1.833,
+      "edit_sec": 1.8,
+      "cam_view": "0",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MS",
+      "camera_height_angle": "high_down",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_left",
+      "camera_move": "arc_left",
+      "pace": "normal",
+      "characters": [
+        "jiang_li",
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 2>",
+        "<Subject 1>"
+      ],
+      "props": [
+        "DUCK_PAPER",
+        "OLD_LEDGER"
+      ],
+      "prop_subjects": [
+        "<Subject 5>",
+        "<Subject 6>"
+      ],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "双人反打拍沈清寒右手拎领、左手嫌恶弹落油纸与姜离被单手拎停悬空干瞪眼",
+      "start_state": "问心长阶0度斜阳下，画右沈清寒朝左前右手稳稳拎着画左姜离的黑红后衣领将她拎停离地半寸，微侧身垂眸冷睨胸前烤鸭300油纸，左手修长两指已贴近油纸一角；画左姜离怀抱旧账册被单手拎停离地半寸、双臂老实抱稳旧账册，瞪圆狐狸眼僵直干瞪眼（右手拎领与左手弹纸分工清晰、双臂互不交缠）",
+      "action_beat": "画右沈清寒右手稳稳拎着画左姜离的后衣领不动，左手修长两指嫌恶捏起胸前烤鸭300油纸一角轻弹甩落；画左被单手拎停离地半寸的姜离一动不敢动，双臂老实抱紧旧账册瞪圆狐狸眼干瞪眼目送油纸飘落",
+      "end_state": "烤鸭300油纸自沈清寒胸前轻弹甩落至姜离怀前账册表面，画右沈清寒左手嫌恶悬停未沾分毫、右手仍稳稳拎着画左姜离后衣领（无缝衔接下镜掸襟松领放人），画左姜离怀抱旧账册被单手拎停离地半寸僵直干瞪眼",
+      "physical_action": "0度双人中景，画左姜离怀抱旧账册被单手拎停离地半寸僵直干瞪眼，画右沈清寒面向左前右手稳稳拎着她的后衣领、左手修长两指嫌恶捏起胸前烤鸭300油纸轻弹甩落，左右手分工清晰不交缠。"
+    },
+    {
+      "shot": "S06",
+      "shot_index": 3,
+      "act": "act1",
+      "cut_frame": 83,
+      "cut_ts": "00:03.458",
+      "gen_frames": 41,
+      "gen_sec": 1.708,
+      "edit_sec": 1.7,
+      "cam_view": "0",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MS",
+      "camera_height_angle": "low_up",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_left",
+      "camera_move": "tilt_down",
+      "pace": "normal",
+      "characters": [
+        "shen_qinghan",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 2>"
+      ],
+      "props": [
+        "OLD_LEDGER"
+      ],
+      "prop_subjects": [
+        "<Subject 6>"
+      ],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "双人中景拍冷掸衣襟松手放人衔接落地",
+      "start_state": "问心长阶0度左上斜阳下，画左姜离紧抱旧账册悬停半空，画右沈清寒居高冷着脸面朝左前，左手指背贴近雪白暗银纹胸襟，右手仍稳拎着画左姜离的黑红后衣领",
+      "action_beat": "画右沈清寒面无表情地用左手指背连掸两下胸前根本不存在的油渍，随即拎领的右手冷脆一松放人，画左姜离紧抱旧账册骤然下落",
+      "end_state": "画右沈清寒垂袖冷漠俯视左下方，画左被松开的姜离怀抱旧账册下坠、双脚脚尖急探向青白玉阶",
+      "physical_action": "0度双人中景，画右沈清寒居高冷脸朝左前以左手指背掸拭胸前不存在的油渍，随即右手冷脆松开后领放人，画左姜离怀抱旧账册骤然下落。"
+    }
+  ]
+}

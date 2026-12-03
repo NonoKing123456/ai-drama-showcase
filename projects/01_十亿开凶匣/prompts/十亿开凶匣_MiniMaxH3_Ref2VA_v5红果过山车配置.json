@@ -1,0 +1,122 @@
+{
+  "project": "十亿开凶匣_EP01_v5.1_红果过山车版_MiniMaxH3_Ref2VA",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "pacing_spec": "RedFruit v5.1 Rollercoaster: 9 shots = 725 H3 frames (~36min/round on 4090), cut to 24.7s real edit; unified 20-step simple res_multistep, 1 image + emotion-matched audio, zero toxic 4-step LoRA",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "M01_推镖逼匣_纵深同框",
+      "length_frames": 90,
+      "cut_sec": 2.9,
+      "ref_images": [
+        "inputs/v5_keyframes/M01.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken short-drama opening shot strictly matching <Picture 1> in composition, stormy dark luxury penthouse VIP room lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Brisk punchy Chinese short-drama pacing with a fast dynamic tracking push-in following the arrogant young man in a black tailored suit. Immediately at 0.05s he aggressively shoves past the black-suited sunglasses bodyguard on the left and strides boldly forward toward the central obsidian pedestal holding the sealed black sandalwood casket, flicking his hand arrogantly toward the casket while glaring coldly toward the crimson-gowned woman standing calmly with crossed arms on the right; lightning flashes outside the rainy skyscraper windows. Voice lock: loud, crisp, crystal-clear standard Mandarin male voice strictly matching <Audio 1>, every single Chinese syllable pronounced cleanly and distinctly in an arrogant mocking tone. Starting at 0.15s he fires off his line briskly with sharp synchronized lip motion: <d>[Chinese] \"十亿买下的谢家密匣，轮得到你拦我？\"</d>.\noverall_soundscape: Loud, crystal-clear arrogant Mandarin male voice matching <Audio 1>, brisk leather shoe footsteps on marble, sharp coat fabric rustle, heavy rain drumming on tall glass and distant thunder.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M02_冷笑激将_过肩正反打",
+      "length_frames": 90,
+      "cut_sec": 2.9,
+      "ref_images": [
+        "inputs/v5_keyframes/M02.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken over-the-shoulder vertical shot strictly matching <Picture 1> in composition, dark stormy penthouse rim lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Sharp, decisive push-in past the blurred black-suited man's shoulder in the lower-left foreground straight onto the solitary woman in dark crimson gold-embroidered velvet attire on the right, matte-porcelain skin and single white-jade dragon hairpin with dangling pearls cleanly preserved. Voice lock: icy, sharp, commanding low Mandarin female voice strictly matching <Audio 1>, every single Chinese syllable pronounced crisply and clearly at a brisk 5.0 characters per second. Immediately at 0.1s her cold amber eyes narrow slightly, her chin lifts with icy mockery and a razor-cold smirk curves her lips as she speaks forcefully with crisp lip-sync: <d>[Chinese] \"匣里封的不是血印，是怨煞。敢撕，请便！\"</d>. At 3.2s her lips close sharply in cold dominance as her pearl tassels sway faintly.\noverall_soundscape: Crisp icy commanding Mandarin female voice matching <Audio 1>, faint muffled storm rain against glass, subtle cold thunder rumble.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M03_俯身猛撕_中近景连续跟拍",
+      "length_frames": 73,
+      "cut_sec": 2.5,
+      "ref_images": [
+        "inputs/v5_keyframes/M03.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken medium close-up tracking shot strictly matching <Picture 1> in composition, warm golden overhead spotlight, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Tight dynamic downward tracking move following the arrogant young man in a black tailored suit with black suit sleeves and an antique gold watch on his left wrist; the crimson-gowned woman remains calmly watching in the soft right background. Voice lock: loud, crisp, crystal-clear standard Mandarin male voice strictly matching <Audio 1>, every syllable pronounced clearly in a scoffing cocky tone. Immediately at 0.1s he leans aggressively down over the black sandalwood casket and sneers loudly with exact lip-sync: <d>[Chinese] \"少装神弄鬼！给我开！\"</d>. At 0.9s his black-sleeved hand violently rips the dark-gold cross talisman paper strips apart in one swift motion; at 1.8s his fingers wrench the heavy black lid open and dense crimson-black miasma erupts violently upward with a sharp camera jolt.\noverall_soundscape: Loud clear scoffing Mandarin male voice matching <Audio 1>, sharp tearing rip of old paper talisman, heavy wooden lid slam, sudden roaring crimson-black miasma blast.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M04_炮弹击飞_低机位多人爆发",
+      "length_frames": 56,
+      "cut_sec": 2.0,
+      "ref_images": [
+        "inputs/v5_keyframes/M04.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken explosive low-angle wide action shot strictly matching <Picture 1> in composition, strobing dark penthouse lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, crisp high-speed motion blur and impact camera shake. High-velocity action pacing from frame one. Immediately at 0.05s the towering ink-black and crimson resentful dragon surging out of the open sandalwood casket on the right blasts straight left like a cannonball into the young man in a black suit, launching him violently backward through the air as the two background bodyguards are hurled off their feet, ceiling lights blow out in sparks, and massive spiderweb cracks explode across the rain-streaked glass windows; at 1.2s he crashes hard against the dark marble and tumbles across the floor. Voice lock: loud, clear, frantic panicked Mandarin male scream strictly matching <Audio 1>'s terrified timbre, shouting urgently at full volume with clear articulation: <d>[Chinese] \"啊——什么鬼东西！\"</d>.\noverall_soundscape: Loud frantic terrified Mandarin male screaming matching <Audio 1>, explosive shockwave boom, shattering glass cracks, violent heavy body impact on marble, roaring black dragon miasma.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M05_濒死绝境_过山车谷底",
+      "length_frames": 73,
+      "cut_sec": 2.4,
+      "ref_images": [
+        "inputs/v5_keyframes/M05.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken claustrophobic vertical thriller shot strictly matching <Picture 1> in composition, cold stormy blue lightning and deep black shadow lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Urgent rapid low-angle push-in building suffocating mortal terror. At 0.05s the terrified young man in a disheveled black suit scrambles frantically backward against the shattered rain-soaked floor-to-ceiling glass window until completely cornered, shards of glass sliding down behind him; from 0.6s onward the gigantic ferocious ink-black dragon head with glowing crimson eyes lunges violently downward from the top of the frame, opening its massive fanged jaws inches from his pale sweat-drenched face as dark miasma shadows swallow half his features. Voice lock: loud, clear, frantic panicked Mandarin male shouting strictly matching <Audio 1>'s terrified timbre, screaming loudly and distinctly in mortal dread with wide synchronized mouth motion: <d>[Chinese] \"滚开！救命啊——！\"</d>.\noverall_soundscape: Loud frantic terrified Mandarin male shouting matching <Audio 1>, ferocious low guttural dragon snarl inches away, rattling cracked glass, heavy rainstorm.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M06_千钧亮瞳拔簪_救场前奏",
+      "length_frames": 56,
+      "cut_sec": 1.8,
+      "ref_images": [
+        "inputs/v5_keyframes/M06.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken dramatic hero close-up strictly matching <Picture 1> in composition, dark stormy interior with blazing molten-gold highlights, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Rapid crisp push-in onto the solitary woman in dark crimson gold-embroidered attire with her lips firmly closed in lethal focus. At 0.05s swirling wisps of crimson-black mist whip swiftly across the foreground past her pale porcelain cheek as dazzling molten-gold ancient Daoist runes flare brightly inside her cold amber irises; from 0.6s to 1.8s her slender right hand decisively pulls her blazing golden white-jade dragon hairpin cleanly forward into striking poise, brilliant golden light surging along the jade blade as her jet-black hair whips dramatically in the shockwave wind.\noverall_soundscape: Deep tense solitary heartbeat thud, sharp resonant golden spiritual activation hum, crisp crystalline metallic chime as the glowing jade dragon hairpin draws forward, fierce gust of wind.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M07_闪身护前秒杀_过山车爆顶",
+      "length_frames": 73,
+      "cut_sec": 2.6,
+      "ref_images": [
+        "inputs/v5_keyframes/M07.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken 18mm ultra-wide low-angle climax action shot strictly matching <Picture 1> in composition, dramatic blazing gold versus ink-black high-contrast lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, crisp impact camera shake and kinetic motion blur. High-velocity climax pacing: in the lower-left foreground the black-suited young man cowers flat among shattered glass shards; at center the crimson-gowned woman stands heroically in front of him, jet-black hair and high-slit silk skirt whipping fiercely. Immediately at 0.1s she thrusts her glowing white-jade dragon hairpin decisively downward; a colossal blazing golden Bagua array and radiant beam of ancient golden energy crash vertically downward from above, forcibly crushing the roaring ink-black crimson dragon straight back into the open sandalwood casket; at 1.9s the heavy casket lid slams violently shut with a shockwave burst of golden embers and drifting gold dust.\noverall_soundscape: Explosive golden spiritual pillar crash, roaring dragon shriek crushed downward, thunderous heavy wooden casket lid slamming shut with echoing boom, scattering glass tinkles, crisp settling golden embers.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M08_高跟压手求饶_俯拍压迫同框",
+      "length_frames": 90,
+      "cut_sec": 3.1,
+      "ref_images": [
+        "inputs/v5_keyframes/M08.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken high-angle vertical shot strictly matching <Picture 1> in composition, moody dark-blue rain and faint golden floor-ring lighting, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Right foreground strictly shows only the lower leg below the knee in a dark crimson gold-embroidered high-slit dress and sleek 10cm black-gold pointed stiletto heel; at 0.1s the stiletto heel plants firmly onto the dark marble inches from the trembling hand of the collapsed young man on the left, sending a faint dark-gold spiritual ripple across the floor as the camera pushes steadily down toward his pale sweat-drenched face. Voice lock: loud, clear, frantic panicked trembling Mandarin male voice strictly matching <Audio 1>'s terrified timbre, every single Chinese syllable shouted loudly, clearly, and intelligibly at a brisk 4.8 characters per second. Starting at 0.25s he stares desperately upward with wide terrified eyes and cries out with crisp synchronized lip motion: <d>[Chinese] \"大师饶命！二十亿我都给，求您收手！\"</d>.\noverall_soundscape: Sharp crisp stiletto heel click on marble, faint golden spiritual ripple hum, loud clear frantic panicked Mandarin male voice pleading desperately matching <Audio 1>, soft rain against broken glass.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "M09_过肩逼问劈屏_极低仰拍压迫",
+      "length_frames": 124,
+      "cut_sec": 4.5,
+      "ref_images": [
+        "inputs/v5_keyframes/M09.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken extreme low-angle over-the-shoulder climax shot strictly matching <Picture 1> in composition, cold blue lightning rim light and drifting dark-gold embers, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Steady domineering upward push-in past the kneeling man's dark hair in the lower-left foreground onto the towering solitary woman in dark crimson gold-embroidered velvet holding her glowing white-jade dragon hairpin horizontally across her chest. Voice lock: icy, commanding, razor-sharp low Mandarin female voice strictly matching <Audio 1>, every single Chinese syllable pronounced cleanly and forcefully at a brisk 4.8 characters per second. Starting at 0.15s she gazes coldly down with lethal intent and speaks ruthlessly with exact synchronized lip motion, inserting one sharp 0.3s tension beat before the final two words: <d>[Chinese] \"留你一命不是救你——十年前偷走的真血印，在哪？\"</d>. Immediately at 4.15s as the last syllable lands, blazing gold light flares in her eyes and she swiftly slashes the glowing white-jade dragon hairpin horizontally across the lens with crisp kinetic motion blur, sweeping a brilliant dark-gold blade arc right across the frame.\noverall_soundscape: Crisp commanding icy Mandarin female voice matching <Audio 1>, subtle low spiritual hum, storm thunder outside, culminating at 4.2s in a sharp lethal metallic sword-slash whoosh cutting cleanly across the screen.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

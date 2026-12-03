@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the heavyset older Western man in <Picture 3>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the silver-pole wet cotton mop in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 3> smooths his suit defending his slip, <Subject 4> silently scoops up <Subject 5> with an eye-roll, and <Subject 3> leans in dramatically.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Subject 5> ([Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] 10-degree low-angle medium close-up in <Subject 1> of <Subject 3> right-of-center facing left. The camera tilts upward briskly from chest to face. Squaring his shoulders, <Subject 3> brushes both hands down his jacket and red tie with brisk wool brushing and a crisp silk tie rustle, puffing his chest and lifting his chin with stiff defensive pride. With brows raised in forced composure, <Subject 3> (S1), an older man with a blustering voice whose timbre follows <Audio 1>, insists rapidly in a stubborn tone, <d>[Chinese] 刚才那是战术滑步！</d>
+[Shot 2] At 00:02.400, the camera cuts to a 10-degree high-angle medium shot in <Subject 2> of <Subject 4> bending left facing right. The camera pans left slightly as she rises. Scooping <Subject 5> smoothly off the wet floor with a light metallic pickup clink, <Subject 4> straightens up with a deadpan side-glance and a crisp upward eye-roll, then sweeps <Subject 5>'s wet mop head briskly rightward across the scuffed shoeprint with a brisk wet cotton swish across the polished wood.
+[Shot 3] At 00:04.600, the camera cuts to a tight eye-level close-up in <Subject 1> as <Subject 3> leans from right into center. The camera pushes in steadily. Arching one golden brow with an intensely theatrical, self-assured gaze locked left, <Subject 3> (S1) speaks in a husky, dramatic croon at a steady normal pace, <d>[Chinese] 女人，你叫什么？</d>
+
+overall_soundscape:
+Crisp jacket brushing, brisk tie rustle, metallic mop pickup, wet cotton wiping polished wood, subtle shoe shift, calm room tone.
+
+non_diegetic_music:
+N/A

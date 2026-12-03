@@ -1,0 +1,31 @@
+{
+  "seg_id": "EP01_G02",
+  "summary": "<Subject 5> slaps onto <Subject 1>'s chest; he flicks it off and drops <Subject 2>.",
+  "env_details": {
+    "WSTEPS_180": "pale jade steps, carved marble balustrades, drifting mist",
+    "WSTEPS_0": "jade stairway corner, white marble archway, drifting mist"
+  },
+  "line_tones": {},
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level extreme close-up insert in <Subject 3> framing <Subject 1>'s spotless white silk chest, face out of frame.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 5> sails up from below, flips halfway, and slaps flat at center with a dry paper snap. Its crinkled corner trembles, the plump duck sketch and dry bold red \"300\" stamp stark on silver embroidery."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a high-angle medium two-shot in <Subject 4>: <Subject 2> at frame left hugs <Subject 6> while <Subject 1> at frame right facing three-quarter left suspends her by her back collar with his right hand.",
+      "camera": "The camera arcs left.",
+      "beats": "Knitting his brows slightly in distaste, <Subject 1> casts a cold, fastidiously disgusted glare down at the oil-paper on his chest, then pinches <Subject 5> with two left fingers and flicks it off with a crisp snap to flutter onto <Subject 6>. <Subject 2> hangs stiff midair at frame left, jaw set, wide-eyed, collar taut."
+    },
+    {
+      "shot_index": 3,
+      "framing": "a low-angle medium two-shot in <Subject 4>: <Subject 2> at frame left clutches <Subject 6> while <Subject 1> towers at frame right facing three-quarter left, holding her collar with his right hand.",
+      "camera": "The camera tilts down.",
+      "beats": "Brows furrowed tightly in disgust and cold eyes brimming with fastidious revulsion, <Subject 1> brushes his chest twice with the back of his left hand, silk swishing. Then his right hand crisply releases her back collar, dropping <Subject 2> toward the steps, sleeves flaring, boots reaching down."
+    }
+  ],
+  "soundscape": "Pure dry natural foley on open stone steps: crisp paper slap, taut collar rustle, sharp finger flick, brisk silk brush, flaring sleeve swish, and quiet outdoor air.",
+  "upstream_flags": []
+}

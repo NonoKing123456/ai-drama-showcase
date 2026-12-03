@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the side Oval Office in <Picture 3>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 4> is the heavyset older Western man in <Picture 4>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 5> is the young East Asian housekeeper in <Picture 5>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 6> is the plump white steamed pork bun in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 4> advances in theatrical awe, backing <Subject 5> into the Resolute Desk as a chubby child's hand lifts the desk drape holding <Subject 6>.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1]): fully_preserved.
+<Subject 5> ([Shot 2]): fully_preserved.
+<Subject 6> ([Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] A 10-degree low-angle medium close-up in <Subject 1>: <Subject 4> advances forward-left toward camera through the sunlit room. The camera arcs counterclockwise alongside him. <Subject 4> (S1), whose timbre follows <Audio 1>, exclaims in an exaggerated, lovestruck, marveling tone at a steady pace, <d>[Chinese] 太迷人了，真不一般！</d> Pumping both open hands in an accordion gesture across his chest, he leans in stepping forward-left toward camera with two heavy leather footsteps on parquet, eyes shining and brows dancing upward.
+[Shot 2] At 00:02.500, the camera cuts to an eye-level medium shot in <Subject 2> of <Subject 5> retreating from right to left toward the Resolute Desk. The camera shakes slightly. Taking two quick backward steps with soft rubber scuffs, her lower back bumps firmly against the carved desk edge with a dull wooden thump and a sharp caught breath; she jolts to a freeze and snaps her alarmed eyes down-left toward the desk underside, brows knitting tightly.
+[Shot 3] At 00:04.600, the camera cuts to a floor-level extreme close-up in <Subject 3>, with dark heavy desk drape filling the left half. The camera pedestals down toward the floor. The bottom drape corner flips briskly rightward with a crisp heavy fabric flip as a chubby little hand in a yellow cuff emerges from shadow, clutching <Subject 6> into the golden light.
+
+overall_soundscape:
+Heavy leather footsteps, quick rubber-soled retreat, firm wood bump against desk, sharp breath catch, crisp fabric flip, calm room tone.
+
+non_diegetic_music:
+N/A

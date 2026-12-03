@@ -1,0 +1,365 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G10",
+  "short_seg_id": "G10",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G09",
+    "shot": "S23",
+    "intent": "沈清寒压疑逼近半步，居高审视确认读心",
+    "end_state": "沈清寒停在更近的俯视位，眼神微眯，已察觉此声绝非外放传音。",
+    "physical_action": "沈清寒足尖轻移向前逼近半步，身姿挺拔微俯首，冰蓝凤眸紧锁画右下方审视。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "single",
+    "caption_mode": "inner_vo",
+    "dialogue": "我只想拿攒的三百灵石，",
+    "summary": "紧承上段 G09 末镜 S23（沈清寒压疑逼近半步，居高审视确认读心） 空间:180°/three_quarter_right/single 台词/心声:[inner_vo] 我只想拿攒的三百灵石，"
+  },
+  "next_beat_preview": {
+    "seg_id": "G11",
+    "shot": "S26",
+    "intent": "私奔剧透叠苏婉儿温婉柔笑，反差刺骨",
+    "start_state": "右侧窗光柔和勾亮苏婉儿粉白莲花仙裙，她左手自然贴身垂落，右手轻提朱漆灵石匣从容侍立。",
+    "physical_action": "苏婉儿左手自然贴身垂落，右手轻提朱漆灵石匣，仪态端庄地向画左180°侧露出温婉柔笑。",
+    "characters": [
+      "su_waner"
+    ],
+    "props": [
+      "SPIRIT_BOX"
+    ],
+    "facing": "three_quarter_left",
+    "cam_view": "0",
+    "composition_type": "single",
+    "summary": "衔接下段 G11 首镜 S26（私奔剧透叠苏婉儿温婉柔笑，反差刺骨） 空间:0°/three_quarter_left/single"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 141,
+  "raw_frames": 140,
+  "gen_sec": 5.875,
+  "shot_count": 2,
+  "has_ref_audio": false,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "90",
+        "asset_key": "CORR_90",
+        "file": "ENV_CORRIDOR_90_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "su_waner",
+        "costume_state": "base",
+        "file": "char_su_waner_half.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "prop",
+        "prop_key": "DUCK_PAPER",
+        "file": "PROP_03_烤鸭300油纸.png"
+      },
+      {
+        "tag": "<Picture 6>",
+        "role": "prop",
+        "prop_key": "OLD_LEDGER",
+        "file": "PROP_05_宗门旧账册.png"
+      },
+      {
+        "tag": "<Picture 7>",
+        "role": "prop",
+        "prop_key": "SPIRIT_BOX",
+        "file": "PROP_07_朱漆灵石匣.png"
+      }
+    ]
+  },
+  "ref_audios": [],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S24",
+      "shot_index": 1,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "下山开脆皮烤鸭店！",
+      "in_frame": true,
+      "emotion": "护食委屈",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    },
+    "L2": {
+      "line_id": "L2",
+      "shot": "S25",
+      "shot_index": 2,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "可惜半个月后，白莲师姐会盗走千年冰髓，",
+      "in_frame": true,
+      "emotion": "吃瓜惋惜",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "su_waner",
+      "name_cn": "苏婉儿",
+      "who_en": "the gentle senior female disciple",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "90",
+      "asset_key": "CORR_90",
+      "name_en": "side-angle wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "prop",
+      "prop_key": "DUCK_PAPER",
+      "name_cn": "烤鸭油纸",
+      "desc_en": "the oil paper sheet with a plump roast duck sketch and bold red \"300\" stamp",
+      "picture_tag": "<Picture 5>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 6>",
+      "kind": "prop",
+      "prop_key": "OLD_LEDGER",
+      "name_cn": "旧账册",
+      "desc_en": "the worn blue-cloth bound sect ledger",
+      "picture_tag": "<Picture 6>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 7>",
+      "kind": "prop",
+      "prop_key": "SPIRIT_BOX",
+      "name_cn": "灵石匣",
+      "desc_en": "the vermilion lacquer spirit-stone box",
+      "picture_tag": "<Picture 7>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S24",
+      "shot_index": 1,
+      "act": "act2",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 50,
+      "gen_sec": 2.083,
+      "edit_sec": 2.1,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MS",
+      "camera_height_angle": "high_down",
+      "composition_type": "single",
+      "facing": "three_quarter_left",
+      "camera_move": "pull_out",
+      "pace": "fast",
+      "characters": [
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [
+        "DUCK_PAPER",
+        "OLD_LEDGER"
+      ],
+      "prop_subjects": [
+        "<Subject 5>",
+        "<Subject 6>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "下山开脆皮烤鸭店！",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "拉出跪地抱油纸护食姿态，落定人物目标",
+      "start_state": "姜离双膝规矩跪在木地板上，双臂护食般收紧，将刚拢回的宗门旧账册与烤鸭300油纸死死按在胸前。",
+      "action_beat": "镜头轻拉呼气释放压迫，姜离抿紧嘴唇不敢出声，只把亮晶晶的眼珠心疼地瞄向怀中红印烤鸭油纸。",
+      "end_state": "姜离紧紧搂住账册与油纸跪立原地，高马尾微微垂落，显出一副人畜无害的可怜模样。",
+      "physical_action": "姜离双膝规矩跪地，双臂紧搂旧账册与烤鸭300油纸护在怀中，闭唇低垂眉眼。"
+    },
+    {
+      "shot": "S25",
+      "shot_index": 2,
+      "act": "act2",
+      "cut_frame": 50,
+      "cut_ts": "00:02.083",
+      "gen_frames": 91,
+      "gen_sec": 3.792,
+      "edit_sec": 3.0,
+      "cam_view": "90",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "two_shot",
+      "facing": "right",
+      "camera_move": "pan_right",
+      "pace": "fast",
+      "characters": [
+        "jiang_li",
+        "su_waner"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 2>"
+      ],
+      "props": [
+        "SPIRIT_BOX"
+      ],
+      "prop_subjects": [
+        "<Subject 7>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "可惜半个月后，白莲师姐会盗走千年冰髓，",
+      "line_ids": [
+        "L2"
+      ],
+      "intent": "90度双人右摇顺姜离偷瞄落向苏婉儿引爆剧透",
+      "start_state": "90度横向长廊窗光中，左侧前景姜离保持低姿跪立、双唇紧闭不动，乌溜溜的狐狸眼怯生生朝右侧偷瞄",
+      "action_beat": "镜头顺着姜离偷瞄视线平稳右摇，由她满眼惋惜的微表情丝滑扫落至右侧中后景——左手垂落、右手稳提朱漆灵石匣温婉浅笑的苏婉儿身上",
+      "end_state": "画面落定在右侧浑然不知情、笑意柔善的苏婉儿与左侧前景偷瞄的姜离构成声画错位，自然直承下镜苏婉儿正面柔笑",
+      "physical_action": "90度双人中景，左侧跪地姜离闭唇偷瞄右侧，镜头顺视线平稳右摇带出中后景提朱漆灵石匣、左手垂落温婉站立的苏婉儿。"
+    }
+  ]
+}

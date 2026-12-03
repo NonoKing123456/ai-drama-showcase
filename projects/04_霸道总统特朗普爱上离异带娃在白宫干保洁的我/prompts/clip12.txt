@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the heavyset older Western man in <Picture 3>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the plump white steamed pork bun in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 3> bites <Subject 5> with steam and broth bursting out, exclaims in rapture, and <Subject 4> watches silently with crossed arms.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 4> ([Shot 3]): fully_preserved.
+<Subject 5> ([Shot 1]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] An intimate eye-level close-up in <Subject 1>: <Subject 3> stands centered, facing slightly left with <Subject 5> raised. The camera pushes in smoothly with small amplitude. Skeptical brows furrowed, <Subject 3> bites into <Subject 5> with a soft tender bite and faint steam hiss; delicate ribbons of white steam and glistening broth droplets burst crisply outward through golden window light as his brows lift high and eyes widen sharply in pure awe.
+[Shot 2] At 00:02.000, the camera cuts to a 10-degree low-angle extreme close-up in <Subject 1> over blurred warm tones: <Subject 3> centered, facing left. The camera shakes slightly with excitement. A glistening drop of savory broth clings at the corner of his mouth, eyes blazing wide and brows soaring high in ecstatic disbelief. <Subject 3> (S1), whose timbre follows <Audio 1>, exclaims breathlessly in a booming voice at a brisk pace, <d>[Chinese] 绝了！比汉堡还香！</d>
+[Shot 3] At 00:03.900, the camera cuts to an eye-level medium close-up in <Subject 2>: <Subject 4> stands left, facing right. The camera holds a static shot. Folding her arms across her chest, <Subject 4> keeps her face composed while one brow arches high, eyes crinkling slightly at the corners with suppressed amusement as she tilts her chin in deadpan disbelief.
+
+overall_soundscape:
+Soft tender bun bite, faint steam hiss, tiny broth pop, suit rustle, light rubber-glove fold, calm room tone.
+
+non_diegetic_music:
+N/A

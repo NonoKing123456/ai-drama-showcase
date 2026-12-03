@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the side Oval Office in <Picture 1>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 2> is the reverse Oval Office in <Picture 2>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 3> is the Oval Office in <Picture 3>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the heavyset older Western man in <Picture 5>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 4> catches <Subject 5> by his red tie, <Subject 5> gazes closely in awe, and <Subject 4> steps back deadpan.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 1], [Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] Eye-level medium close-up in <Subject 1> symmetrically framing <Subject 4> left and <Subject 5> right. The camera arcs clockwise with small amplitude. Pulling the red tie taut horizontally with a taut silk snap and rushing air, <Subject 4> braces firmly as <Subject 5> halts abruptly at a 45-degree backward lean, suit coat whipping and blonde hair flaring upward before he swings right to left into <Subject 4>'s arms.
+[Shot 2] At 00:02.500, the camera cuts to an intimate eye-level close-up in <Subject 2> of <Subject 5> occupying the right two-thirds facing left. The camera pushes in gently with small amplitude. Frozen inches away staring left, <Subject 5>'s blonde strands drift lightly, ears flush pink, eyes widen and soften in sudden wonder, and his chest rises in a quiet, caught breath.
+[Shot 3] At 00:04.900, the camera cuts to a crisp eye-level close-up in <Subject 3> of <Subject 4> left-of-center facing right. The camera holds a static shot. Glancing down-right with flat relaxed brows and unbothered eyes, <Subject 4> steps cleanly half a pace back-left with a crisp shoe step on the wet parquet. <Subject 4> (S1), a young woman with a flat, deadpan voice whose timbre follows <Audio 1>, says evenly in a dry tone, <d>[Chinese] 先生，踩脏我地了。</d>
+
+overall_soundscape:
+Taut silk tie snap, soft air whoosh, delicate suit rustle, gentle breath, crisp shoe step back on wet parquet, calm room tone.
+
+non_diegetic_music:
+N/A

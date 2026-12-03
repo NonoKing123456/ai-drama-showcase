@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G08",
+  "summary": "In the sunlit corridor, kneeling <Subject 1> sneaks starstruck glances upward while <Subject 2>'s brow twitches and his cold gaze locks downward.",
+  "env_details": {
+    "CORR": "dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light"
+  },
+  "line_tones": {
+    "L1": "starstruck, giddy, playful",
+    "L2": "smitten, breathless, exuberant"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A high-angle medium close-up in <Subject 3> of <Subject 1> centered, facing three-quarter left, kneeling neatly with arms tucked close.",
+      "camera": "The camera pushes in.",
+      "beats": "Keeping her head bowed and mouth tightly shut, <Subject 1> darts a sneaky upward glance toward upper frame left. {{L1}} Starry awe flashes in her tear-bright fox eyes while her expression stays stiffly obedient."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, standing upright in golden side light.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 2> snaps his jaw shut as his cold expression freezes. {{L2}} His brow gives a sharp twitch; then his pale cool eyes narrow and lock downward toward lower frame right."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with subtle knee weight on wooden planks and a light silk sleeve rustle.",
+  "upstream_flags": []
+}

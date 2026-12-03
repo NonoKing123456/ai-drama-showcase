@@ -1,0 +1,12 @@
+{
+  "seg_id": "EP01_G01",
+  "length_frames": 175,
+  "shot_count": 3,
+  "total_words": 458,
+  "detail_words": 226,
+  "ref_image_count": 6,
+  "prompt_sha256": "8922805a4313e1ba",
+  "status": "PASS",
+  "errors": [],
+  "warnings": []
+}

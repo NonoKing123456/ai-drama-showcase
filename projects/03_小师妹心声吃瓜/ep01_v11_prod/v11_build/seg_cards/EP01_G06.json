@@ -1,0 +1,387 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G06",
+  "short_seg_id": "G06",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G05",
+    "shot": "S14",
+    "intent": "栽赃蒙太奇一：贴地特写拍绣鞋暗勾绊住黑靴、脚踝骤歪打滑失衡",
+    "end_state": "姜离双脚黑靴擦着深色木地板打滑失衡前倾、脚跟离地，苏婉儿绣鞋顺势无痕缩回素白裙底（全程锁定地面脚踝，不拍上半身与账册飞落）。",
+    "physical_action": "90度贴地特写定镜，苏婉儿素白裙底绣鞋悄然探出半寸轻勾即收，姜离黑靴鞋尖撞鞋拌住、脚踝骤歪打滑失衡。",
+    "characters": [
+      "su_waner",
+      "jiang_li"
+    ],
+    "props": [],
+    "facing": "left",
+    "cam_view": "90",
+    "composition_type": "insert_macro",
+    "caption_mode": "silent",
+    "dialogue": "",
+    "summary": "紧承上段 G05 末镜 S14（栽赃蒙太奇一：贴地特写拍绣鞋暗勾绊住黑靴、脚踝骤歪打滑失衡） 空间:90°/left/insert_macro"
+  },
+  "next_beat_preview": {
+    "seg_id": "G07",
+    "shot": "S18",
+    "intent": "沈清寒廊口入画，低仰镜头立上位威压",
+    "start_state": "左侧雕花长窗斜光被修长身影切暗，沈清寒已踏入廊口停在姜离膝前两尺，雪白银纹道袍下摆垂落静止。",
+    "physical_action": "沈清寒负手挺立，雪袍无风微垂，微微垂首以冷峻视线俯视画右下方的姜离。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "single",
+    "summary": "衔接下段 G07 首镜 S18（沈清寒廊口入画，低仰镜头立上位威压） 空间:180°/three_quarter_right/single"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 192,
+  "raw_frames": 187,
+  "gen_sec": 8.0,
+  "shot_count": 3,
+  "has_ref_audio": true,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "su_waner",
+        "costume_state": "base",
+        "file": "char_su_waner_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "prop",
+        "prop_key": "OLD_LEDGER",
+        "file": "PROP_05_宗门旧账册.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "prop",
+        "prop_key": "DUCK_PAPER",
+        "file": "PROP_03_烤鸭300油纸.png"
+      },
+      {
+        "tag": "<Picture 6>",
+        "role": "prop",
+        "prop_key": "IRON_TOKEN",
+        "file": "PROP_04_沾灰朱砂寒铁牌.png"
+      }
+    ]
+  },
+  "ref_audios": [
+    {
+      "audio_tag": "<Audio 1>",
+      "speaker_tag": "S1",
+      "char_key": "su_waner",
+      "subject_tag": "<Subject 2>",
+      "file": "voice_su_waner.wav",
+      "voice_desc": "a young woman in her early twenties with a soft, delicate, sweet voice",
+      "pronoun": "she"
+    }
+  ],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S17",
+      "shot_index": 3,
+      "speaker": "su_waner",
+      "subject_tag": "<Subject 2>",
+      "speaker_tag": "S1",
+      "audio_tag": "<Audio 1>",
+      "mode": "speak",
+      "post_dub": false,
+      "text": "呀！师妹怎将寒铁牌藏进袖中！",
+      "in_frame": true,
+      "emotion": "影后假惊哭腔",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a young woman in her early twenties with a soft, delicate, sweet voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 2>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "su_waner",
+      "name_cn": "苏婉儿",
+      "who_en": "the gentle senior female disciple",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "prop",
+      "prop_key": "OLD_LEDGER",
+      "name_cn": "旧账册",
+      "desc_en": "the worn blue-cloth bound sect ledger",
+      "picture_tag": "<Picture 4>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "prop",
+      "prop_key": "DUCK_PAPER",
+      "name_cn": "烤鸭油纸",
+      "desc_en": "the oil paper sheet with a plump roast duck sketch and bold red \"300\" stamp",
+      "picture_tag": "<Picture 5>",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 6>",
+      "kind": "prop",
+      "prop_key": "IRON_TOKEN",
+      "name_cn": "寒铁牌",
+      "desc_en": "the dark matte cold iron token with fine ash and a dry square vermilion stamp mark",
+      "picture_tag": "<Picture 6>",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S15",
+      "shot_index": 1,
+      "act": "act2",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 44,
+      "gen_sec": 1.833,
+      "edit_sec": 1.8,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_right",
+      "camera_move": "shake_slightly",
+      "pace": "fast",
+      "characters": [
+        "jiang_li",
+        "su_waner"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 2>"
+      ],
+      "props": [
+        "OLD_LEDGER",
+        "DUCK_PAPER"
+      ],
+      "prop_subjects": [
+        "<Subject 4>",
+        "<Subject 5>"
+      ],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "栽赃蒙太奇二：贴身半步内被绊前扑摔跪在苏婉儿脚前、账册油纸散落两人脚间",
+      "start_state": "0度近距双人中景，两人贴身不足半步、肘肩相近：首帧姜离直立迈步紧贴苏婉儿粉白裙摆旁，被绊瞬间重心失控猛地向前扑跌，怀中宗门旧账册脱手甩出。",
+      "action_beat": "姜离直接扑摔跪倒在苏婉儿脚前半步的深色木地板上、双手撑地急抓散落纸页；旧账册啪地摔开，烤鸭300油纸飘落平铺在两人脚间。苏婉儿就在原地半步内顺势俯身蹲下，宽大粉白莲纹广袖一拂假意搀扶拢纸，顺势遮住视线盲区。",
+      "end_state": "姜离低头手忙脚乱扒拉两人脚间的烤鸭油纸，苏婉儿就在原地半步内贴身蹲在她右侧、借垂落广袖严实挡住姜离前襟与纸堆旁。",
+      "physical_action": "0度近距双人中景，两人贴身不足半步、肘肩紧邻：姜离直立迈步紧贴苏婉儿裙摆被绊后直接前扑摔跪在苏婉儿脚前半步木地板上，账册与烤鸭300油纸散落两人脚间；苏婉儿原地半步内顺势俯身扫过宽袖假意搀扶遮挡。"
+    },
+    {
+      "shot": "S16",
+      "shot_index": 2,
+      "act": "act2",
+      "cut_frame": 44,
+      "cut_ts": "00:01.833",
+      "gen_frames": 47,
+      "gen_sec": 1.958,
+      "edit_sec": 1.9,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MCU",
+      "camera_height_angle": "high_down",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_left",
+      "camera_move": "push_in",
+      "pace": "fast",
+      "characters": [
+        "su_waner",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 2>",
+        "<Subject 1>"
+      ],
+      "props": [
+        "IRON_TOKEN"
+      ],
+      "prop_subjects": [
+        "<Subject 6>"
+      ],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "栽赃蒙太奇三：紧贴高位近景白莲花冷笑露馅、右手将寒铁牌滑塞姜离衣缘袖边留角不拿走",
+      "start_state": "0度紧贴高位双人近景（两人肩距极近、全程固定单一机位角度防左右手跳变）：画左姜离埋头急抓脚边散落纸页浑然不觉；画右紧贴半步内假意搀扶俯身的苏婉儿低垂眼帘，素白广袖遮在两人之间。",
+      "action_beat": "苏婉儿低垂的眼底倏然闪过一丝阴冷狡黠的算计微光，唇角极快勾起一抹得逞冷笑；宽袖遮挡下，她的右手将乌沉沾灰的朱砂寒铁牌顺势滑塞进姜离前襟衣缘与散落纸堆袖边，刻意让寒铁牌一角明显露在姜离衣缘袖边、并不拿走，随即右手利落收回、冷笑瞬收。",
+      "end_state": "寒铁牌一角明显露在姜离前襟衣缘袖边，苏婉儿右手收回、脸上的阴冷冷笑瞬间收净、神色骤转惊慌准备退半步起身发难。",
+      "physical_action": "0度紧贴高位双人近景（固定单一机位），两人肩距极近：画左姜离埋头抓纸，画右贴身半步内假意搀扶的苏婉儿眼底闪过阴冷狡黠微光并极快勾起得逞冷笑，宽袖遮挡下右手将寒铁牌滑塞到姜离前襟衣缘/散落纸堆袖边并让其一角明显露出、不拿走，随即收回右手、冷笑瞬收。"
+    },
+    {
+      "shot": "S17",
+      "shot_index": 3,
+      "act": "act2",
+      "cut_frame": 91,
+      "cut_ts": "00:03.792",
+      "gen_frames": 101,
+      "gen_sec": 4.208,
+      "edit_sec": 4.1,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_left",
+      "camera_move": "pedestal_up",
+      "pace": "fast",
+      "characters": [
+        "su_waner",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 2>",
+        "<Subject 1>"
+      ],
+      "props": [
+        "IRON_TOKEN",
+        "DUCK_PAPER"
+      ],
+      "prop_subjects": [
+        "<Subject 6>",
+        "<Subject 5>"
+      ],
+      "caption_mode": "speak",
+      "speaker": "su_waner",
+      "dialogue": "呀！师妹怎将寒铁牌藏进袖中！",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "白莲花退半步起身秒切影后变脸、右手食指直指姜离袖边寒铁牌早起拍完整告状",
+      "start_state": "0度贴身双人中景（两人相距半步内）：画左姜离跪地抓着烤鸭300油纸，前襟衣缘袖边明显露出一角乌沉寒铁牌；画右苏婉儿就在姜离身侧骤然退半步起身，秒切双眉紧蹙、眼眶泛红、楚楚可怜又满脸震惊委屈的影后变脸，右手伸出食指直指姜离衣缘袖边露出的寒铁牌、左手自然贴身垂落。",
+      "action_beat": "镜头随苏婉儿退半步起身抬升，她右手食指稳稳直指姜离衣缘袖边露出的寒铁牌（不持牌、左手贴身垂落），镜初早起拍便以尖细假惊、委屈哭腔的急促语速完整说出「呀！师妹怎将寒铁牌藏进袖中！」；画左就在她身旁跪地的姜离骤然僵住，低头一瞥衣缘袖边的寒铁牌、随即猛抬头满脸错愕，廊口斜光随之暗沉。",
+      "end_state": "台词完整落定留足余韵，苏婉儿右手仍直指姜离衣缘袖边露出的寒铁牌、蹙眉红眼作委屈状，姜离就在她身旁僵跪原地猛抬头满脸错愕。",
+      "physical_action": "0度贴身双人中景，苏婉儿在姜离身侧骤然退半步起身，秒切双眉紧蹙、眼眶泛红、楚楚可怜又满脸震惊委屈的影后变脸，右手伸出食指直指姜离衣缘袖边露出的寒铁牌（左手贴身垂落），镜初早起拍急促完整惊呼告状；身旁跪地的姜离僵住低头看寒铁牌、随即猛抬头满脸错愕。"
+    }
+  ]
+}

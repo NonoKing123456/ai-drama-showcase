@@ -1,0 +1,29 @@
+{
+  "project": "十亿开凶匣_EP01_v7_V02动作嵌套精修版",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "V02_动作嵌套激将",
+      "length_frames": 90,
+      "cut_sec": 2.9,
+      "ref_images": [
+        "inputs/v7_keyframes/V02_rack.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, rich fluid dynamic acting breaking freely out of the opening still pose, stylized 2.5D semi-impasto 3D Chinese donghua movie cinematography, 9:16 vertical framing, stormy dark luxury penthouse with cold blue lightning flashing outside the tall glass windows. From 0.0s to 0.6s the camera focuses on the dark-crimson mist curling out of the foreground black sandalwood casket, then smoothly racks focus and glides forward with subtle lateral arc onto the solitary crimson-gowned woman behind the pedestal. Continuous expressive body acting throughout her entire speech: from 0.5s to 1.6s she steps gracefully forward half a step toward the pedestal, leaning slightly in as her slender right hand rises to lightly trace the rim of the steaming casket, glancing down at the crimson mist before snapping her cold amber eyes sharply up to lock onto the camera; from 1.6s to 3.3s she tilts her head with icy disdain, sweeps her sheer dark-gold crimson sleeve outward in a crisp, mocking palm-up 'go right ahead' inviting gesture toward the casket while smoothly shifting her weight sideways half a step to yield the box, her cold smirk deepening as her pearl hairpin tassels and dark hair sway naturally with every turn of her shoulders. Voice lock: icy, sharp, commanding low Mandarin female voice strictly matching <Audio 1>, every single Chinese syllable pronounced crisply and clearly at a brisk 5.0 characters per second. Starting at 0.7s she speaks forcefully with razor-sharp synchronized lip motion: <d>[Chinese] \"匣里封的不是血印，是怨煞。敢撕，请便！\"</d>.\noverall_soundscape: Eerie low hissing crimson mist from the casket, soft silk sleeve rustle and delicate heel step on marble, crisp icy commanding Mandarin female voice matching <Audio 1>, storm rain drumming outside glass and distant low thunder.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

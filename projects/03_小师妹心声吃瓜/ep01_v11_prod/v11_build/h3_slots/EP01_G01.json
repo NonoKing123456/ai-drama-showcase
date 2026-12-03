@@ -1,0 +1,33 @@
+{
+  "seg_id": "EP01_G01",
+  "summary": "<Subject 1> sprints hugging <Subject 5> and <Subject 6> until <Subject 2> catches her collar.",
+  "env_details": {
+    "WSTEPS_0": "jade steps, balustrades, vermilion archway, mist",
+    "WSTEPS_180": "reverse archway, jade steps, stone pillars"
+  },
+  "line_tones": {
+    "L1": "gleeful, playful"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "Eye-level medium close-up in <Subject 3>: <Subject 1> centered, facing three-quarter right, sprints hugging <Subject 5> and <Subject 6>.",
+      "camera": "The camera pulls out.",
+      "beats": "<Subject 6> bounces, showing its dry square vermilion stamp mark. {{L1}} Beaming with lively expressive delivery, she eyes <Subject 6> in her arms while hurrying straight toward the stone step corner."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium long shot in <Subject 4> of <Subject 2> centered, facing three-quarter left, stepping out.",
+      "camera": "The camera pushes in.",
+      "beats": "Stepping out from behind the stone corner with a cool, composed expression as wind stirs his hem, <Subject 2> drops his glance and lifts his right hand to intercept."
+    },
+    {
+      "shot_index": 3,
+      "framing": "a high-angle medium two-shot in <Subject 3> with <Subject 1> lunging forward from frame left hugging <Subject 5> and <Subject 2> angled at frame right.",
+      "camera": "The camera shakes slightly.",
+      "beats": "<Subject 2> sidesteps half a pace, reaches over her shoulder, and snatches <Subject 1> cleanly by the back collar with his right hand, yanking her to an abrupt midair halt. <Subject 1> freezes suspended off the steps, clutching <Subject 5> tightly as she tilts her chin up wide-eyed."
+    }
+  ],
+  "soundscape": "Mountain breeze across stone steps, brisk footsteps, fluttering paper, silk swish, sharp collar tug, faint boot scuff.",
+  "upstream_flags": []
+}

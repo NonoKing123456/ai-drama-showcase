@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the gentle senior female disciple, as shown in <Picture 4>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 3> is the young female disciple, as shown in <Picture 5>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 4> is the side-angle wooden palace corridor environment shown in <Picture 1>, featuring floorboards, lattice windows, vermilion pillars.
+<Subject 5> is the wooden palace corridor environment shown in <Picture 2>, featuring planks, right lattice windows, left vermilion pillars.
+<Subject 6> is the dark matte cold iron token with fine ash and a dry square vermilion stamp mark, as shown in <Picture 6>.
+
+summary:
+[reference generation] <Subject 1> glares at <Subject 2>, stooping to pinch <Subject 6> from <Subject 3>'s cuff.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 4> (appears in [Shot 1], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 6> (appears in [Shot 2], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] Eye-level medium long three-shot in <Subject 4>: <Subject 1> left facing right, hands behind; <Subject 3> kneels bowed centered; <Subject 2> right facing three-quarter left. The camera arcs right. Knuckles clenching behind, <Subject 1> sweeps a cold gaze right. <Subject 2> stiffens in profile, startled still as her eyes flicker in alarm, then drops her lashes, knitting her brows in feigned sorrow as her smile fades.
+[Shot 2] At 00:02.208, the camera cuts to a high-angle close-up in <Subject 5> of <Subject 3> kneeling centered, three-quarter left, head bowed, <Subject 6> peeking from her cuff. The camera holds a static shot. Feeling wrist heat, <Subject 3> winces, knitting brows. Right fingertips graze <Subject 6> and recoil; enduring the sting, she secretly bares her teeth in a grimace, hunches her shoulders, and darts bright, sly glances left to watch.
+[Shot 3] At 00:05.208, the camera cuts to an eye-level medium two-shot in <Subject 4>: <Subject 1> left facing right, <Subject 3> kneeling right, <Subject 6> peeking from cuff. The camera pedestals down cleanly. <Subject 1>'s gaze darkens coldly. Wide sleeves draping, <Subject 1> stoops to pinch <Subject 6> at <Subject 3>'s cuff with two fingers as she freezes.
+
+overall_soundscape:
+Quiet sunlit corridor ambience with soft silk sleeve rustles and a faint metallic tap.
+
+non_diegetic_music:
+N/A

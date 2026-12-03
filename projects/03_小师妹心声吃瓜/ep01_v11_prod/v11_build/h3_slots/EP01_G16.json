@@ -1,0 +1,33 @@
+{
+  "seg_id": "EP01_G16",
+  "summary": "<Subject 1> curtsies to <Subject 2> cradling <Subject 5>, receives his cold nod, and walks briskly right cradling <Subject 5> while grazing <Subject 6>.",
+  "env_details": {
+    "CORR_90": "dark floorboards, lattice windows, vermilion pillars, warm sunbeams",
+    "CORR_180": "archway, left lattice windows, right vermilion pillars, golden sidelight"
+  },
+  "line_tones": {
+    "L1": "sweet, tender, falsely apologetic"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium two-shot in <Subject 3>: <Subject 2> stands at frame left facing right, hands clasped behind; <Subject 1> stands at frame right facing left, cradling <Subject 5> lightly in her left arm with her right arm hanging straight.",
+      "camera": "The camera pulls out.",
+      "beats": "<Subject 1> first lifts her eyes to gaze pitifully at <Subject 2> for a beat, then drops her lashes and dips into a formal curtsy toward <Subject 2> while cradling <Subject 5> in her left arm. {{L1}} Speaking cleanly toward frame left with crisp articulation, she holds the curtsy taut as <Subject 2> looks down coldly."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, hands clasped behind.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 2> keeps his face flinty and unyielding, giving one curt downward nod of dismissal as his cold pale gaze locks coldly toward frame front-right."
+    },
+    {
+      "shot_index": 3,
+      "framing": "an eye-level medium profile shot in <Subject 3>, <Subject 1> waist to shoulders facing right, cradling <Subject 5> in her left arm with <Subject 6> at her right waist facing the camera.",
+      "camera": "The camera trucks right briskly.",
+      "beats": "As <Subject 1> strides briskly right cradling <Subject 5> in her left arm, the fingertips of her hanging right hand toward the camera brush sharply past <Subject 6> at her right waist; her stride quickens by half a beat as she sweeps out of frame right."
+    }
+  ],
+  "soundscape": "Quiet wooden corridor ambience, crisp silk rustle, hurried footsteps on floorboards, and a sharp fingertip graze on jade.",
+  "upstream_flags": []
+}

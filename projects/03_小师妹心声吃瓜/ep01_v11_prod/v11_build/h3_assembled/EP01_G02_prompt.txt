@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the young female disciple, as shown in <Picture 4>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 3> is the reverse jade stone stairway environment shown in <Picture 1>, featuring pale jade steps, carved marble balustrades, drifting mist.
+<Subject 4> is the jade stone stairway environment shown in <Picture 2>, featuring jade stairway corner, white marble archway, drifting mist.
+<Subject 5> is the oil paper sheet with a plump roast duck sketch and bold red "300" stamp, as shown in <Picture 5>.
+<Subject 6> is the worn blue-cloth bound sect ledger, as shown in <Picture 6>.
+
+summary:
+[reference generation] <Subject 5> slaps onto <Subject 1>'s chest; he flicks it off and drops <Subject 2>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1], [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 2], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Crisp morning sunlight falls at a 45-degree angle from a clear sapphire sky across the pale jade stone stairway and drifting mountain mist, creating clean specular highlights.
+[Shot 1] An eye-level extreme close-up insert in <Subject 3> framing <Subject 1>'s spotless white silk chest, face out of frame. The camera holds a static shot. <Subject 5> sails up from below, flips halfway, and slaps flat at center with a dry paper snap. Its crinkled corner trembles, the plump duck sketch and dry bold red "300" stamp stark on silver embroidery.
+[Shot 2] At 00:01.625, the camera cuts to a high-angle medium two-shot in <Subject 4>: <Subject 2> at frame left hugs <Subject 6> while <Subject 1> at frame right facing three-quarter left suspends her by her back collar with his right hand. The camera arcs left. Knitting his brows slightly in distaste, <Subject 1> casts a cold, fastidiously disgusted glare down at the oil-paper on his chest, then pinches <Subject 5> with two left fingers and flicks it off with a crisp snap to flutter onto <Subject 6>. <Subject 2> hangs stiff midair at frame left, jaw set, wide-eyed, collar taut.
+[Shot 3] At 00:03.458, the camera cuts to a low-angle medium two-shot in <Subject 4>: <Subject 2> at frame left clutches <Subject 6> while <Subject 1> towers at frame right facing three-quarter left, holding her collar with his right hand. The camera tilts down. Brows furrowed tightly in disgust and cold eyes brimming with fastidious revulsion, <Subject 1> brushes his chest twice with the back of his left hand, silk swishing. Then his right hand crisply releases her back collar, dropping <Subject 2> toward the steps, sleeves flaring, boots reaching down.
+
+overall_soundscape:
+Pure dry natural foley on open stone steps: crisp paper slap, taut collar rustle, sharp finger flick, brisk silk brush, flaring sleeve swish, and quiet outdoor air.
+
+non_diegetic_music:
+N/A

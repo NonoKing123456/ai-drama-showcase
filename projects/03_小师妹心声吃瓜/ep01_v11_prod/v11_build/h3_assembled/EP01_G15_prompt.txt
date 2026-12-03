@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the gentle senior female disciple, as shown in <Picture 3>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 2> is the side-angle wooden palace corridor environment shown in <Picture 1>, featuring dark wooden floorboards, carved lattice wall, vermilion pillars, warm slanting sunbeams.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 2>, featuring dark wooden planks, carved right lattice windows, tall left vermilion pillars, golden side light.
+<Subject 4> is the plain white silk handkerchief, as shown in <Picture 4>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] Exposed by a matte vermilion seal-paste smudge on her sleeve, a rattled <Subject 1> briskly dabs at it with <Subject 4> to cover the slip.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 3> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level insert close-up in <Subject 2> of <Subject 1>'s hanging pale silk left sleeve centered in sunlight, with <Subject 1> toward frame right facing left. The camera pushes in briskly. As the wide sleeve sways in the sunbeam, a sharp matte vermilion seal-paste smudge stands out along its pale inner hem. Inside the cuff, <Subject 1>'s tense wrist twitches sharply before her fingers clamp tight, snapping the sheer folds still to lock the vermilion mark center-frame.
+[Shot 2] At 00:02.250, the camera cuts to a slightly high-angle medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter left, her left forearm raised slightly to chest height as her right hand brings <Subject 4> briskly to her left sleeve. The camera arcs right. A flash of fluster crosses <Subject 1>'s eyes and her inner brows knit faintly as her right hand presses folded <Subject 4> onto the vermilion seal-paste smudge, gives one brisk wipe, and pulls back. Immediately she lifts her dewy eyes toward frame left, knitting her brow into a tender, aggrieved curve while hurriedly forcing an innocent, ingratiatingly apologetic smile. <Subject 1> (S1), a young woman in her early twenties with a soft, delicate, sweet voice whose timbre follows <Audio 1>, says in a rushed, flustered yet sweet, slightly pleading tone at a natural pace, <d>[Chinese] 定是烘账炭盆太近，串了印泥。</d> She speaks toward frame left with expressive, pleading lip movement.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a brisk rustle of silk sleeves and crisp cloth dabbing.
+
+non_diegetic_music:
+N/A

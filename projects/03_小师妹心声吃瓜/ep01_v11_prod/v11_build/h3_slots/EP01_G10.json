@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G10",
+  "summary": "<Subject 1> kneels clutching <Subject 6> and <Subject 5>, then glances ruefully at <Subject 2> holding <Subject 7>.",
+  "env_details": {
+    "CORR": "dark wooden planks, lattice windows, vermilion pillars",
+    "CORR_90": "long wooden planks, lattice windows, vermilion pillars"
+  },
+  "line_tones": {
+    "L1": "possessive, aggrieved",
+    "L2": "gossipy, pitched-up, dramatic"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A high-angle medium shot in <Subject 3> of <Subject 1> kneeling centered facing three-quarter left, clutching <Subject 6> and flat <Subject 5> with its dry square vermilion stamp mark against her chest.",
+      "camera": "The camera pulls out steadily.",
+      "beats": "Quiet and guarded, her bright eyes glance down protectively. {{L1}} Her head dips in a meek crouch."
+    },
+    {
+      "shot_index": 2,
+      "framing": "an eye-level medium two-shot in <Subject 4> with corridor entrance at frame left, inner palace exit at frame right, and <Subject 1> kneeling center facing right.",
+      "camera": "The camera pans right steadily.",
+      "beats": "<Subject 1> darts a timid, rueful glance rightward. {{L2}} Following her gaze, <Subject 1> shifts to left foreground; <Subject 2> stands at right mid-background, left arm relaxed, right hand holding <Subject 7> steady, keeping a quiet, composed expression with a still, unmoving mouth and mild modest smile."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a soft rustle of oil paper, cloth ledger edges, and silk sleeves against wooden floorboards.",
+  "upstream_flags": []
+}

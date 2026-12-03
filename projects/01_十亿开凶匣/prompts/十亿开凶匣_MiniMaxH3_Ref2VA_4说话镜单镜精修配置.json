@@ -1,0 +1,62 @@
+{
+  "project": "十亿开凶匣_EP01_Ref2VA_4说话镜单镜精修",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "turbo_steps": 4,
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "S02A_女主清冷警告",
+      "length_frames": 124,
+      "ref_images": [
+        "outputs/planA_keyframes/S02A.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken shot strictly matching <Picture 1> in composition, lighting, color palette, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Medium chest-up close-up of the solitary female protagonist in dark crimson gold-embroidered velvet attire against the rainy dark penthouse window. Restrained, steady slow push-in with clean natural cinematic lighting and smooth matte-porcelain skin shading. Voice lock: she speaks strictly with the icy, low, regal commanding female voice timbre of <Audio 1>. From 0.0s to 0.4s she remains poised and silent with lips gently closed, her cold amber eyes glancing slightly down-left before calmly lifting her gaze toward the front-left. From 0.4s to 4.7s her white-jade dragon hairpin pearl tassels sway faintly as she delivers her calm warning with crisp, natural, frame-accurate jaw and lip synchronization, pausing cleanly for 0.35s after the opening address: <d>[Chinese] \"林少，匣里镇着江城百年前的怨煞。\"</d>. From 4.7s to 5.17s her lips close smoothly back into serene icy composure while soft rain streaks dimly outside the dark glass behind her.\noverall_soundscape: Clean close-mic icy commanding female voice strictly matching <Audio 1> with natural quiet breath, faint muffled rain tapping on distant glass window.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S01B_林少狂妄挑衅",
+      "length_frames": 90,
+      "ref_images": [
+        "outputs/planA_keyframes/S01B.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken shot strictly matching <Picture 1> in composition, dark rainy penthouse lighting, color palette, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Medium close-up on the left of the arrogant young man in a tailored black suit, fixed camera with subtle natural handheld breathing. Voice lock: he speaks strictly with the cocky, arrogant young male voice timbre of <Audio 1>. From 0.0s to 0.3s he raises his left hand to adjust his cuff, flashing his antique gold mechanical watch, eyebrows lifting with mocking disdain as he glances sharply front-right. From 0.3s to 3.2s he delivers his taunt with crisp, natural lip-sync and smug head inclination, emphasizing the stressed words: <d>[Chinese] \"怎么，一个穷酸修复师，也想截胡？\"</d>. From 3.2s to 3.75s his lips settle into a silent condescending smirk.\noverall_soundscape: Clean arrogant young male voice strictly matching <Audio 1>, faint fabric cuff rustle, subtle muffled rain outside glass.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S08B_林少瘫跪求饶",
+      "length_frames": 107,
+      "ref_images": [
+        "outputs/planA_keyframes/S08B.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken shot strictly matching <Picture 1> in composition, moody dark-blue and warm-ember lighting, color palette, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. High-angle close-up pushing slowly downward onto the terrified young man collapsed on his knees on the marble floor, damp messy hair clinging to his pale sweat-drenched forehead, bloodshot eyes wide open and trembling violently as he stares desperately up-right in sheer mortal dread. Voice and acting lock: he speaks strictly with the terrified, cracking, trembling, breathless begging voice and panicked prosody of <Audio 1> — voice breaking with raw fear, sobbing urgency, and frantic stammering, zero calmness or arrogance. From 0.0s to 0.35s he draws a sharp, trembling, panicked gasp as his shoulders shudder uncontrollably. From 0.35s to 4.15s his face contorts in breakdown terror, eyes glistening and brows knitted tightly in desperate pleading, stammering breathlessly at urgent panicked speed with exact synchronized jaw and lip motion: <d>[Chinese] \"大、大师饶命！十亿、二十亿我都给，求您收手！\"</d>. From 4.15s to 4.46s his lips stay parted, trembling with ragged frightened breaths.\noverall_soundscape: Raw terrified trembling male voice strictly matching <Audio 1>'s fearful cracking tone, sharp panicked gasps, shaky sobbing breath, faint muffled storm rain in the quiet hall.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "S10_女主血印终极逼问",
+      "length_frames": 209,
+      "ref_images": [
+        "outputs/planA_keyframes/S10.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Single continuous unbroken shot strictly matching <Picture 1> in composition, dark-gold ember rim lighting, cold rainy background, and stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing. Slight low-angle chest-up close-up of the solitary heroine with a slow, ominous push-in, clean filmic lighting with zero color distortion. Voice lock: she speaks strictly with the icy, low, commanding regal female voice timbre of <Audio 1>. From 0.0s to 0.55s she gazes coldly down into the camera in heavy silence while her slender fingers slowly twirl the glowing white-jade dragon hairpin before her chest and her dark hair drifts gently. From 0.55s to 7.3s she delivers her chilling ultimatum slowly with crisp, frame-accurate lip-sync, deliberately pausing 0.65s while stopping the hairpin spin after the first phrase, then dropping her pitch colder and pausing 0.45s before landing the final stressed words: <d>[Chinese] \"我要的，是你们林家十年前——从谢家老宅偷走的……那半块，血印。\"</d>. From 7.3s to 8.71s her lips close sharply as cold amber determination flashes in her eyes, and she smoothly flicks the white-jade dragon hairpin horizontally across the foreground, sweeping a crisp, controlled dark-gold light arc across the frame.\noverall_soundscape: Clean icy commanding female voice strictly matching <Audio 1> with clear dramatic breath pauses, subtle low ambient hum, faint muffled rain, culminating at 7.4s in a clean metallic blade-sweep whoosh.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

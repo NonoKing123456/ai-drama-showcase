@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring reverse wooden corridor archway, carved left lattice windows, tall right vermilion pillars, warm golden side light.
+<Subject 5> is the folded sect-withdrawal contract paper, as shown in <Picture 5>.
+
+summary:
+[reference generation] In the sunlit wooden corridor, kneeling <Subject 1> clutches <Subject 5> and glances eagerly up-left, while <Subject 2> gazes coldly down-right and sweeps his sleeve forward.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A high-angle medium close-up in <Subject 3> of <Subject 1> kneeling centered on the dark wooden planks, facing three-quarter left while holding <Subject 5> against her chest with both hands. The camera arcs right. <Subject 1>'s shoulders drop in sudden relief as her fingers tighten on <Subject 5>. She tilts her face up toward frame front-left, her fox eyes brightening eagerly. Then she leans subtly forward, warm sunlight glinting across her expectant gaze.
+[Shot 2] At 00:03.250, the camera cuts to a low-angle medium shot in <Subject 4> of <Subject 2> standing centered with hands clasped behind his back, facing three-quarter right between the left lattice windows and right vermilion pillars. The camera holds a static shot. <Subject 2> lifts his lashes to look coldly down toward frame lower-right. A faint chill tightens his brow and cold pale eyes as he draws his right hand forward, sweeping his wide sleeve out with two slender fingers extended down-right.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a soft relieved breath, crisp rustle of folded paper, and a brisk silk sleeve sweep.
+
+non_diegetic_music:
+N/A

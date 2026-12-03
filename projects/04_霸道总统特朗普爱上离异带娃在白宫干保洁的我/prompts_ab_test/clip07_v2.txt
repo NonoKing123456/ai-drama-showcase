@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office angle in <Picture 1>, with left window light, dark parquet floor, arched cream double door at center-left, and carved side table at center-right.
+<Subject 2> is the Oval Office environment in <Picture 2>, with right arched windows casting golden sunset light, dark parquet floor, oval rug, and Resolute Desk on the left.
+<Subject 3> is the heavyset older Western man in <Picture 3>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the gold-trimmed black metal card reading "100" in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 4> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 3> thrusts <Subject 5> toward <Subject 4>, <Subject 4> flicks <Subject 5> back, and <Subject 3> freezes in smitten awe.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 3> (appears in [Shot 1], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 5> (appears in [Shot 1], [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in live-action 35mm cinema film shot on ARRI Alexa Mini LF with warm golden-hour sunset sunlight and natural film grain style. Warm golden sunset rays pour through the tall arched windows, casting warm rim highlights across subjects and long crisp window-pane light bands over the dark parquet floor and oval rug.
+[Shot 1] A slight low-angle medium close-up in <Subject 1>: <Subject 3> stands right of center facing left, right hand holding <Subject 5>. Stepping left as the camera trucks left, <Subject 3> lifts his chin with smug brows and briskly flicks <Subject 5> toward frame left. <Subject 3> (S1), an older man with a booming voice whose timbre follows <Audio 1>, says domineeringly at a steady pace, <d>[Chinese] 这卡归你，别干了！</d>
+[Shot 2] At 00:02.200, the camera cuts to an eye-level close-up in <Subject 2> of <Subject 4> on the left, facing right with empty hands. The camera holds a static shot. As <Subject 5> enters from an outstretched hand at frame right, <Subject 4>'s gloved fingers crisply flick <Subject 5> back right out of frame. Turning left with furrowed brows, <Subject 4> (S2), a young woman with a deadpan voice whose timbre follows <Audio 2>, says briskly, <d>[Chinese] 我有社保，别挡道。</d>
+[Shot 3] At 00:04.100, the camera cuts to an eye-level close-up in <Subject 1> of <Subject 3> right of center, facing left. The camera pulls out slowly. First, <Subject 3> freezes with wide blank eyes, high brows, and slack jaw; then his eyes soften and gleam in infatuation.
+
+overall_soundscape:
+Crisp shoe step, sharp card flick, rubber-glove snap, quiet breath, and calm indoor room tone.
+
+non_diegetic_music:
+N/A

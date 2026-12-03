@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the young female disciple, as shown in <Picture 4>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 3> is the reverse jade stone stairway environment shown in <Picture 1>, featuring elevated pale jade steps, carved white balustrades, drifting mountain mist, crisp morning sunlight.
+<Subject 4> is the jade stone stairway environment shown in <Picture 2>, featuring pale jade stone stairway, carved jade gate corner, side corridor archway, drifting mist, bright morning sunbeams.
+<Subject 5> is the worn blue-cloth bound sect ledger, as shown in <Picture 5>.
+<Subject 6> is the folded sect-withdrawal contract paper, as shown in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] On the jade stairway, <Subject 1> coldly sends <Subject 2> to the accounting hall; clutching <Subject 5> and <Subject 6>, she darts off while he follows behind.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Crisp morning sunlight falls at a 45-degree angle from a clear sapphire sky across the pale jade stone stairway and drifting mountain mist, creating clean specular highlights.
+[Shot 1] A low-angle medium close-up in <Subject 3> of <Subject 1> on the high steps, facing three-quarter left. The camera holds a static shot. <Subject 1> drops his fingertips beside his sleeve, locking his icy gaze downward toward frame left. <Subject 1> (S1), a man in his late twenties with a deep, cool, low-pitched voice whose timbre follows <Audio 1>, says in a cold, deliberate, commanding tone at a slow, deliberate pace, <d>[Chinese] 站稳。去账房。</d> As his command lands, he lowers his chin slightly, holding a cold, unyielding stance.
+[Shot 2] At 00:02.708, the camera cuts to a high-angle medium shot in <Subject 4> of <Subject 2> half-risen on the steps at frame left, facing three-quarter right. The camera tracks alongside <Subject 2> to the right. Already half-risen, <Subject 2> flashes a forced flattering smile while hugging <Subject 5> and folded <Subject 6> tight to her chest. Immediately pivoting, she bolts briskly toward the corridor entrance at frame right.
+[Shot 3] At 00:04.625, the camera cuts to a low-angle medium long shot in <Subject 3> of <Subject 1> on the upper steps, hands clasped behind his back, facing three-quarter left. The camera pushes in. Watching the side corridor at frame left, <Subject 1> narrows his icy eyes in cool suspicion, then steps down the stone stairs in crisp, deliberate strides.
+
+overall_soundscape:
+Crisp morning mountain stairway ambience with a mountain breeze, brisk boot steps scuffing and pattering across jade stone, rustling robes and paper, and steady footsteps following behind.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,32 @@
+{
+  "schema": "v11_2_model_routing",
+  "description": "全链路模型分级路由（Tier 0=Python确定性CLI / Tier 1=强推理inherit或pro / Tier 2=快速flash + 首轮flash冲锋/返修自动升舱）",
+  "routes": {
+    "stage0_asset_prompt_draft": "flash",
+    "stage1_beat_architect": "inherit",
+    "stage1_gate0a": "flash",
+    "stage1_drafter": "inherit",
+    "stage1_punchup": "inherit",
+    "stage1_gate0b": "inherit",
+    "stage2_beat_sheet": "inherit",
+    "stage2_meta_skeleton": "flash",
+    "stage2_act_writer": "inherit",
+    "stage2_gate1_fix": "flash",
+    "stage2_drama_review": "inherit",
+    "stage2_act_redo": "inherit",
+    "stage2_small_patch": "flash",
+    "stage2_large_patch": "inherit",
+    "stage2_external_chief_director": "inherit",
+    "stage3_slot_write_r1": "flash",
+    "stage3_gate_fix": "flash",
+    "stage3_blind_review": "flash",
+    "stage3_cross_pack_audit": "inherit",
+    "stage3_refine_r2": "inherit",
+    "stage4_video_blind_audit": "flash"
+  },
+  "escalation_rules": {
+    "stage2_patch_escalate_defect_count": 5,
+    "stage3_escalate_on_round": 2,
+    "stage4_max_clips_per_flash_reviewer": 4
+  }
+}

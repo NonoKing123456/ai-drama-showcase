@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G18",
+  "summary": "In the sunlit wooden corridor, <Subject 1> plucks <Subject 5> from kneeling <Subject 2>, tucks it into his sleeve, and delivers a cold decree.",
+  "env_details": {
+    "CORR_90": "dark wooden floorboards, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light"
+  },
+  "line_tones": {
+    "L1": "cold, crisp, commanding",
+    "L2": "icy, menacing, authoritative"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium two-shot in <Subject 3>, corridor entrance at frame left and inner palace exit at frame right: <Subject 1> stands at frame left facing three-quarter right, and <Subject 2> kneels center-right facing left clutching <Subject 6> and <Subject 5>.",
+      "camera": "The camera trucks right.",
+      "beats": "Lifting his cold eyes to glance over <Subject 2>'s expectant look with brow tips pressed down sternly, <Subject 1> pinches <Subject 5>'s corner with two fingers of his right hand and draws it cleanly from her grasp. Left hugging only <Subject 6>, <Subject 2> gazes up left stunned, arms frozen and expression wide-eyed. {{L1}} Holding <Subject 5> steady, he speaks clearly in a cold, commanding pronouncement."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium close-up in <Subject 4> of <Subject 1> centered, facing three-quarter right, holding <Subject 5> before his chest.",
+      "camera": "The camera pushes in.",
+      "beats": "First, <Subject 1> glances down, rolling <Subject 5> neatly with slender fingers, then tucks it inside his wide sleeve. Directing his cold gaze downward toward front-right, his jaw stays set. {{L2}} His brow ridge drops heavily as his icy eyes lock sharply onto her toward lower frame right, delivering the stern decree with a cold expression."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a crisp paper snap, soft rolling rustle, and gentle silk sleeve brush.",
+  "upstream_flags": []
+}

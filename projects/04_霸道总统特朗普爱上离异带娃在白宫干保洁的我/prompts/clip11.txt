@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the Oval Office in <Picture 1>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 2> is the reverse Oval Office in <Picture 2>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 3> is the young East Asian housekeeper in <Picture 3>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 4> is the heavyset older Western man in <Picture 4>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 5> is the 5-year-old East Asian boy in <Picture 5>, with short black hair, a yellow sweatshirt, and blue denim overalls.
+<Subject 6> is the plump white steamed pork bun in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 5> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 3> hushes <Subject 5> holding <Subject 6>, <Subject 4> laughs approvingly, and <Subject 5> hands <Subject 6> to <Subject 4>.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 6> ([Shot 1], [Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] An eye-level medium close-up in <Subject 1>: <Subject 3> lunges rightward from frame left with quick footsteps on parquet toward lower-center <Subject 5>, who stands still clutching <Subject 6> to his chest, both facing right. The camera trucks right briskly. Pale with knitted brows and panicked eyes, <Subject 3> stoops silently, pressing her gloved hand over <Subject 5>'s mouth with a soft rubber rustle while darting a terrified glance right.
+[Shot 2] At 00:02.300, the camera cuts to a slightly low-angle close-up in <Subject 2>: <Subject 4> stands at center-right, facing left. The camera arcs clockwise with small amplitude. His gaze pauses half a beat; then brows lift high, eyes crinkling as he throws his head back laughing, leaning left with a crisp thumbs-up toward lower left. <Subject 4> (S1), whose timbre follows <Audio 1>, roars heartily in a booming voice at a brisk pace, <d>[Chinese] 哈哈哈，这娃太诚实！</d>
+[Shot 3] At 00:04.500, the camera cuts to a 20-degree high-angle extreme close-up over softly blurred warm golden wood: <Subject 5>'s small hands left, <Subject 4>'s palm right. The camera pans right smoothly. <Subject 5>'s small hands push steaming <Subject 6> forward with a soft pat into <Subject 4>'s open palm. <Subject 5> (S2), whose timbre follows <Audio 2>, calls proudly in a bright child voice at a brisk pace, <d>[Chinese] 叔叔吃，我妈蒸的！</d>
+
+overall_soundscape:
+Quick footsteps on parquet, glove rustle, brisk wool sleeve rustle, soft bun pat into palm, calm room tone.
+
+non_diegetic_music:
+N/A

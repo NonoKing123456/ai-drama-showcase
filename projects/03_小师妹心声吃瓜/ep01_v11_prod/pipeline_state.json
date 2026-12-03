@@ -1,0 +1,72 @@
+{
+  "schema_version": "v9.2",
+  "episode": "EP01",
+  "created_at": "2026-12-02T04:15:48",
+  "updated_at": "2026-12-02T06:18:27",
+  "stages": {
+    "stage1_script": {
+      "status": "pending",
+      "rounds": 0,
+      "note": "",
+      "report": "",
+      "updated_at": ""
+    },
+    "stage2_storyboard": {
+      "status": "circuit_breaker",
+      "rounds": 2,
+      "note": "本版 Stage 2 分镜整体骨架、心声听者错位调度、动作蒙太奇拆解与角色形体签名还原度很高（38/55 镜可直接冻结），但触发 4 类硬红牌需定向微创修复（LOCAL_PATCH）：①【CLIMAX_KILL】三幕节奏严重注水（总长膨胀至",
+      "report": "escalations/stage2_storyboard_20261202_044155.md",
+      "updated_at": "2026-12-02T04:41:55"
+    },
+    "stage3_pack_prompts": {
+      "status": "passed",
+      "rounds": 2,
+      "note": "22/22 PASS, 0 err / 0 warn, dry-run green",
+      "report": "",
+      "updated_at": "2026-12-02T06:18:27"
+    },
+    "stage4_h3_video": {
+      "status": "pending",
+      "rounds": 0,
+      "note": "",
+      "report": "",
+      "updated_at": ""
+    },
+    "stage5_post_edit": {
+      "status": "pending",
+      "rounds": 0,
+      "note": "",
+      "report": "",
+      "updated_at": ""
+    }
+  },
+  "hitl": {
+    "hitl1_script": {
+      "approved": false,
+      "approved_at": "",
+      "note": "",
+      "artifact_sha": ""
+    },
+    "hitl2_storyboard": {
+      "approved": true,
+      "approved_at": "2026-12-02T05:28:33",
+      "note": "外部总导演 8.3/10 复审+3处微调定稿(22包/52镜/137.0s/0孤立单镜)",
+      "artifact_sha": ""
+    },
+    "hitl3_roughcut": {
+      "approved": false,
+      "approved_at": "",
+      "note": "",
+      "artifact_sha": ""
+    }
+  },
+  "rollback_queue": [],
+  "escalations": [
+    {
+      "timestamp": "2026-12-02T04:41:55",
+      "stage": "stage2_storyboard",
+      "rounds": 2,
+      "report": "escalations/stage2_storyboard_20261202_044155.md"
+    }
+  ]
+}

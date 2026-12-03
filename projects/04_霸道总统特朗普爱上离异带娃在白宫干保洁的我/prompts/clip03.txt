@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the side Oval Office in <Picture 1>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 2> is the reverse Oval Office in <Picture 2>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 3> is the Oval Office in <Picture 3>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 4> is the heavyset older Western man in <Picture 4>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 5> is the young East Asian housekeeper in <Picture 5>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 4>'s heel skids rapidly forward off a wet floor, pitching him backward at a sharp angle until <Subject 5> lunges in and arrests his fall by yanking his bright red tie taut.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] Floor-level side-profile extreme close-up in <Subject 1> on glossy wet parquet glowing with sunset reflections: <Subject 4>'s heel strikes a shallow puddle at frame right, instantly loses traction, and rockets rapidly forward-left with the black dress shoe's toe kicking high off the slick wood as a fan of backlit water droplets sprays outward with a sharp wet leather screech and crisp splash. The camera pans swiftly left to chase the flying shoe.
+[Shot 2] At 00:01.600, the camera cuts to a 25-degree left-tilted low-angle medium shot in <Subject 2> of <Subject 4> angled three-quarter left. The camera tracks alongside dynamically. One shoe kicking upward off balance, <Subject 4> pitches steeply backward toward lower-right at a dramatic 40-degree lean, arms flailing wildly upward with frantic wool suit rustling and a sharp air whoosh as blonde strands flare in sunlight and his long red tie whips high toward top-left. Wide-eyed in mid-fall panic, <Subject 4> (S1), whose timbre follows <Audio 1>, yelps in a cracking voice at a rapid pace, <d>[Chinese] 喔喔喔——假新闻！</d>
+[Shot 3] At 00:04.100, the camera cuts to a 15-degree low-angle side-view medium shot in <Subject 3> framing both characters across a wide reach. The camera trucks briskly right and holds steady on impact. On frame right, <Subject 4> hangs suspended mid-fall leaning 45 degrees backward, his chin tilted up in shock. Lunging forward from frame left with quick sneaker squeaks and leaning her weight back into a grounded low stance, <Subject 5> extends her right arm straight out, clamps firmly onto the flying tie mid-air with a crisp rubber-on-silk grip, and snaps the bright red tie into a taut diagonal line from his collar to her fist, halting his fall abruptly mid-air.
+
+overall_soundscape:
+Sharp wet leather skid, crisp water splash, frantic wool rustling, brisk air whoosh, quick sneaker squeaks, sharp taut silk snap, crisp rubber-on-silk grip, calm room tone.
+
+non_diegetic_music:
+N/A

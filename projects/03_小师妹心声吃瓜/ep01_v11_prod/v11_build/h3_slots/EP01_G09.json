@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G09",
+  "summary": "In the sunlit corridor, <Subject 1> kneels with sealed lips and fidgeting fingers as <Subject 2> steps closer in silent scrutiny.",
+  "env_details": {
+    "CORR": "dark wooden floorboards, carved lattice windows, vermilion pillars, warm sunbeams",
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm side light"
+  },
+  "line_tones": {
+    "L1": "frantic, exasperated, complaining",
+    "L2": "frantic, anxious, earnest"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A high-angle medium close-up in <Subject 3> looking down at <Subject 1> centered, kneeling neatly, facing three-quarter left.",
+      "camera": "The camera arcs left briskly.",
+      "beats": "Bowing under the gaze above, <Subject 1> drops her eyelashes and scrunches her face. {{L1}} As her raised fingers fidget restlessly near her chest, her red ponytail ribbon trembles faintly."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium shot in <Subject 4> looking up at <Subject 2> centered, facing three-quarter right, gazing toward lower right.",
+      "camera": "The camera pushes in steadily.",
+      "beats": "First, <Subject 2>'s fingers tighten slightly inside his hanging wide sleeves as the silk shifts, and he takes a silent half-step forward. {{L2}} His jaw sets firm and still while his brows knit and his eyes narrow sharply downward."
+    }
+  ],
+  "soundscape": "Quiet wooden corridor ambience with a faint rustle of silk sleeves, restless cloth fidgeting, and a hushed footstep.",
+  "upstream_flags": []
+}

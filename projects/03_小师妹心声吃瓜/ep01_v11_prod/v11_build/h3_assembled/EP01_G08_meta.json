@@ -1,0 +1,12 @@
+{
+  "seg_id": "EP01_G08",
+  "length_frames": 124,
+  "shot_count": 2,
+  "total_words": 347,
+  "detail_words": 147,
+  "ref_image_count": 4,
+  "prompt_sha256": "bfc76f76902185b2",
+  "status": "PASS",
+  "errors": [],
+  "warnings": []
+}

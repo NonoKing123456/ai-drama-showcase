@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 2>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the gentle senior female disciple, as shown in <Picture 3>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring wooden floorboards, carved lattice, vermilion pillars.
+<Subject 4> is the worn blue-cloth bound sect ledger, as shown in <Picture 4>.
+<Subject 5> is the oil paper sheet with a plump roast duck sketch and bold red "300" stamp, as shown in <Picture 5>.
+<Subject 6> is the dark matte cold iron token with fine ash and a dry square vermilion stamp mark, as shown in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] Elbow-to-elbow, <Subject 1> trips onto her knees before <Subject 2>; <Subject 2> slyly slips <Subject 6> into her hem, then steps back pointing in tearful shock.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Subject 5> (appears in [Shot 1], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 2], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] Tight eye-level medium two-shot in <Subject 3>: <Subject 1> center-left and <Subject 2> center-right standing less than half a step apart, elbow-to-elbow right beside each other. The camera shakes slightly. Striding right beside <Subject 2>'s pale skirt hem, <Subject 1> trips and pitches onto her knees half a step before <Subject 2>'s feet; <Subject 4> slams open and <Subject 5> flutters "300" between them as <Subject 2> bends within that half-step, sweeping her sleeve to pretend helping.
+[Shot 2] At 00:01.833, the camera cuts to a tight high-angle medium close-up two-shot in <Subject 3>, fixed angle: <Subject 1> hunched frame-left grabbing papers, <Subject 2> leaning half a step away shoulder-to-shoulder frame-right. The camera pushes in. A cold, sly glint flashes in <Subject 2>'s eyes with a brief triumphant smirk. Under her wide sleeve, <Subject 2>'s right hand slips <Subject 6> into <Subject 1>'s front hem and sleeve edge, leaving one corner visibly exposed, then withdraws as her smirk vanishes.
+[Shot 3] At 00:03.792, the camera cuts to a tight eye-level medium two-shot in <Subject 3>: <Subject 1> kneeling frame-left clutching <Subject 5> with <Subject 6> peeking from her hem, <Subject 2> rising half a pace back beside her frame-right. The camera pedestals up. Snapping into a deeply furrowed, red-eyed, pitiful mask of aggrieved shock, <Subject 2> keeps her left hand down and points her right index finger straight at <Subject 6> in <Subject 1>'s hem. <Subject 2> (S1), a young woman in her early twenties with a soft, delicate, sweet voice whose timbre follows <Audio 1>, says in a shrill, feignedly startled, tearful-pleading tone at a brisk pace, <d>[Chinese] 呀！师妹怎将寒铁牌藏进袖中！</d> <Subject 1> freezes, glancing down at <Subject 6> then whipping her head up stunned.
+
+overall_soundscape:
+Corridor ambience with knee impact, ledger thud, rustling paper, sleeve swish, and faint iron clink.
+
+non_diegetic_music:
+N/A

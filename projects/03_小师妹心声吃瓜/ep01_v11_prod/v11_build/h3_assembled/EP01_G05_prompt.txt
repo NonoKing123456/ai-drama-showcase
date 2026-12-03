@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the gentle senior female disciple, as shown in <Picture 3>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 2> is the young female disciple, as shown in <Picture 4>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 4> is the side-angle wooden palace corridor environment shown in <Picture 2>, featuring side-angle dark wooden floorboards, carved lattice window wall, deep wooden eaves, warm golden side sunbeams.
+<Subject 5> is the vermilion lacquer spirit-stone box, as shown in <Picture 5>.
+<Subject 6> is the warm white jade waist pendant, as shown in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 1> (S1).
+
+summary:
+[reference generation + audio reference] In the sunlit wooden corridor, <Subject 1> warmly presents <Subject 5> to an eager <Subject 2>, then subtly trips <Subject 2>'s stepping boot with an embroidered shoe.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Subject 6> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level medium long two-shot in <Subject 3> with <Subject 2> at frame left facing three-quarter right and <Subject 1> at frame right facing three-quarter left, holding <Subject 5> in her right hand with <Subject 6> at her waist. The camera trucks left. <Subject 1> stops two paces before <Subject 2>, left arm resting naturally as she extends <Subject 5> forward and <Subject 6> sways lightly. <Subject 1> (S1), a young woman in her early twenties with a soft, delicate, sweet voice whose timbre follows <Audio 1>, says in a gentle, sweet, gracious tone at a natural pace, <d>[Chinese] 姜师妹离宗，师姐特来送三百灵石。</d> She speaks clearly with a warm, open smile, a sly glint flashing at the outer corners of her eyes before snapping right back into a sweet, gracious smile, while <Subject 2>'s eyes brighten and she leans in eagerly toward <Subject 5> as <Subject 1>'s hidden right foot tenses beneath her skirt.
+[Shot 2] At 00:04.167, the camera cuts to a ground-level close-up insert in <Subject 4> locked tightly on the sunlit dark wooden floorboards, with the pale skirt hem of <Subject 1> at frame right facing left and <Subject 2>'s black boots stepping in from frame left. The camera holds a static shot. An embroidered shoe slips half an inch out from <Subject 1>'s pale skirt hem. <Subject 2>'s striding boot toe snags it, her instep twisting as both black boots skid across the planks and <Subject 1>'s shoe retracts.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a light silk rustle, a faint jade clink, brisk boot footsteps, a sharp shoe-catch thump, and boot soles skidding across wooden planks.
+
+non_diegetic_music:
+N/A

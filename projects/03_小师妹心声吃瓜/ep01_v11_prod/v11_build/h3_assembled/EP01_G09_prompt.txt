@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden floorboards, carved lattice windows, vermilion pillars, warm sunbeams.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring reverse corridor archway, deep wooden eaves, carved side windows, warm side light.
+
+summary:
+[reference generation] In the sunlit corridor, <Subject 1> kneels with sealed lips and fidgeting fingers as <Subject 2> steps closer in silent scrutiny.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A high-angle medium close-up in <Subject 3> looking down at <Subject 1> centered, kneeling neatly, facing three-quarter left. The camera arcs left briskly. Bowing under the gaze above, <Subject 1> drops her eyelashes and scrunches her face. As her raised fingers fidget restlessly near her chest, her red ponytail ribbon trembles faintly.
+[Shot 2] At 00:02.500, the camera cuts to a low-angle medium shot in <Subject 4> looking up at <Subject 2> centered, facing three-quarter right, gazing toward lower right. The camera pushes in steadily. First, <Subject 2>'s fingers tighten slightly inside his hanging wide sleeves as the silk shifts, and he takes a silent half-step forward. His jaw sets firm and still while his brows knit and his eyes narrow sharply downward.
+
+overall_soundscape:
+Quiet wooden corridor ambience with a faint rustle of silk sleeves, restless cloth fidgeting, and a hushed footstep.
+
+non_diegetic_music:
+N/A

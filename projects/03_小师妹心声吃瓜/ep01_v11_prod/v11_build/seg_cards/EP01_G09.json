@@ -1,0 +1,302 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G09",
+  "short_seg_id": "G09",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G08",
+    "shot": "S21",
+    "intent": "声画错位切听者破防：眉骨轻跳冷眸锁唇",
+    "end_state": "沈清寒神色迅速压回极寒，眼底掠过一丝极深疑色，怀疑心魔或传音邪术。",
+    "physical_action": "沈清寒止住开口动作，眉骨极轻微地一跳，冰蓝瞳眸向下锁死画右下方不动。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "single",
+    "caption_mode": "inner_vo",
+    "dialogue": "这细腰冷脸，绝世冰雕啊！",
+    "summary": "紧承上段 G08 末镜 S21（声画错位切听者破防：眉骨轻跳冷眸锁唇） 空间:180°/three_quarter_right/single 台词/心声:[inner_vo] 这细腰冷脸，绝世冰雕啊！"
+  },
+  "next_beat_preview": {
+    "seg_id": "G10",
+    "shot": "S24",
+    "intent": "拉出跪地抱油纸护食姿态，落定人物目标",
+    "start_state": "姜离双膝规矩跪在木地板上，双臂护食般收紧，将刚拢回的宗门旧账册与烤鸭300油纸死死按在胸前。",
+    "physical_action": "姜离双膝规矩跪地，双臂紧搂旧账册与烤鸭300油纸护在怀中，闭唇低垂眉眼。",
+    "characters": [
+      "jiang_li"
+    ],
+    "props": [
+      "DUCK_PAPER",
+      "OLD_LEDGER"
+    ],
+    "facing": "three_quarter_left",
+    "cam_view": "0",
+    "composition_type": "single",
+    "summary": "衔接下段 G10 首镜 S24（拉出跪地抱油纸护食姿态，落定人物目标） 空间:0°/three_quarter_left/single"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 124,
+  "raw_frames": 112,
+  "gen_sec": 5.167,
+  "shot_count": 2,
+  "has_ref_audio": false,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "180",
+        "asset_key": "CORR_180",
+        "file": "ENV_CORRIDOR_180_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "shen_qinghan",
+        "costume_state": "base",
+        "file": "char_shen_qinghan_half.png"
+      }
+    ]
+  },
+  "ref_audios": [],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S22",
+      "shot_index": 1,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "穿进这本虐文真要命！",
+      "in_frame": true,
+      "emotion": "急促吐槽",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    },
+    "L2": {
+      "line_id": "L2",
+      "shot": "S23",
+      "shot_index": 2,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "我只想拿攒的三百灵石，",
+      "in_frame": false,
+      "emotion": "急促心声",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "shen_qinghan",
+      "name_cn": "沈清寒",
+      "who_en": "the tall young immortal master",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery",
+      "pronoun": "he",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "180",
+      "asset_key": "CORR_180",
+      "name_en": "reverse wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S22",
+      "shot_index": 1,
+      "act": "act2",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 60,
+      "gen_sec": 2.5,
+      "edit_sec": 2.1,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MCU",
+      "camera_height_angle": "high_down",
+      "composition_type": "single",
+      "facing": "three_quarter_left",
+      "camera_move": "arc_left",
+      "pace": "fast",
+      "characters": [
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "穿进这本虐文真要命！",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "乖巧闭嘴配焦躁吐槽，交代穿书处境",
+      "start_state": "姜离察觉上方视线压迫愈重，连忙垂低眼睫不敢抬头，双膝规矩跪地，小脸皱成委屈一团。",
+      "action_beat": "她嘴唇抿得更紧、丝毫未张，垂在膝侧的手指却焦躁地暗暗轻拍大腿外侧衣料。",
+      "end_state": "镜头小弧绕过她微颤的高马尾红丝带，姜离依旧低头紧抿双唇装乖。",
+      "physical_action": "姜离双膝规矩跪地低垂眼帘，双唇抿死不动，垂在腿侧的指尖暗暗急躁轻叩膝侧。"
+    },
+    {
+      "shot": "S23",
+      "shot_index": 2,
+      "act": "act2",
+      "cut_frame": 60,
+      "cut_ts": "00:02.500",
+      "gen_frames": 64,
+      "gen_sec": 2.667,
+      "edit_sec": 2.3,
+      "cam_view": "180",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MS",
+      "camera_height_angle": "low_up",
+      "composition_type": "single",
+      "facing": "three_quarter_right",
+      "camera_move": "push_in",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 2>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "我只想拿攒的三百灵石，",
+      "line_ids": [
+        "L2"
+      ],
+      "intent": "沈清寒压疑逼近半步，居高审视确认读心",
+      "start_state": "沈清寒压下眸底惊疑，负在身后的修长手指微敛，雪白广袖轻摆。",
+      "action_beat": "他向前迈出无声半步，身形压迫感陡增，冷眸如尺般寸寸审视下方姜离的唇瓣与眉眼。",
+      "end_state": "沈清寒停在更近的俯视位，眼神微眯，已察觉此声绝非外放传音。",
+      "physical_action": "沈清寒足尖轻移向前逼近半步，身姿挺拔微俯首，冰蓝凤眸紧锁画右下方审视。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the gentle senior female disciple, as shown in <Picture 3>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark wooden corridor planks, right-side carved lattice windows, tall vermilion pillars, warm afternoon sunbeams.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring reverse corridor archway, left-side carved lattice windows, tall vermilion pillars, warm golden side light.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] In the sunlit wooden corridor, <Subject 1>'s smile freezes and her hand clenches beneath her sleeve as <Subject 2> locks onto her cuff.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A slightly high-angle medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter left, framed between the left vermilion pillar and right lattice windows. The camera holds a static shot. <Subject 1>'s gentle smile visibly stiffens and her pupils tighten. Her lowered left fingers clench abruptly inside her pale wide sleeve. Then she lowers her lashes with a composed face as a faint dry matte vermilion seal-paste smudge peeks at her left sleeve hem.
+[Shot 2] At 00:02.292, the camera cuts to a slightly low-angle close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, rim-lit from the left windows. The camera tilts down slowly. <Subject 2>'s cold pale gaze shifts steadily downward, locking sharply toward lower frame right. <Subject 2> (S1), a man in his late twenties with a deep, cool, low-pitched voice whose timbre follows <Audio 1>, says in a cold, slow, commanding tone at a natural pace, <d>[Chinese] 袖口印泥未干，验一验。</d> His lips move slightly with cold restraint, jawline taut and expressionless.
+
+overall_soundscape:
+Quiet wooden corridor ambience with a subtle silk sleeve rustle and still indoor air.
+
+non_diegetic_music:
+N/A

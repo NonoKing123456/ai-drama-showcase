@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G17",
+  "summary": "In the sunlit wooden corridor, kneeling <Subject 1> clutches <Subject 5> and glances eagerly up-left, while <Subject 2> gazes coldly down-right and sweeps his sleeve forward.",
+  "env_details": {
+    "CORR": "dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR_180": "reverse wooden corridor archway, carved left lattice windows, tall right vermilion pillars, warm golden side light"
+  },
+  "line_tones": {
+    "L1": "gleeful, greedy, eager",
+    "L2": "cheeky, greedy, insistent"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A high-angle medium close-up in <Subject 3> of <Subject 1> kneeling centered on the dark wooden planks, facing three-quarter left while holding <Subject 5> against her chest with both hands.",
+      "camera": "The camera arcs right.",
+      "beats": "<Subject 1>'s shoulders drop in sudden relief as her fingers tighten on <Subject 5>. {{L1}} She tilts her face up toward frame front-left, her fox eyes brightening eagerly. Then she leans subtly forward, warm sunlight glinting across her expectant gaze."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle medium shot in <Subject 4> of <Subject 2> standing centered with hands clasped behind his back, facing three-quarter right between the left lattice windows and right vermilion pillars.",
+      "camera": "The camera holds a static shot.",
+      "beats": "<Subject 2> lifts his lashes to look coldly down toward frame lower-right. {{L2}} A faint chill tightens his brow and cold pale eyes as he draws his right hand forward, sweeping his wide sleeve out with two slender fingers extended down-right."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a soft relieved breath, crisp rustle of folded paper, and a brisk silk sleeve sweep.",
+  "upstream_flags": []
+}

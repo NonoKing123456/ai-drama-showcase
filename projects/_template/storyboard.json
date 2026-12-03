@@ -1,0 +1,128 @@
+{
+  "project": "03_新剧模板",
+  "episode": "EP01",
+  "fps": 24,
+  "state_ledger": [
+    {
+      "id": "ash_on_robe",
+      "desc": "仙尊白袍下摆沾满黑灰，青铜香炉倒地",
+      "from_shot": "S01",
+      "to_shot": "S03"
+    }
+  ],
+  "voice_profiles": {
+    "heroine": {
+      "base_wav": "ref_audio/heroine_sharp.wav",
+      "emotions": {
+        "sharp": {
+          "ref_wav": "ref_audio/heroine_sharp.wav",
+          "emo_vector": [0.1, 0.25, 0.0, 0.0, 0.35, 0.0, 0.0, 0.2],
+          "emo_alpha": 0.95,
+          "duration_factor": 0.95
+        }
+      }
+    },
+    "master": {
+      "base_wav": "ref_audio/master_stern.wav",
+      "emotions": {
+        "stern": {
+          "ref_wav": "ref_audio/master_stern.wav",
+          "emo_vector": [0.0, 0.55, 0.0, 0.0, 0.2, 0.0, 0.0, 0.25],
+          "emo_alpha": 0.95,
+          "duration_factor": 0.95
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "shot": "S01",
+      "act": "opening_setup",
+      "type": "setup_insert",
+      "track": 1,
+      "tail_relay_from": "",
+      "same_subject_camera_as_prev": false,
+      "subject": "prop_censer",
+      "shot_size": "ECU",
+      "facing": "center",
+      "camera_move": "static",
+      "standing_firm": true,
+      "triggers_reaction": false,
+      "states_active": ["ash_on_robe"],
+      "start_state": "贴地大特写：倒地青铜香炉滚出黑灰，泼满雪白法衣下摆",
+      "action_beat": "微风卷起散落香灰，镜头稳稳定格物证",
+      "end_state": "观众 1 秒看懂法衣被泼脏的冲突导火索",
+      "speaker": "",
+      "emotion": "",
+      "dialogue": "",
+      "tts_dur": 0.0,
+      "scratch_audio": "",
+      "ref_images": ["keyframes/S01.png"],
+      "ref_audios": [],
+      "length_frames": 56,
+      "animatic_fx": "zoom_in",
+      "canary": true,
+      "prompt": "2.5D Chinese donghua animation, extreme close-up low ground shot of an overturned bronze censer and dark soot smeared across a pristine white Taoist robe hem, fine ash drifting gently in cool hall draft, crisp soft studio rim light, steady locked camera, subtle metallic ringing and breeze ambience."
+    },
+    {
+      "shot": "S02",
+      "act": "confrontation",
+      "type": "dialogue_standoff",
+      "track": 1,
+      "tail_relay_from": "",
+      "same_subject_camera_as_prev": false,
+      "subject": "heroine",
+      "shot_size": "MCU",
+      "facing": "left",
+      "fg_element": "师尊雪白广袖边缘虚化前景",
+      "camera_move": "static",
+      "standing_firm": true,
+      "triggers_reaction": true,
+      "states_active": ["ash_on_robe"],
+      "start_state": "女主原地站定面向左侧，下巴微抬，神态张扬带笑",
+      "action_beat": "原地抱臂挑眉反呛，眼尾锋芒毕露",
+      "end_state": "语落扬眉定睛看向师尊，抛下挑衅钩子",
+      "speaker": "heroine",
+      "emotion": "sharp",
+      "dialogue": "师尊这一身雪雕白，沾点香灰才算有了活人味。",
+      "tts_dur": 2.4,
+      "scratch_audio": "scratch_audio/S02.wav",
+      "ref_images": ["keyframes/S02.png"],
+      "ref_audios": ["ref_audio/heroine_sharp.wav"],
+      "length_frames": 124,
+      "edit_sec": 2.5,
+      "animatic_fx": "none",
+      "canary": true,
+      "prompt": "2.5D Chinese donghua animation, medium close-up of the young Taoist heroine standing firmly in place facing left, chin raised with a sharp mischievous smirk, crossing her arms crisply as her eyes lock forward, steady camera, loud crystal-clear Mandarin female voice speaking teasingly and boldly: \"师尊这一身雪雕白，沾点香灰才算有了活人味。\"."
+    },
+    {
+      "shot": "S03",
+      "act": "confrontation",
+      "type": "reaction",
+      "track": 1,
+      "tail_relay_from": "",
+      "same_subject_camera_as_prev": false,
+      "subject": "master",
+      "shot_size": "CU",
+      "facing": "right",
+      "camera_move": "slow_push_in",
+      "standing_firm": true,
+      "triggers_reaction": false,
+      "states_active": ["ash_on_robe"],
+      "start_state": "师尊特写面向右侧，清冷俊颜骤然一僵",
+      "action_beat": "瞳孔微缩、眉峰冷峻压低，双手克制垂在身侧指节泛白",
+      "end_state": "彻底破功在爆发边缘，冷声吐字宣判",
+      "speaker": "master",
+      "emotion": "stern",
+      "dialogue": "放肆！你可知罪？",
+      "tts_dur": 1.6,
+      "scratch_audio": "scratch_audio/S03.wav",
+      "ref_images": ["keyframes/S03.png"],
+      "ref_audios": ["ref_audio/master_stern.wav"],
+      "length_frames": 73,
+      "animatic_fx": "shake_flash",
+      "canary": true,
+      "prompt": "2.5D Chinese donghua animation, close-up of the cold immortal master standing firmly in place facing right, eyes narrowing sharply as his jaw tightens in restrained fury, sleeves trembling slightly in wind, slow subtle push-in, loud crystal-clear Mandarin male voice speaking sternly and icily: \"放肆！你可知罪？\"."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G15",
+  "short_seg_id": "G15",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G14",
+    "shot": "S34",
+    "intent": "压迫特写视线寸移，直指未干猩红印泥",
+    "end_state": "沈清寒微垂凤眸冷锁右下方，面无表情，下颌线条紧绷出极强上位压迫感。",
+    "physical_action": "冰蓝凤眸寸寸下移锁死右下方袖口，神色冰冷沉静地缓声开口。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "single",
+    "caption_mode": "speak",
+    "dialogue": "袖口印泥未干，验一验。",
+    "summary": "紧承上段 G14 末镜 S34（压迫特写视线寸移，直指未干猩红印泥） 空间:180°/three_quarter_right/single 台词/心声:[speak] 袖口印泥未干，验一验。"
+  },
+  "next_beat_preview": {
+    "seg_id": "G16",
+    "shot": "S37",
+    "intent": "90度双人屈膝谢罪，补足受审尊卑与动作时序",
+    "start_state": "90度横向长廊窗光下，左侧沈清寒负手冷立居高俯视；右侧苏婉儿已将丝帕稳妥收袖、左臂轻抱朱漆灵石匣端立，右手自然垂落",
+    "physical_action": "90度双人中景，左侧沈清寒负手冷立俯视；右侧苏婉儿收帕后左臂轻抱朱漆灵石匣、右手自然垂落，敛睫端庄屈膝行礼柔声请退。",
+    "characters": [
+      "su_waner",
+      "shen_qinghan"
+    ],
+    "props": [
+      "SPIRIT_BOX"
+    ],
+    "facing": "left",
+    "cam_view": "90",
+    "composition_type": "two_shot",
+    "summary": "衔接下段 G16 首镜 S37（90度双人屈膝谢罪，补足受审尊卑与动作时序） 空间:90°/left/two_shot"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 141,
+  "raw_frames": 131,
+  "gen_sec": 5.875,
+  "shot_count": 2,
+  "has_ref_audio": true,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "90",
+        "asset_key": "CORR_90",
+        "file": "ENV_CORRIDOR_90_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "su_waner",
+        "costume_state": "base",
+        "file": "char_su_waner_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "prop",
+        "prop_key": "SILK_KERCHIEF",
+        "file": "PROP_10_苏婉儿素白丝帕.png"
+      }
+    ]
+  },
+  "ref_audios": [
+    {
+      "audio_tag": "<Audio 1>",
+      "speaker_tag": "S1",
+      "char_key": "su_waner",
+      "subject_tag": "<Subject 1>",
+      "file": "voice_su_waner.wav",
+      "voice_desc": "a young woman in her early twenties with a soft, delicate, sweet voice",
+      "pronoun": "she"
+    }
+  ],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S36",
+      "shot_index": 2,
+      "speaker": "su_waner",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "S1",
+      "audio_tag": "<Audio 1>",
+      "mode": "speak",
+      "post_dub": false,
+      "text": "定是烘账炭盆太近，串了印泥。",
+      "in_frame": true,
+      "emotion": "从容自圆",
+      "pace": "normal",
+      "pace_hint_en": "at a natural pace",
+      "voice_desc": "a young woman in her early twenties with a soft, delicate, sweet voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "su_waner",
+      "name_cn": "苏婉儿",
+      "who_en": "the gentle senior female disciple",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "90",
+      "asset_key": "CORR_90",
+      "name_en": "side-angle wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "prop",
+      "prop_key": "SILK_KERCHIEF",
+      "name_cn": "丝帕",
+      "desc_en": "the plain white silk handkerchief",
+      "picture_tag": "<Picture 4>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S35",
+      "shot_index": 1,
+      "act": "act3",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 54,
+      "gen_sec": 2.25,
+      "edit_sec": 2.1,
+      "cam_view": "90",
+      "env_subject": "<Subject 2>",
+      "shot_size": "CU",
+      "camera_height_angle": "eye_level",
+      "composition_type": "insert_macro",
+      "facing": "left",
+      "camera_move": "push_in",
+      "pace": "normal",
+      "characters": [
+        "su_waner"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "锁死袖口未干猩红印泥，坐实栽赃铁证",
+      "start_state": "90度横向长廊暖金光带斜照，苏婉儿自然贴身垂落的左臂素白广袖微微轻晃，内缘一抹鲜亮湿润的猩红印泥污渍赫然暴露在光束下。",
+      "action_beat": "镜头压迫推近至素白广袖内缘特写，微湿反光的猩红印泥与雪白绸面反差刺眼，袖口之下苏婉儿紧绷的手腕微不可察地轻颤了一下。",
+      "end_state": "猩红未干印泥定格于画面视觉中心，周围素白轻纱褶皱僵停，长廊空气凝固如冰。",
+      "physical_action": "素白左袖内缘湿润猩红印泥被强光定格，袖内隐约可见手腕微绷轻颤。"
+    },
+    {
+      "shot": "S36",
+      "shot_index": 2,
+      "act": "act3",
+      "cut_frame": 54,
+      "cut_ts": "00:02.250",
+      "gen_frames": 87,
+      "gen_sec": 3.625,
+      "edit_sec": 3.0,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MS",
+      "camera_height_angle": "high_down",
+      "composition_type": "single",
+      "facing": "three_quarter_left",
+      "camera_move": "arc_right",
+      "pace": "normal",
+      "characters": [
+        "su_waner"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [
+        "SILK_KERCHIEF"
+      ],
+      "prop_subjects": [
+        "<Subject 4>"
+      ],
+      "caption_mode": "speak",
+      "speaker": "su_waner",
+      "dialogue": "定是烘账炭盆太近，串了印泥。",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "从容抽帕拭印辩解，立住带脑子白莲人设",
+      "start_state": "苏婉儿立于右窗左柱0度位，左手自然贴身垂落，右手已从容抽出叠得齐整的素白丝帕探向左袖边缘，神色端凝沉静。",
+      "action_beat": "苏婉儿长睫柔顺垂敛，右手持素白丝帕轻柔而利落地按拭左袖内缘那抹猩红红印，边拭边向画面左前方沈清寒柔声致歉圆场，丝毫不见手忙脚乱。",
+      "end_state": "素白丝帕轻压抹净袖口红印后顺势微收，苏婉儿眉眼温婉低顺，姿态体面无懈。",
+      "physical_action": "右手抽素白丝帕从容按拭左袖红印，左手自然贴身垂落，敛睫柔声解释。"
+    }
+  ]
+}

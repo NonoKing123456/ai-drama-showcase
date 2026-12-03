@@ -1,0 +1,362 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G11",
+  "short_seg_id": "G11",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G10",
+    "shot": "S25",
+    "intent": "90度双人右摇顺姜离偷瞄落向苏婉儿引爆剧透",
+    "end_state": "画面落定在右侧浑然不知情、笑意柔善的苏婉儿与左侧前景偷瞄的姜离构成声画错位，自然直承下镜苏婉儿正面柔笑",
+    "physical_action": "90度双人中景，左侧跪地姜离闭唇偷瞄右侧，镜头顺视线平稳右摇带出中后景提朱漆灵石匣、左手垂落温婉站立的苏婉儿。",
+    "characters": [
+      "jiang_li",
+      "su_waner"
+    ],
+    "props": [
+      "SPIRIT_BOX"
+    ],
+    "facing": "right",
+    "cam_view": "90",
+    "composition_type": "two_shot",
+    "caption_mode": "inner_vo",
+    "dialogue": "可惜半个月后，白莲师姐会盗走千年冰髓，",
+    "summary": "紧承上段 G10 末镜 S25（90度双人右摇顺姜离偷瞄落向苏婉儿引爆剧透） 空间:90°/right/two_shot 台词/心声:[inner_vo] 可惜半个月后，白莲师姐会盗走千年冰髓，"
+  },
+  "next_beat_preview": {
+    "seg_id": "G12",
+    "shot": "S28",
+    "intent": "90度三人侧景拍寒刃扫过与苏婉儿微怔垂眸",
+    "start_state": "90度横向长廊三人对峙侧景：左侧沈清寒负手冷立、袖下指节紧攥，居中地面姜离双膝规矩跪立低头，右侧苏婉儿侧身微朝向左前方侍立",
+    "physical_action": "90度三人中全景，左侧沈清寒以寒刃目光横扫右侧，居中姜离低姿跪立不动，右侧苏婉儿侧正面清晰可见被寒意扫中微怔后垂眸含悲、左手自然垂落。",
+    "characters": [
+      "shen_qinghan",
+      "su_waner",
+      "jiang_li"
+    ],
+    "props": [],
+    "facing": "right",
+    "cam_view": "90",
+    "composition_type": "three_shot",
+    "summary": "衔接下段 G12 首镜 S28（90度三人侧景拍寒刃扫过与苏婉儿微怔垂眸） 空间:90°/right/three_shot"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 175,
+  "raw_frames": 168,
+  "gen_sec": 7.292,
+  "shot_count": 3,
+  "has_ref_audio": false,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "180",
+        "asset_key": "CORR_180",
+        "file": "ENV_CORRIDOR_180_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "su_waner",
+        "costume_state": "base",
+        "file": "char_su_waner_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "shen_qinghan",
+        "costume_state": "base",
+        "file": "char_shen_qinghan_half.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "prop",
+        "prop_key": "SPIRIT_BOX",
+        "file": "PROP_07_朱漆灵石匣.png"
+      }
+    ]
+  },
+  "ref_audios": [],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S26",
+      "shot_index": 1,
+      "speaker": "jiang_li",
+      "subject_tag": "",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "连夜跟魔教少主私奔，",
+      "in_frame": false,
+      "emotion": "飙高吃瓜",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    },
+    "L2": {
+      "line_id": "L2",
+      "shot": "S27",
+      "shot_index": 2,
+      "speaker": "jiang_li",
+      "subject_tag": "",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "把师尊卖去魔教当人形冰块炉鼎！",
+      "in_frame": false,
+      "emotion": "核爆剧透",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "su_waner",
+      "name_cn": "苏婉儿",
+      "who_en": "the gentle senior female disciple",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "shen_qinghan",
+      "name_cn": "沈清寒",
+      "who_en": "the tall young immortal master",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery",
+      "pronoun": "he",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "180",
+      "asset_key": "CORR_180",
+      "name_en": "reverse wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "prop",
+      "prop_key": "SPIRIT_BOX",
+      "name_cn": "灵石匣",
+      "desc_en": "the vermilion lacquer spirit-stone box",
+      "picture_tag": "<Picture 5>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S26",
+      "shot_index": 1,
+      "act": "act2",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 57,
+      "gen_sec": 2.375,
+      "edit_sec": 2.3,
+      "cam_view": "0",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MCU",
+      "camera_height_angle": "eye_level",
+      "composition_type": "single",
+      "facing": "three_quarter_left",
+      "camera_move": "static",
+      "pace": "fast",
+      "characters": [
+        "su_waner"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [
+        "SPIRIT_BOX"
+      ],
+      "prop_subjects": [
+        "<Subject 5>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "连夜跟魔教少主私奔，",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "私奔剧透叠苏婉儿温婉柔笑，反差刺骨",
+      "start_state": "右侧窗光柔和勾亮苏婉儿粉白莲花仙裙，她左手自然贴身垂落，右手轻提朱漆灵石匣从容侍立。",
+      "action_beat": "定镜之中，浑然不知心声泄露的苏婉儿唇角微微上扬，端出温婉悲悯的柔和浅笑望向画左沈清寒。",
+      "end_state": "苏婉儿维持着端庄柔善的笑意纹丝不动，殊不知杀机已在对面骤然凝聚。",
+      "physical_action": "苏婉儿左手自然贴身垂落，右手轻提朱漆灵石匣，仪态端庄地向画左180°侧露出温婉柔笑。"
+    },
+    {
+      "shot": "S27",
+      "shot_index": 2,
+      "act": "act2",
+      "cut_frame": 57,
+      "cut_ts": "00:02.375",
+      "gen_frames": 80,
+      "gen_sec": 3.333,
+      "edit_sec": 2.3,
+      "cam_view": "180",
+      "env_subject": "<Subject 4>",
+      "shot_size": "CU",
+      "camera_height_angle": "low_up",
+      "composition_type": "single",
+      "facing": "three_quarter_right",
+      "camera_move": "push_in",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 2>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "把师尊卖去魔教当人形冰块炉鼎！",
+      "line_ids": [
+        "L2"
+      ],
+      "intent": "全集核爆急推沈清寒面部破防：冰蓝瞳孔骤缩紧、下颌冷硬微绷、喉结一顿",
+      "start_state": "沈清寒立于左侧窗光勾勒的冷峻侧逆光下，听见“炉鼎”二字刹那，霜冷俊颜周遭微尘仿佛骤停。",
+      "action_beat": "镜头疾速推近面部特写，沈清寒冰蓝瞳孔骤然缩紧，冷峻下颌硬朗微绷，白皙颈侧喉结克制一顿。",
+      "end_state": "他极力压住眼底翻涌的森然寒意，冰冷眼锋骤然自下方移转锁定画右侧，面部威压紧绷到极致。",
+      "physical_action": "180度低仰急推面部特写，沈清寒冰蓝瞳孔骤缩紧，下颌冷硬微绷，喉结极轻一顿，冷眸锁向画右。"
+    },
+    {
+      "shot": "S27A",
+      "shot_index": 3,
+      "act": "act2",
+      "cut_frame": 137,
+      "cut_ts": "00:05.708",
+      "gen_frames": 38,
+      "gen_sec": 1.583,
+      "edit_sec": 1.5,
+      "cam_view": "180",
+      "env_subject": "<Subject 4>",
+      "shot_size": "ECU",
+      "camera_height_angle": "eye_level",
+      "composition_type": "insert_macro",
+      "facing": "three_quarter_right",
+      "camera_move": "static",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 2>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "核爆情绪落点微距：霜白广袖垂落身侧，修长五指猛然攥拳指节发白",
+      "start_state": "左窗斜阳勾亮暗木长廊虚化背景，极近微距对准沈清寒垂落身侧的霜白暗银纹广袖袖口（纯手袖微距不露人脸），修长白皙五指原本自然微垂。",
+      "action_beat": "霜白广袖垂落身侧特写中，沈清寒修长五指猛然收拢死死攥紧成拳，指节骤然发白，广袖丝绸衣摆随之微颤。",
+      "end_state": "修长五指在霜白广袖边缘死死攥紧成拳定格，发白指节透出压抑至极的冰寒震怒，直承下镜三人对峙扫视。",
+      "physical_action": "180度平视极近微距定镜（纯垂袖手部特写不露人脸），沈清寒垂落身侧的霜白广袖下修长五指猛然收拢攥拳、指节骤然发白。"
+    }
+  ]
+}

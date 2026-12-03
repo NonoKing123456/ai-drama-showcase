@@ -1,0 +1,333 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G21",
+  "short_seg_id": "G21",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G20",
+    "shot": "S47",
+    "intent": "秘辛心声直击软肋令长廊雪白背影骤滞",
+    "end_state": "整道雪白身影如遭冻封般定在廊中光带里，肩背线条紧绷如弓",
+    "physical_action": "负手前行背影骤然停步钉立，背后双指收紧",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "back",
+    "cam_view": "90",
+    "composition_type": "single",
+    "caption_mode": "inner_vo",
+    "dialogue": "总躲软榻下，抱神秘玉匣发抖，",
+    "summary": "紧承上段 G20 末镜 S47（秘辛心声直击软肋令长廊雪白背影骤滞） 空间:90°/back/single 台词/心声:[inner_vo] 总躲软榻下，抱神秘玉匣发抖，"
+  },
+  "next_beat_preview": {
+    "seg_id": "G22",
+    "shot": "S50",
+    "intent": "释放双手拍姜离一抖转瞬狐狸眼放光暗暗搓手",
+    "start_state": "180度中近景紧取姜离胸肩以上（旧账册已稳妥夹压在画外下方左臂弯处移出取景），姜离闻言肩头猛地一抖、缩脖僵住望向右前方",
+    "physical_action": "胸肩中近景释放双手（账册夹于画外臂弯），姜离肩头一抖缩脖僵住，旋即狐狸眼放光、空出的双手在胸前暗暗搓动。",
+    "characters": [
+      "jiang_li"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "single",
+    "summary": "衔接下段 G22 首镜 S50（释放双手拍姜离一抖转瞬狐狸眼放光暗暗搓手） 空间:180°/three_quarter_right/single"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 141,
+  "raw_frames": 135,
+  "gen_sec": 5.875,
+  "shot_count": 2,
+  "has_ref_audio": true,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "90",
+        "asset_key": "CORR_90",
+        "file": "ENV_CORRIDOR_90_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "shen_qinghan",
+        "costume_state": "base",
+        "file": "char_shen_qinghan_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "prop",
+        "prop_key": "OLD_LEDGER",
+        "file": "PROP_05_宗门旧账册.png"
+      }
+    ]
+  },
+  "ref_audios": [
+    {
+      "audio_tag": "<Audio 1>",
+      "speaker_tag": "S1",
+      "char_key": "shen_qinghan",
+      "subject_tag": "<Subject 1>",
+      "file": "voice_shen_qinghan.wav",
+      "voice_desc": "a man in his late twenties with a deep, cool, low-pitched voice",
+      "pronoun": "he"
+    }
+  ],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S48",
+      "shot_index": 1,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 2>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "今晚进寝殿先扒你底细！",
+      "in_frame": true,
+      "emotion": "凌厉回眸",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    },
+    "L2": {
+      "line_id": "L2",
+      "shot": "S49",
+      "shot_index": 2,
+      "speaker": "shen_qinghan",
+      "subject_tag": "<Subject 1>",
+      "speaker_tag": "S1",
+      "audio_tag": "<Audio 1>",
+      "mode": "speak",
+      "post_dub": false,
+      "text": "入夜敢越屏风近软榻半步——腿打断。",
+      "in_frame": true,
+      "emotion": "冷慢威压",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a man in his late twenties with a deep, cool, low-pitched voice",
+      "pronoun": "he"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "shen_qinghan",
+      "name_cn": "沈清寒",
+      "who_en": "the tall young immortal master",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery",
+      "pronoun": "he",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "90",
+      "asset_key": "CORR_90",
+      "name_en": "side-angle wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "prop",
+      "prop_key": "OLD_LEDGER",
+      "name_cn": "旧账册",
+      "desc_en": "the worn blue-cloth bound sect ledger",
+      "picture_tag": "<Picture 5>",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S48",
+      "shot_index": 1,
+      "act": "act4",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 61,
+      "gen_sec": 2.542,
+      "edit_sec": 2.2,
+      "cam_view": "90",
+      "env_subject": "<Subject 3>",
+      "shot_size": "MS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "two_shot",
+      "facing": "three_quarter_left",
+      "camera_move": "arc_left",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 2>"
+      ],
+      "props": [
+        "OLD_LEDGER"
+      ],
+      "prop_subjects": [
+        "<Subject 5>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "今晚进寝殿先扒你底细！",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "90度双人拍师尊凌厉回眸与姜离骤僵小脸反差",
+      "start_state": "90度横向长廊窗光下承接上镜站位：右侧廊中顿步的沈清寒长身猛然向左半转回眸、银发凌厉扬起；左侧姜离仍怀抱旧账册鼓腮怒瞪右侧背影",
+      "action_beat": "右侧沈清寒冰蓝寒芒如刃横扫向左；左侧清晰呈四分之三正侧脸的姜离被寒芒一扫瞬间浑身冻僵、鼓起的腮帮骤瘪、小脸骤僵发直呆立当场",
+      "end_state": "右侧沈清寒冷眸森然锁死左侧，左侧怀抱旧账册的姜离表情骤僵一动不敢动，喜剧反差拉满直承下镜放狠话",
+      "physical_action": "90度双人中景，右侧沈清寒猛然侧身向左凌厉回眸甩动银发；左侧怀抱旧账册的姜离被寒芒扫中瞬间僵停，小脸骤僵发直。"
+    },
+    {
+      "shot": "S49",
+      "shot_index": 2,
+      "act": "act4",
+      "cut_frame": 61,
+      "cut_ts": "00:02.542",
+      "gen_frames": 80,
+      "gen_sec": 3.333,
+      "edit_sec": 2.5,
+      "cam_view": "0",
+      "env_subject": "<Subject 4>",
+      "shot_size": "CU",
+      "camera_height_angle": "low_up",
+      "composition_type": "single",
+      "facing": "front",
+      "camera_move": "push_in",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan"
+      ],
+      "char_subjects": [
+        "<Subject 1>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "speak",
+      "speaker": "shen_qinghan",
+      "dialogue": "入夜敢越屏风近软榻半步——腿打断。",
+      "line_ids": [
+        "L2"
+      ],
+      "intent": "冰山师尊冷喝腿打断直接坐实心里有鬼",
+      "start_state": "特写锁定沈清寒冷峻俊颜，冰蓝凤眸微眯如霜压迫镜头，薄唇冷冷微启",
+      "action_beat": "他字字如冰砸落吐出严厉警告，说到腿打断三字时眼尾冷锋一敛，随即决然垂眸转身拂袖离去",
+      "end_state": "霜白衣袖掠过画面边缘，寒意犹在空气中凝结未散",
+      "physical_action": "冰蓝冷眸微眯直视镜头薄唇冷喝，话毕垂眸拂袖转身"
+    }
+  ]
+}

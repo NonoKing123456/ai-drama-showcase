@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the young female disciple, as shown in <Picture 3>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the reverse wooden palace corridor environment shown in <Picture 1>, featuring reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light.
+<Subject 4> is the side-angle wooden palace corridor environment shown in <Picture 2>, featuring side-angle wooden corridor, receding vermilion pillars, carved side windows, slanted golden sunset light.
+
+summary:
+[reference generation] In the golden sunlit corridor, <Subject 1> rubs her hands in mischievous glee while <Subject 2> strides rightward, catches mid-step at her vow, and hides a telltale ear blush.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level medium close-up in <Subject 3> of <Subject 1> centered chest-up, facing three-quarter right, both empty hands raised near her chest. The camera pedestals up briskly. <Subject 1>'s shoulders jolt at the threat before her eyes snap wide with gleeful mischief. Holding back a grin, she rubs her palms together briskly near her chest. Her bright fox eyes lock eagerly toward frame right down the corridor.
+[Shot 2] At 00:03.292, the camera cuts to an eye-level wide shot in <Subject 4> of <Subject 2> from behind, striding rightward toward the inner palace exit at frame right with hands clasped behind his back. The camera holds a static shot. Golden sunset rays slice across <Subject 2>'s cold pale robe and cast a long shadow down the planks. Mid-stride, his stepping foot catches sharply for a half-beat and his wide sleeves snap taut before his tense shoulders square and he marches onward.
+[Shot 3] At 00:05.542, the camera cuts to an eye-level extreme close-up in <Subject 4> tight on <Subject 2>'s neck, silver temple hair, pale ear, and crisp jawline facing right. The camera pushes in crisply. Warm sunset light gilds his silver strands and crisp white collar as he marches on. Loose silver strands sweep aside in his stride, uncovering his pale ear tip as a telltale faint pink blush spreads across it against his rigidly set jawline.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a brisk rub of palms, crisp footsteps hitching abruptly on wooden planks, and a sharp silk sleeve swish.
+
+non_diegetic_music:
+N/A

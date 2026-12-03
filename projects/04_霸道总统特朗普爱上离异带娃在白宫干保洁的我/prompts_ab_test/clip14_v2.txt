@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office angle in <Picture 1>, with left window light, dark parquet floor, arched cream double door at center-left, and carved side table at center-right.
+<Subject 2> is the Oval Office environment in <Picture 2>, with right arched windows casting golden sunset light, dark parquet floor, oval rug, and Resolute Desk on the left.
+<Subject 3> is the side Oval Office angle in <Picture 3>, with right arched windows, dark parquet floor, oval rug, and Resolute Desk edge at left foreground.
+<Subject 4> is the heavyset older Western man in <Picture 4>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 5> is the young East Asian housekeeper in <Picture 5>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 6> is the 5-year-old East Asian boy in <Picture 6>, with short black hair, a yellow sweatshirt, and blue denim overalls.
+<Subject 7> is the half-bitten steamed pork bun exposing pork-scallion filling in <Picture 7>.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 6> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 4> kneels to propose with <Subject 7>, <Subject 5> freezes in slow-motion shock, and <Subject 6> hugs <Subject 4>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 3> (appears in [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 1], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 5> (appears in [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 6> (appears in [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 7> (appears in [Shot 1], [Shot 3]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in live-action 35mm cinema film shot on ARRI Alexa Mini LF with warm golden-hour sunset sunlight and natural film grain style. Warm golden sunset rays pour through the tall arched windows, casting warm rim highlights across subjects and long crisp window-pane light bands over the dark parquet floor and oval rug.
+[Shot 1] A slight high-angle medium shot in <Subject 1>: <Subject 4> stands right beside the carved side table, facing left. The camera arcs clockwise slightly. First, <Subject 4>'s right hand snatches <Subject 7> off the side table. Then, dropping onto one knee left, both hands raise <Subject 7> earnestly with gleaming eyes. <Subject 4> (S1), an older man with a booming voice whose timbre follows <Audio 1>, says domineeringly yet eagerly at a brisk pace, <d>[Chinese] 来当我夫人，再蒸十笼！</d>
+[Shot 2] At 00:02.400, the camera cuts to an eye-level close-up in <Subject 2> captured in crisp slow motion of <Subject 5> left of center, facing right. The camera pushes in with small amplitude at slow speed. Loose dark hair strands drift softly as <Subject 5> freezes with wide blank eyes, high brows, and slack jaw, shoulders jolting once.
+[Shot 3] At 00:04.600, the camera cuts to an eye-level wide shot in <Subject 3> with <Subject 5> left and kneeling <Subject 4> right. The camera pulls out slowly at normal speed. <Subject 6> sprints rightward to hug <Subject 4>'s shoulders as <Subject 5> covers her face. <Subject 4>'s left arm steadies <Subject 6> while his right hand lifts <Subject 7> proudly. Beaming, <Subject 6> (S2), a young boy with a bright voice whose timbre follows <Audio 2>, shouts briskly, <d>[Chinese] 我有金毛新爸啦！</d>
+
+overall_soundscape:
+Suit rustle, soft knee thud, slow-motion breath, quick child footsteps, and calm indoor room tone.
+
+non_diegetic_music:
+N/A

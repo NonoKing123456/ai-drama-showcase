@@ -1,0 +1,14 @@
+{
+  "seg_id": "EP01_G21",
+  "length_frames": 141,
+  "shot_count": 2,
+  "total_words": 428,
+  "detail_words": 183,
+  "ref_image_count": 5,
+  "prompt_sha256": "abcc507bd2a23a23",
+  "status": "WARN",
+  "errors": [],
+  "warnings": [
+    "检测到冷冽/威压情绪词与 at a brisk pace 同句冲突，建议核对语速档位"
+  ]
+}

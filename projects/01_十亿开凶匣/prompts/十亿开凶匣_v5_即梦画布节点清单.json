@@ -1,0 +1,24 @@
+{
+  "projectId": "9f1ca22b-466e-4f7a-8364-2c2b8130d5a6",
+  "webUrl": "https://jimeng.jianying.com/ai-tool/ai-canvas/9f1ca22b-466e-4f7a-8364-2c2b8130d5a6",
+  "assets": {
+    "hero": "node_d54dpp44x8",
+    "villain": "node_8s2ynt4s4s",
+    "hall": "node_wn0qmxyyw4",
+    "casket": "node_258khdq3ft",
+    "voice_hero": "node_vjd32925m9",
+    "voice_lin_cocky": "node_e74dgat9pt",
+    "voice_lin_terrified": "node_wd7s5px24v"
+  },
+  "shots": {
+    "M01_推镖逼匣_纵深同框全景": "node_pjz7dwx3yw",
+    "M02_冷笑激将_过肩纵深正反打": "node_nfp29c0qv5",
+    "M03_俯身猛撕_中近景连续跟拍起幅": "node_vj8kzqr9jt",
+    "M04_炮弹击飞_低机位多人爆发": "node_px19cj1a62",
+    "M05_濒死绝境_过山车谷底": "node_gn2ed7prx8",
+    "M06_千钧亮瞳拔簪_救场前奏": "node_k1sfn671eg",
+    "M07_闪身护前秒杀_过山车爆顶": "node_zr1r4bsq62",
+    "M08_高跟压手求饶_俯拍压迫同框": "node_v8tyamsjyx",
+    "M09_过肩逼问劈屏_极低仰拍压迫": "node_ab5xpt44ge"
+  }
+}

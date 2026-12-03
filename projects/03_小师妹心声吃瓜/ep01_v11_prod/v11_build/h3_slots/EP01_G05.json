@@ -1,0 +1,27 @@
+{
+  "seg_id": "EP01_G05",
+  "summary": "In the sunlit wooden corridor, <Subject 1> warmly presents <Subject 5> to an eager <Subject 2>, then subtly trips <Subject 2>'s stepping boot with an embroidered shoe.",
+  "env_details": {
+    "CORR": "dark wooden corridor planks, carved lattice windows, tall vermilion pillars, warm afternoon sunbeams",
+    "CORR_90": "side-angle dark wooden floorboards, carved lattice window wall, deep wooden eaves, warm golden side sunbeams"
+  },
+  "line_tones": {
+    "L1": "gentle, sweet, gracious"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium long two-shot in <Subject 3> with <Subject 2> at frame left facing three-quarter right and <Subject 1> at frame right facing three-quarter left, holding <Subject 5> in her right hand with <Subject 6> at her waist.",
+      "camera": "The camera trucks left.",
+      "beats": "<Subject 1> stops two paces before <Subject 2>, left arm resting naturally as she extends <Subject 5> forward and <Subject 6> sways lightly. {{L1}} She speaks clearly with a warm, open smile, a sly glint flashing at the outer corners of her eyes before snapping right back into a sweet, gracious smile, while <Subject 2>'s eyes brighten and she leans in eagerly toward <Subject 5> as <Subject 1>'s hidden right foot tenses beneath her skirt."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a ground-level close-up insert in <Subject 4> locked tightly on the sunlit dark wooden floorboards, with the pale skirt hem of <Subject 1> at frame right facing left and <Subject 2>'s black boots stepping in from frame left.",
+      "camera": "The camera holds a static shot.",
+      "beats": "An embroidered shoe slips half an inch out from <Subject 1>'s pale skirt hem. <Subject 2>'s striding boot toe snags it, her instep twisting as both black boots skid across the planks and <Subject 1>'s shoe retracts."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a light silk rustle, a faint jade clink, brisk boot footsteps, a sharp shoe-catch thump, and boot soles skidding across wooden planks.",
+  "upstream_flags": []
+}

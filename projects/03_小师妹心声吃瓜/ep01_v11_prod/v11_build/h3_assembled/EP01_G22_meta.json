@@ -1,0 +1,12 @@
+{
+  "seg_id": "EP01_G22",
+  "length_frames": 192,
+  "shot_count": 3,
+  "total_words": 466,
+  "detail_words": 253,
+  "ref_image_count": 4,
+  "prompt_sha256": "f81e44a4d5421e41",
+  "status": "PASS",
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the tall young immortal master, as shown in <Picture 3>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 2> is the young female disciple, as shown in <Picture 4>, with a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery.
+<Subject 3> is the gentle senior female disciple, as shown in <Picture 5>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 1>, featuring reverse corridor archway, vermilion pillars, carved left windows, dark wooden planks.
+<Subject 5> is the side-angle wooden palace corridor environment shown in <Picture 2>, featuring side-view corridor planks, carved lattice windows, left entrance archway, right inner exit.
+<Subject 6> is the vermilion lacquer spirit-stone box, as shown in <Picture 6>.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] In the sunlit wooden corridor, <Subject 1> arrives with chilling authority before <Subject 2> kneels center to plead tearfully as <Subject 3> watches holding <Subject 6>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 2]): fully_preserved - identity, hair, and outfit retained.
+<Subject 4> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 2]): fully_preserved - environment architecture and lighting retained.
+<Subject 6> (appears in [Shot 2]): fully_preserved - prop shape, color, and details retained.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] A low-angle medium long shot in <Subject 4> of <Subject 1> centered at the corridor entrance, facing three-quarter right and blocking sunlight from the carved left window. The camera tilts up slowly. Rising from the still robe hem and casting a long sharp shadow across the sunlit dark planks, the frame reveals <Subject 1> standing upright with shoulders squared and wide sleeves drawn back. <Subject 1>'s cold pale gaze drops sharply toward lower right with a composed, unyielding expression.
+[Shot 2] At 00:02.083, the camera cuts to an eye-level wide three-shot in <Subject 5> with <Subject 1> standing at frame left by the corridor entrance facing right, <Subject 2> kneeling center facing left, and <Subject 3> at frame right near the inner exit facing left, left arm lowered and right hand holding <Subject 6>. The camera pulls out slightly. Already kneeling on the planks, <Subject 2> settles forward, tears welling, raising both trembling hands toward <Subject 1> and pleading with brisk lip movement. <Subject 2> (S1), a girl of about eighteen with a bright, sweet, lively voice whose timbre follows <Audio 1>, says in a tearful, pleading, flustered tone at a brisk pace, <d>[Chinese] 师尊明鉴！我穷得只剩烤鸭梦，偷铁牌干嘛！</d> As she finishes, she snaps her lips shut and hunches slightly while <Subject 1> looks down coldly and <Subject 3> watches quietly.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with knees settling onto floorboards, a faint corridor draft, and light silk rustle.
+
+non_diegetic_music:
+N/A

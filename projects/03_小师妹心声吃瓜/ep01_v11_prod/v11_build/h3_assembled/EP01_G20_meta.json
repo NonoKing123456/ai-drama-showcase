@@ -1,0 +1,12 @@
+{
+  "seg_id": "EP01_G20",
+  "length_frames": 141,
+  "shot_count": 2,
+  "total_words": 387,
+  "detail_words": 158,
+  "ref_image_count": 5,
+  "prompt_sha256": "9bb3d214802f6b0c",
+  "status": "PASS",
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the reverse Oval Office in <Picture 1>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 2> is the Oval Office in <Picture 2>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 3> is the heavyset older Western man in <Picture 3>, with swept-back golden-blonde hair, a dark navy suit, and a long bright red tie.
+<Subject 4> is the young East Asian housekeeper in <Picture 4>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 5> is the silver-pole wet cotton mop in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 3> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 3> strides through the doors, <Subject 4> waves <Subject 5> frantically to warn him, and <Subject 3> boasts while marching forward.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Subject 5> ([Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] 15-degree low-angle medium shot in <Subject 1>: <Subject 3> thrusts both palms forcefully against the center-left arched cream double doors, flinging both heavy panels wide open with a loud wooden bang and creak of heavy hinges as he strides proudly through. Taking two bold paces forward-right into the room with two heavy leather footsteps echoing on parquet as his red tie swings left, he lifts his chin and sweeps a smug, self-assured gaze across the room. The camera pulls out smoothly.
+[Shot 2] At 00:01.900, the camera cuts to a slightly low eye-level medium close-up in <Subject 2> of <Subject 4> left-of-center facing right. The camera shakes slightly. Snapping her head up with startled wide eyes and raised brows, <Subject 4> leans forward, hoists <Subject 5>'s pole high, and waves rightward with a sharp air whoosh of the metal pole. <Subject 4> (S1), whose timbre follows <Audio 1>, shouts briskly in alarmed panic, <d>[Chinese] 哎！地板没干！</d>
+[Shot 3] At 00:03.800, the camera cuts to a 10-degree low-angle medium close-up in <Subject 1> of <Subject 3> right-of-center facing left. The camera pushes in steadily. <Subject 3> raises his chin loftily, gaze sailing straight ahead past the floor as he lifts his right hand with thumb and forefinger pinched in a signature OK-ring gesture while stepping forward-left toward camera with brisk heavy leather footsteps on parquet. <Subject 3> (S2), whose timbre follows <Audio 2>, declares briskly in booming, pompous arrogance, <d>[Chinese] 没人比我更懂走路！</d>
+
+overall_soundscape:
+Heavy wooden doors swinging open, brisk leather footsteps on parquet, sharp mop pole swoosh, calm indoor room tone.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,53 @@
+[
+  {
+    "seg_id": "EP01_G01",
+    "mp4": "D:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\videos\\r1\\EP01_G01.mp4",
+    "exists": true,
+    "has_voice_card": true,
+    "width": 768,
+    "height": 1344,
+    "fps": 24.0,
+    "duration": 7.292,
+    "expected_sec": 7.292,
+    "has_audio": true,
+    "audio_sr": 32000,
+    "audio_ch": 2,
+    "mean_volume_db": -27.3,
+    "max_volume_db": -8.0,
+    "flags": []
+  },
+  {
+    "seg_id": "EP01_G11",
+    "mp4": "D:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\videos\\r1\\EP01_G11.mp4",
+    "exists": true,
+    "has_voice_card": true,
+    "width": 768,
+    "height": 1344,
+    "fps": 24.0,
+    "duration": 7.292,
+    "expected_sec": 7.292,
+    "has_audio": true,
+    "audio_sr": 32000,
+    "audio_ch": 2,
+    "mean_volume_db": -27.0,
+    "max_volume_db": -11.7,
+    "flags": []
+  },
+  {
+    "seg_id": "EP01_G21",
+    "mp4": "D:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\videos\\r1\\EP01_G21.mp4",
+    "exists": true,
+    "has_voice_card": true,
+    "width": 768,
+    "height": 1344,
+    "fps": 24.0,
+    "duration": 5.875,
+    "expected_sec": 5.875,
+    "has_audio": true,
+    "audio_sr": 32000,
+    "audio_ch": 2,
+    "mean_volume_db": -22.2,
+    "max_volume_db": -2.7,
+    "flags": []
+  }
+]

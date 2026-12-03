@@ -1,0 +1,34 @@
+{
+  "seg_id": "EP01_G03",
+  "summary": "<Subject 1> kneels hugging <Subject 6> and <Subject 5>; <Subject 2> freezes hearing her thought.",
+  "env_details": {
+    "WSTEPS_0": "carved balustrades, jade archway, mist",
+    "WSTEPS_180": "pale steps, carved railings, mist"
+  },
+  "line_tones": {
+    "L1": "coaxing, flattering",
+    "L2": "startled, panicked"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "High-angle medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter right, hugging <Subject 6> and flat <Subject 5>.",
+      "camera": "The camera pedestals down.",
+      "beats": "Dropping swiftly onto her knees, <Subject 1> keeps <Subject 5>'s dry red \"300\" stamp visible, bows briskly, lifting her chin. {{L1}} She beams upward."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle macro in <Subject 4> of a pale right hand and frost-white silver-embroidered silk cuff, three-quarter left.",
+      "camera": "The camera holds a static shot.",
+      "beats": "Sunlight glints on silver weave as fingertips brush the spotless cuff, silk edge trembling."
+    },
+    {
+      "shot_index": 3,
+      "framing": "a low-angle close-up in <Subject 4> of <Subject 2> centered, facing three-quarter left, fingertips at his cuff.",
+      "camera": "The camera pushes in.",
+      "beats": "<Subject 2> keeps a composed, silent expression, jaw set as he brushes his cuff. {{L2}} His fingertips freeze abruptly, throat swallowing subtly; brows knit as suspicious eyes snap downward."
+    }
+  ],
+  "soundscape": "Mountain breeze along the open jade stairway, brisk sliding footsteps on stone, and light silk sleeve rustle.",
+  "upstream_flags": []
+}

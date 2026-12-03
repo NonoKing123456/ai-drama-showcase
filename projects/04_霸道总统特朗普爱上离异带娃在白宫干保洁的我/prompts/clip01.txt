@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the Oval Office in <Picture 1>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 2> is the side Oval Office in <Picture 2>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 3> is the young East Asian housekeeper in <Picture 3>, with a low dark ponytail, light-blue and white uniform, and yellow rubber gloves.
+<Subject 4> is the 5-year-old East Asian boy in <Picture 4>, with short black hair, a yellow sweatshirt, and blue denim overalls.
+<Subject 5> is the silver-pole wet cotton mop in <Picture 5>.
+<Subject 6> is the plump white steamed pork bun in <Picture 6>.
+<Subject 7> is the yellow A-frame floor sign reading "WET" in <Picture 7>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 3> whispers while mopping, <Subject 4> hides with <Subject 6>, and <Subject 3> plants <Subject 7>.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Subject 5> ([Shot 1]): fully_preserved.
+<Subject 6> ([Shot 2]): fully_preserved.
+<Subject 7> ([Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] Eye-level medium close-up in <Subject 1>: <Subject 3> stands left-of-center facing right, leaning forward as she sweeps <Subject 5> briskly rightward with brisk wet mop swishes across the wood. The camera tracks alongside right. Glancing down-left with furrowed brows, <Subject 3> (S1), whose timbre follows <Audio 1>, whispers briskly in a hushed, urgent, tense tone, <d>[Chinese] 豆豆别出声，拖完咱就溜！</d> Her eyes dart watchfully toward the right door.
+[Shot 2] At 00:02.600, the camera cuts to a floor-level close-up in <Subject 2> beneath dark desk panels where a narrow sunset slit warms the parquet, <Subject 4> low-center. The camera pedestals down slowly. Cupping warm <Subject 6> tightly in both small hands against his chest, <Subject 4> nods eagerly with wide bright eyes, tucking his chin as his little white sneakers scuff lightly across the wood, scooting half a foot deeper inside.
+[Shot 3] At 00:04.600, the camera cuts to a 35-degree high-angle extreme close-up in <Subject 2> on the glossy wet floor. The camera holds a static shot. <Subject 3>'s gloved right hand enters from top-left and snaps yellow <Subject 7> upright onto the sunlit reflection with a crisp plastic clack onto the wet parquet; its plastic feet kiss the thin water sheen, sending fine concentric ripples across the trembling warm golden wood-floor reflection as her hand withdraws cleanly.
+
+overall_soundscape:
+Brisk wet mop swishes on wood, soft fabric rustle under the desk, crisp plastic clack on wet parquet, calm room tone.
+
+non_diegetic_music:
+N/A

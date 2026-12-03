@@ -1,0 +1,27 @@
+{
+  "seg_id": "EP01_G19",
+  "summary": "In the sunlit wooden corridor, <Subject 1> kneels clutching <Subject 5> with a stiff forced smile as <Subject 2> turns and strides away.",
+  "env_details": {
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light",
+    "CORR_90": "side-angle wooden corridor, carved lattice windows, tall vermilion pillars, warm golden floor shafts"
+  },
+  "line_tones": {
+    "L1": "strained, forced, flattering"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "A high-angle medium close-up in <Subject 3> of <Subject 1> kneeling centered, facing three-quarter right, clutching <Subject 5> in her left arm and pressing her right hand over her chest.",
+      "camera": "The camera pulls out.",
+      "beats": "<Subject 1> freezes rigidly, eyes brimming as her trembling lips force a stiff, flattering smile toward upper frame right. {{L1}} Speaking with taut lip movement, she holds the kneeling pose, hugging <Subject 5> tightly with tense brows and a helpless gaze."
+    },
+    {
+      "shot_index": 2,
+      "framing": "an eye-level medium long two-shot in <Subject 4> with the corridor entrance at frame left and the inner palace exit at frame right: <Subject 2> stands at frame left turning right, while <Subject 1> kneels nearby holding <Subject 5>.",
+      "camera": "The camera pans right.",
+      "beats": "Flicking wide sleeves cleanly, <Subject 2> clasps both hands behind the back and strides briskly from frame left past kneeling <Subject 1> toward the inner palace exit at frame right, robe hem sweeping past lattice windows and vermilion pillars. As <Subject 2> walks several steps ahead to the right, <Subject 1> stays kneeling at frame left holding <Subject 5>, watching right as her shoulders hitch slightly, ready to spring up."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a soft cloth clutch against the ledger, a crisp silk sleeve flick, and steady footsteps receding on floorboards.",
+  "upstream_flags": []
+}

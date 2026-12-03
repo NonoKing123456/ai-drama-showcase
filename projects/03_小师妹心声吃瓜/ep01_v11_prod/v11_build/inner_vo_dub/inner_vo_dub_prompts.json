@@ -1,0 +1,204 @@
+{
+  "episode": "EP01",
+  "project_id": "cf45569d-9d25-4f90-9050-428b1d225e35",
+  "voice_ref": "res:cf082cd9-72be-4e0c-8b89-4c979018eefb",
+  "model": "seed_audio_v1",
+  "mode": "tts",
+  "scenario": "omni-dubbing",
+  "groups": [
+    {
+      "group_id": "GroupA",
+      "title": "EP01_心声A组_复用已测通过版",
+      "reused_from": "d:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\inner_vo_test\\EP01_GroupA_styleA_test.mp3",
+      "output_file": "d:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\inner_vo_dub\\EP01_GroupA.mp3",
+      "line_count": 6,
+      "prompt": "参考@资源1 的清脆少女音色，纯干声内心独白，无背景音乐、无环境音效，语速轻快灵动：\n惊疑微震吐槽：“完了，洁癖师尊要把我片成烤鸭！”\n[完全安静停顿两秒]\n两眼放光花痴惊叹：“哇，师尊睫毛能荡秋千！”\n[完全安静停顿两秒]\n花痴赞叹：“这细腰冷脸，绝世冰雕啊！”\n[完全安静停顿两秒]\n急促吐槽：“穿进这本虐文真要命！”\n[完全安静停顿两秒]\n急促心声嘀咕：“我只想拿攒的三百灵石。”\n[完全安静停顿两秒]\n护食委屈：“下山开脆皮烤鸭店！”",
+      "lines": [
+        {
+          "index": 1,
+          "seg_id": "EP01_G03",
+          "short_seg_id": "G03",
+          "shot": "S09",
+          "orig_text": "完了，洁癖师尊要把我片成烤鸭！",
+          "prompt_text": "完了，洁癖师尊要把我片成烤鸭！",
+          "emotion": "惊疑微震"
+        },
+        {
+          "index": 2,
+          "seg_id": "EP01_G08",
+          "short_seg_id": "G08",
+          "shot": "S20",
+          "orig_text": "哇，师尊睫毛能荡秋千！",
+          "prompt_text": "哇，师尊睫毛能荡秋千！",
+          "emotion": "花痴惊叹"
+        },
+        {
+          "index": 3,
+          "seg_id": "EP01_G08",
+          "short_seg_id": "G08",
+          "shot": "S21",
+          "orig_text": "这细腰冷脸，绝世冰雕啊！",
+          "prompt_text": "这细腰冷脸，绝世冰雕啊！",
+          "emotion": "花痴赞叹"
+        },
+        {
+          "index": 4,
+          "seg_id": "EP01_G09",
+          "short_seg_id": "G09",
+          "shot": "S22",
+          "orig_text": "穿进这本虐文真要命！",
+          "prompt_text": "穿进这本虐文真要命！",
+          "emotion": "急促吐槽"
+        },
+        {
+          "index": 5,
+          "seg_id": "EP01_G09",
+          "short_seg_id": "G09",
+          "shot": "S23",
+          "orig_text": "我只想拿攒的三百灵石，",
+          "prompt_text": "我只想拿攒的三百灵石。",
+          "emotion": "急促心声"
+        },
+        {
+          "index": 6,
+          "seg_id": "EP01_G10",
+          "short_seg_id": "G10",
+          "shot": "S24",
+          "orig_text": "下山开脆皮烤鸭店！",
+          "prompt_text": "下山开脆皮烤鸭店！",
+          "emotion": "护食委屈"
+        }
+      ]
+    },
+    {
+      "group_id": "GroupB",
+      "title": "EP01_心声B组_正式",
+      "output_file": "d:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\inner_vo_dub\\EP01_GroupB.mp3",
+      "line_count": 7,
+      "prompt": "参考@资源1 的清脆少女音色，纯干声内心独白，无背景音乐、无环境音效，语速偏快、吃瓜兴致高昂：\n叹着气吃瓜惋惜：“可惜半个月后，白莲师姐会盗走千年冰髓。”\n[完全安静停顿两秒]\n语调飙高八卦吃瓜：“连夜跟魔教少主私奔。”\n[完全安静停顿两秒]\n兴奋炸雷般惊呼剧透：“把师尊卖去魔教当人形冰块炉鼎！”\n[完全安静停顿两秒]\n倒吸凉气吃痛吐槽：“嘶，铁牌烫手，刚从暖手炉掏的吧？”\n[完全安静停顿两秒]\n连珠炮快嘴嫌弃差评：“还沾新朱砂，栽赃不晾凉，差评！”\n[完全安静停顿两秒]\n两眼放光财迷讨赏：“白莲溜啦！快给三百灵石开烤鸭店。”\n[完全安静停顿两秒]\n护食耍赖傲娇强调：“少只鸭腿都不干！”",
+      "lines": [
+        {
+          "index": 1,
+          "seg_id": "EP01_G10",
+          "short_seg_id": "G10",
+          "shot": "S25",
+          "orig_text": "可惜半个月后，白莲师姐会盗走千年冰髓，",
+          "prompt_text": "可惜半个月后，白莲师姐会盗走千年冰髓。",
+          "emotion": "叹着气吃瓜惋惜"
+        },
+        {
+          "index": 2,
+          "seg_id": "EP01_G11",
+          "short_seg_id": "G11",
+          "shot": "S26",
+          "orig_text": "连夜跟魔教少主私奔，",
+          "prompt_text": "连夜跟魔教少主私奔。",
+          "emotion": "语调飙高八卦吃瓜"
+        },
+        {
+          "index": 3,
+          "seg_id": "EP01_G11",
+          "short_seg_id": "G11",
+          "shot": "S27",
+          "orig_text": "把师尊卖去魔教当人形冰块炉鼎！",
+          "prompt_text": "把师尊卖去魔教当人形冰块炉鼎！",
+          "emotion": "兴奋炸雷般惊呼剧透"
+        },
+        {
+          "index": 4,
+          "seg_id": "EP01_G12",
+          "short_seg_id": "G12",
+          "shot": "S29",
+          "orig_text": "嘶，铁牌烫手，刚从暖手炉掏的吧？",
+          "prompt_text": "嘶，铁牌烫手，刚从暖手炉掏的吧？",
+          "emotion": "倒吸凉气吃痛吐槽"
+        },
+        {
+          "index": 5,
+          "seg_id": "EP01_G12",
+          "short_seg_id": "G12",
+          "shot": "S30",
+          "orig_text": "还沾新朱砂，栽赃不晾凉，差评！",
+          "prompt_text": "还沾新朱砂，栽赃不晾凉，差评！",
+          "emotion": "连珠炮快嘴嫌弃差评"
+        },
+        {
+          "index": 6,
+          "seg_id": "EP01_G17",
+          "short_seg_id": "G17",
+          "shot": "S40",
+          "orig_text": "白莲溜啦！快给三百灵石开烤鸭店，",
+          "prompt_text": "白莲溜啦！快给三百灵石开烤鸭店。",
+          "emotion": "两眼放光财迷讨赏"
+        },
+        {
+          "index": 7,
+          "seg_id": "EP01_G17",
+          "short_seg_id": "G17",
+          "shot": "S41",
+          "orig_text": "少只鸭腿都不干！",
+          "prompt_text": "少只鸭腿都不干！",
+          "emotion": "护食耍赖傲娇强调",
+          "emotion_correction_note": "原manifest为'冷慢威压'系师尊镜头情绪，已纠偏为姜离本人护食讨赏傲娇情绪"
+        }
+      ]
+    },
+    {
+      "group_id": "GroupC",
+      "title": "EP01_心声C组_正式",
+      "output_file": "d:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\ep01_v11_prod\\v11_build\\inner_vo_dub\\EP01_GroupC.mp3",
+      "line_count": 5,
+      "prompt": "参考@资源1 的清脆少女音色，纯干声内心独白，无背景音乐、无环境音效，前半气鼓炸毛、后半压低声音狡黠窃喜：\n气鼓鼓炸毛吐槽：“扣钱还抓壮丁？书里说你月圆夜。”\n[完全安静停顿两秒]\n压低声音神秘揭老底：“总躲软榻下，抱神秘玉匣发抖。”\n[完全安静停顿两秒]\n摩拳擦掌狡黠放狠话：“今晚进寝殿先扒你底细！”\n[完全安静停顿两秒]\n压低声音暗爽搓手窃喜：“此地无银三百两！越不让看越有瓜。”\n[完全安静停顿两秒]\n贼兮兮狡黠窃喜发誓：“今晚非瞅一眼不可！”",
+      "lines": [
+        {
+          "index": 1,
+          "seg_id": "EP01_G20",
+          "short_seg_id": "G20",
+          "shot": "S46",
+          "orig_text": "扣钱还抓壮丁？书里说你月圆夜",
+          "prompt_text": "扣钱还抓壮丁？书里说你月圆夜。",
+          "emotion": "气鼓鼓炸毛吐槽"
+        },
+        {
+          "index": 2,
+          "seg_id": "EP01_G20",
+          "short_seg_id": "G20",
+          "shot": "S47",
+          "orig_text": "总躲软榻下，抱神秘玉匣发抖，",
+          "prompt_text": "总躲软榻下，抱神秘玉匣发抖。",
+          "emotion": "压低声音神秘揭老底",
+          "emotion_correction_note": "原manifest为'骤然顿滞'系师尊反应，已纠偏为姜离本人神秘揭老底心声"
+        },
+        {
+          "index": 3,
+          "seg_id": "EP01_G21",
+          "short_seg_id": "G21",
+          "shot": "S48",
+          "orig_text": "今晚进寝殿先扒你底细！",
+          "prompt_text": "今晚进寝殿先扒你底细！",
+          "emotion": "摩拳擦掌狡黠放狠话",
+          "emotion_correction_note": "原manifest为'凌厉回眸'系师尊动作，已纠偏为姜离本人狡黠挖瓜放狠话"
+        },
+        {
+          "index": 4,
+          "seg_id": "EP01_G22",
+          "short_seg_id": "G22",
+          "shot": "S50",
+          "orig_text": "此地无银三百两！越不让看越有瓜，",
+          "prompt_text": "此地无银三百两！越不让看越有瓜。",
+          "emotion": "压低声音暗爽搓手窃喜"
+        },
+        {
+          "index": 5,
+          "seg_id": "EP01_G22",
+          "short_seg_id": "G22",
+          "shot": "S51",
+          "orig_text": "今晚非瞅一眼不可！",
+          "prompt_text": "今晚非瞅一眼不可！",
+          "emotion": "贼兮兮狡黠窃喜发誓",
+          "emotion_correction_note": "原manifest为'暗藏悸动'，已纠偏为姜离本人贼兮兮狡黠窃喜吃瓜情绪"
+        }
+      ]
+    }
+  ]
+}

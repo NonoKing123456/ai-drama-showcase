@@ -1,0 +1,393 @@
+{
+  "schema": "v11_h3_native_av_pack",
+  "seg_id": "EP01_G12",
+  "short_seg_id": "G12",
+  "episode": "EP01",
+  "prev_beat_context": {
+    "seg_id": "G11",
+    "shot": "S27A",
+    "intent": "核爆情绪落点微距：霜白广袖垂落身侧，修长五指猛然攥拳指节发白",
+    "end_state": "修长五指在霜白广袖边缘死死攥紧成拳定格，发白指节透出压抑至极的冰寒震怒，直承下镜三人对峙扫视。",
+    "physical_action": "180度平视极近微距定镜（纯垂袖手部特写不露人脸），沈清寒垂落身侧的霜白广袖下修长五指猛然收拢攥拳、指节骤然发白。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [],
+    "facing": "three_quarter_right",
+    "cam_view": "180",
+    "composition_type": "insert_macro",
+    "caption_mode": "silent",
+    "dialogue": "",
+    "summary": "紧承上段 G11 末镜 S27A（核爆情绪落点微距：霜白广袖垂落身侧，修长五指猛然攥拳指节发白） 空间:180°/three_quarter_right/insert_macro"
+  },
+  "next_beat_preview": {
+    "seg_id": "G13",
+    "shot": "S31",
+    "intent": "微距特写坐实余温细灰与新朱砂物证",
+    "start_state": "90度横向长廊虚化光带为底，沈清寒修长白皙双指已自黑红衣袖边缘利落夹出乌沉沾灰朱砂寒铁牌，带离袖口。",
+    "physical_action": "双指利落拈出沾灰朱砂寒铁牌，拇指指腹慢碾铁面细灰与新朱砂痕验查余温。",
+    "characters": [
+      "shen_qinghan"
+    ],
+    "props": [
+      "IRON_TOKEN"
+    ],
+    "facing": "right",
+    "cam_view": "90",
+    "composition_type": "insert_macro",
+    "summary": "衔接下段 G13 首镜 S31（微距特写坐实余温细灰与新朱砂物证） 空间:90°/right/insert_macro"
+  },
+  "scene_axes": {
+    "compass": {
+      "wenxin_steps": {
+        "0": {
+          "env_zone": "wenxin_steps",
+          "light": "宝石蓝晴空，左上45度暖金斜阳",
+          "layout": "左侧汉白玉雕云栏杆与悬崖云海，右侧暗灰块石高墙与朱红玉门飞檐",
+          "usage": "姜离下行狂奔、滑跪磕头、仰脸赔笑正面（facing: front / three_quarter_right）"
+        },
+        "180": {
+          "env_zone": "wenxin_steps_180",
+          "light": "右上45度暖金侧逆轮廓光",
+          "layout": "左侧暗灰块石高墙与朱红玉门飞檐，右侧汉白玉栏杆与山谷云海",
+          "usage": "沈清寒玉门出场迎面急刹、冷脸掸袖、居高临下盯审与跟进正面（facing: front / three_quarter_left）"
+        },
+        "macro": {
+          "env_zone": "macro_clean",
+          "light": "暖金斜阳奶油虚化背景",
+          "usage": "拎后领悬空、烤鸭油纸啪贴胸襟、掸袖指尖骤顿、磕头等极近特写（严禁调用未注册90°长阶空镜）"
+        }
+      },
+      "corridor": {
+        "0": {
+          "env_zone": "corridor_interior",
+          "light": "右侧雕花长窗斜射暖金光束",
+          "layout": "右窗左柱，深幽木构长廊纵深",
+          "usage": "姜离跪地/赔笑/炸毛正面，以及苏婉儿受审/端庄退让正面（facing: front / three_quarter_right，向画面右前方/180°方向望向沈清寒）"
+        },
+        "180": {
+          "env_zone": "corridor_interior_180",
+          "light": "左侧雕花长窗斜射暖金光束",
+          "layout": "左窗右柱，深色木地板暗部通透",
+          "usage": "沈清寒入廊俯视压迫、冷声验伪、扬袖抽契、骤滞凌厉回眸正面（facing: front / three_quarter_left，向画面左前方/0°方向俯视姜离与苏婉儿）"
+        },
+        "90": {
+          "env_zone": "corridor_interior_90",
+          "light": "横向平行窗格暖金光带落深色木地板",
+          "layout": "横向平行雕花长窗与暗朱红立柱（太清寝殿长廊纵深共用）",
+          "usage": "绊脚散纸、广袖擦腕暗塞铁牌、递牌指印、抽契横向交锋、沈清寒雪白背影负手离去及夕阳耳尖泛红尾镜"
+        }
+      }
+    },
+    "facing_lock": {
+      "wenxin_steps_jiang_li": "始终0°机位（wenxin_steps），朝向镜头/屏幕右前方（front / three_quarter_right），下位high_down",
+      "wenxin_steps_shen_qinghan": "始终180°机位（wenxin_steps_180），朝向镜头/屏幕左前方（front / three_quarter_left），上位low_up",
+      "corridor_jiang_li": "始终0°机位（corridor_interior），面向屏幕左前方180°侧的沈清寒（three_quarter_left / front），跪姿high_down",
+      "corridor_su_waner": "始终0°机位（corridor_interior）为主，与姜离同处0°阵营面对180°侧沈清寒；act2初遇姜离时可站廊深处0°/90°侧迎面",
+      "corridor_shen_qinghan": "始终180°机位（corridor_interior_180），面向屏幕右前方0°侧的姜离与苏婉儿（three_quarter_right / front），上位low_up；退场背影转90°横廊向右远去"
+    }
+  },
+  "env_zone": "corridor_interior",
+  "indoor": true,
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "lighting_baseline": "Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.",
+  "length_frames": 192,
+  "raw_frames": 192,
+  "gen_sec": 8.0,
+  "shot_count": 3,
+  "has_ref_audio": false,
+  "first_frame_mode": "env_plate",
+  "assets": {
+    "pictures": [
+      {
+        "tag": "<Picture 1>",
+        "role": "env_plate",
+        "cam_view": "90",
+        "asset_key": "CORR_90",
+        "file": "ENV_CORRIDOR_90_REF.png"
+      },
+      {
+        "tag": "<Picture 2>",
+        "role": "env_plate",
+        "cam_view": "0",
+        "asset_key": "CORR",
+        "file": "ENV_CORRIDOR_REF.png"
+      },
+      {
+        "tag": "<Picture 3>",
+        "role": "character",
+        "char_key": "shen_qinghan",
+        "costume_state": "base",
+        "file": "char_shen_qinghan_half.png"
+      },
+      {
+        "tag": "<Picture 4>",
+        "role": "character",
+        "char_key": "su_waner",
+        "costume_state": "base",
+        "file": "char_su_waner_half.png"
+      },
+      {
+        "tag": "<Picture 5>",
+        "role": "character",
+        "char_key": "jiang_li",
+        "costume_state": "base",
+        "file": "char_jiang_li_half.png"
+      },
+      {
+        "tag": "<Picture 6>",
+        "role": "prop",
+        "prop_key": "IRON_TOKEN",
+        "file": "PROP_04_沾灰朱砂寒铁牌.png"
+      }
+    ]
+  },
+  "ref_audios": [],
+  "lines": {
+    "L1": {
+      "line_id": "L1",
+      "shot": "S29",
+      "shot_index": 2,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 3>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "嘶，铁牌烫手，刚从暖手炉掏的吧？",
+      "in_frame": true,
+      "emotion": "吃痛吐槽",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    },
+    "L2": {
+      "line_id": "L2",
+      "shot": "S30",
+      "shot_index": 3,
+      "speaker": "jiang_li",
+      "subject_tag": "<Subject 3>",
+      "speaker_tag": "",
+      "audio_tag": "",
+      "mode": "inner_vo",
+      "post_dub": true,
+      "text": "还沾新朱砂，栽赃不晾凉，差评！",
+      "in_frame": true,
+      "emotion": "快嘴差评",
+      "pace": "fast",
+      "pace_hint_en": "at a brisk pace",
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice",
+      "pronoun": "she"
+    }
+  },
+  "subjects": [
+    {
+      "tag": "<Subject 1>",
+      "kind": "character",
+      "char_key": "shen_qinghan",
+      "name_cn": "沈清寒",
+      "who_en": "the tall young immortal master",
+      "picture_tag": "<Picture 3>",
+      "costume_state": "base",
+      "traits": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery",
+      "pronoun": "he",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 2>",
+      "kind": "character",
+      "char_key": "su_waner",
+      "name_cn": "苏婉儿",
+      "who_en": "the gentle senior female disciple",
+      "picture_tag": "<Picture 4>",
+      "costume_state": "base",
+      "traits": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]"
+      ]
+    },
+    {
+      "tag": "<Subject 3>",
+      "kind": "character",
+      "char_key": "jiang_li",
+      "name_cn": "姜离",
+      "who_en": "the young female disciple",
+      "picture_tag": "<Picture 5>",
+      "costume_state": "base",
+      "traits": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery",
+      "pronoun": "she",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 4>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "90",
+      "asset_key": "CORR_90",
+      "name_en": "side-angle wooden palace corridor",
+      "picture_tag": "<Picture 1>",
+      "appears_in_shots": [
+        "[Shot 1]",
+        "[Shot 3]"
+      ]
+    },
+    {
+      "tag": "<Subject 5>",
+      "kind": "environment",
+      "env_zone": "corridor_interior",
+      "cam_view": "0",
+      "asset_key": "CORR",
+      "name_en": "wooden palace corridor",
+      "picture_tag": "<Picture 2>",
+      "appears_in_shots": [
+        "[Shot 2]"
+      ]
+    },
+    {
+      "tag": "<Subject 6>",
+      "kind": "prop",
+      "prop_key": "IRON_TOKEN",
+      "name_cn": "寒铁牌",
+      "desc_en": "the dark matte cold iron token with fine ash and a dry square vermilion stamp mark",
+      "picture_tag": "<Picture 6>",
+      "appears_in_shots": [
+        "[Shot 2]",
+        "[Shot 3]"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot": "S28",
+      "shot_index": 1,
+      "act": "act2",
+      "cut_frame": 0,
+      "cut_ts": "00:00.000",
+      "gen_frames": 53,
+      "gen_sec": 2.208,
+      "edit_sec": 2.2,
+      "cam_view": "90",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MLS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "three_shot",
+      "facing": "right",
+      "camera_move": "arc_right",
+      "pace": "slow",
+      "characters": [
+        "shen_qinghan",
+        "su_waner",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 2>",
+        "<Subject 3>"
+      ],
+      "props": [],
+      "prop_subjects": [],
+      "caption_mode": "silent",
+      "speaker": "",
+      "dialogue": "",
+      "line_ids": [],
+      "intent": "90度三人侧景拍寒刃扫过与苏婉儿微怔垂眸",
+      "start_state": "90度横向长廊三人对峙侧景：左侧沈清寒负手冷立、袖下指节紧攥，居中地面姜离双膝规矩跪立低头，右侧苏婉儿侧身微朝向左前方侍立",
+      "action_beat": "镜头轻弧右移，左侧沈清寒冰蓝冷眸如刃横扫向右侧；右侧清晰呈现四分之三正侧脸的苏婉儿迎上寒芒明显微怔一僵，旋即垂眸含悲敛起笑意，左手自然贴身垂落",
+      "end_state": "左侧沈清寒森然锁定二人准备俯身验伪，居中姜离低头跪姿隐忍袖中烫牌，右侧苏婉儿垂眸含悲侍立，直承第三幕",
+      "physical_action": "90度三人中全景，左侧沈清寒以寒刃目光横扫右侧，居中姜离低姿跪立不动，右侧苏婉儿侧正面清晰可见被寒意扫中微怔后垂眸含悲、左手自然垂落。"
+    },
+    {
+      "shot": "S29",
+      "shot_index": 2,
+      "act": "act3",
+      "cut_frame": 53,
+      "cut_ts": "00:02.208",
+      "gen_frames": 72,
+      "gen_sec": 3.0,
+      "edit_sec": 2.6,
+      "cam_view": "0",
+      "env_subject": "<Subject 5>",
+      "shot_size": "CU",
+      "camera_height_angle": "high_down",
+      "composition_type": "single",
+      "facing": "three_quarter_left",
+      "camera_move": "static",
+      "pace": "fast",
+      "characters": [
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 3>"
+      ],
+      "props": [
+        "IRON_TOKEN"
+      ],
+      "prop_subjects": [
+        "<Subject 6>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "嘶，铁牌烫手，刚从暖手炉掏的吧？",
+      "line_ids": [
+        "L1"
+      ],
+      "intent": "定镜近景紧扣跪地暗龇牙与偷摸烫袖微表情",
+      "start_state": "右窗左柱0度定镜近景，姜离双膝规矩跪在廊心深色木地板上，双唇抿紧低头朝向左前方，黑红袖口边缘露出一角乌沉寒铁牌",
+      "action_beat": "姜离忽觉袖口灼烫，眉眼暗暗一抽龇了龇牙，右手飞快缩回在袖边偷摸了一下发烫铁牌边缘，随即触电般缩指并偷瞄左前方",
+      "end_state": "姜离迅即收住龇牙表情重新抿死双唇装乖，袖口乌黑铁角在暖金斜光下清晰可见",
+      "physical_action": "定镜近景，原地跪地姜离眉眼暗龇牙，指尖轻触发烫袖口寒铁牌边缘后迅即缩手，紧闭双唇偷瞄上位。"
+    },
+    {
+      "shot": "S30",
+      "shot_index": 3,
+      "act": "act3",
+      "cut_frame": 125,
+      "cut_ts": "00:05.208",
+      "gen_frames": 67,
+      "gen_sec": 2.792,
+      "edit_sec": 2.6,
+      "cam_view": "90",
+      "env_subject": "<Subject 4>",
+      "shot_size": "MS",
+      "camera_height_angle": "eye_level",
+      "composition_type": "two_shot",
+      "facing": "right",
+      "camera_move": "pedestal_down",
+      "pace": "fast",
+      "characters": [
+        "shen_qinghan",
+        "jiang_li"
+      ],
+      "char_subjects": [
+        "<Subject 1>",
+        "<Subject 3>"
+      ],
+      "props": [
+        "IRON_TOKEN"
+      ],
+      "prop_subjects": [
+        "<Subject 6>"
+      ],
+      "caption_mode": "inner_vo",
+      "speaker": "jiang_li",
+      "dialogue": "还沾新朱砂，栽赃不晾凉，差评！",
+      "line_ids": [
+        "L2"
+      ],
+      "intent": "90度双人俯身取证，明拍师尊自姜离袖口拈牌",
+      "start_state": "90度横向长廊窗光下，右侧姜离双膝规矩跪地低头缩手、黑红袖口微露乌沉寒铁牌一角；左侧沈清寒负手冷立闻声寒眸骤沉",
+      "action_beat": "随镜头垂直下沉，左侧沈清寒雪白广袖如霜垂落，身形利落俯低重心，修长双指径直探向右侧跪地姜离袖口并精准捏住发烫寒铁牌边角",
+      "end_state": "沈清寒俯身双指已稳稳夹住姜离袖口寒铁牌准备拈出，姜离僵直低头屏息不动，直承下镜微距抽牌",
+      "physical_action": "90度双人中景，左侧沈清寒顺镜头下沉利落俯身，修长双指探向右侧跪地姜离袖口精准夹住沾灰朱砂寒铁牌边角准备取证。"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "seg_id": "EP01_G06",
+  "summary": "Elbow-to-elbow, <Subject 1> trips onto her knees before <Subject 2>; <Subject 2> slyly slips <Subject 6> into her hem, then steps back pointing in tearful shock.",
+  "env_details": {
+    "CORR": "wooden floorboards, carved lattice, vermilion pillars"
+  },
+  "line_tones": {
+    "L1": "shrill, feignedly startled, tearful-pleading"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "Tight eye-level medium two-shot in <Subject 3>: <Subject 1> center-left and <Subject 2> center-right standing less than half a step apart, elbow-to-elbow right beside each other.",
+      "camera": "The camera shakes slightly.",
+      "beats": "Striding right beside <Subject 2>'s pale skirt hem, <Subject 1> trips and pitches onto her knees half a step before <Subject 2>'s feet; <Subject 4> slams open and <Subject 5> flutters \"300\" between them as <Subject 2> bends within that half-step, sweeping her sleeve to pretend helping."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a tight high-angle medium close-up two-shot in <Subject 3>, fixed angle: <Subject 1> hunched frame-left grabbing papers, <Subject 2> leaning half a step away shoulder-to-shoulder frame-right.",
+      "camera": "The camera pushes in.",
+      "beats": "A cold, sly glint flashes in <Subject 2>'s eyes with a brief triumphant smirk. Under her wide sleeve, <Subject 2>'s right hand slips <Subject 6> into <Subject 1>'s front hem and sleeve edge, leaving one corner visibly exposed, then withdraws as her smirk vanishes."
+    },
+    {
+      "shot_index": 3,
+      "framing": "a tight eye-level medium two-shot in <Subject 3>: <Subject 1> kneeling frame-left clutching <Subject 5> with <Subject 6> peeking from her hem, <Subject 2> rising half a pace back beside her frame-right.",
+      "camera": "The camera pedestals up.",
+      "beats": "Snapping into a deeply furrowed, red-eyed, pitiful mask of aggrieved shock, <Subject 2> keeps her left hand down and points her right index finger straight at <Subject 6> in <Subject 1>'s hem. {{L1}} <Subject 1> freezes, glancing down at <Subject 6> then whipping her head up stunned."
+    }
+  ],
+  "soundscape": "Corridor ambience with knee impact, ledger thud, rustling paper, sleeve swish, and faint iron clink.",
+  "upstream_flags": []
+}

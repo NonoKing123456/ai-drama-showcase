@@ -1,0 +1,27 @@
+{
+  "seg_id": "EP01_G13",
+  "summary": "In the wooden corridor, <Subject 1> inspects ash on <Subject 5> up close, then straightens to confront <Subject 2> with the warm token.",
+  "env_details": {
+    "CORR_90": "dark wooden floorboards, carved lattice windows, tall vermilion pillars, warm golden sunbeams",
+    "CORR_180": "carved left lattice windows, dark wooden planks, vermilion right pillars, warm golden sidelight"
+  },
+  "line_tones": {
+    "L1": "cold, stern, incisive"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level macro extreme close-up in <Subject 3> of <Subject 1>'s pale fingers holding <Subject 5> centered and angled right against the blurred corridor spanning left to right.",
+      "camera": "The camera pushes in slowly.",
+      "beats": "Lifting <Subject 5> into golden sunlight, <Subject 1> rubs his thumb firmly across the matte dark iron, dusting his fingertip with fine grey ash beside the dry square vermilion stamp mark. His fingers pause over the warm metal in crisp sidelight."
+    },
+    {
+      "shot_index": 2,
+      "framing": "a low-angle over-the-shoulder medium shot in <Subject 4>, looking past the blurred pale-pink silk shoulder and rear hair silhouette of <Subject 2> facing away at frame right foreground toward <Subject 1> at center-left facing three-quarter right.",
+      "camera": "The camera tilts up steadily.",
+      "beats": "Straightening to his full height, <Subject 1> turns his wrist to extend <Subject 5> level toward frame right, displaying its ash and dry square vermilion stamp mark before <Subject 2>. His cold pale gaze locks onto her with slight lip movement. {{L1}} He holds <Subject 5> steady at chest height in golden sidelight."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a faint gritty rub of fingertip across ash-dusted iron and a crisp rustle of silk sleeves.",
+  "upstream_flags": []
+}

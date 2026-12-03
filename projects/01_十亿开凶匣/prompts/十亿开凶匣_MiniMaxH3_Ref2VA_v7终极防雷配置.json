@@ -1,0 +1,98 @@
+{
+  "project": "十亿开凶匣_EP01_v7.0_全量排雷终极重制版",
+  "engine": "minimax_h3_ref2va",
+  "aspect": "9:16",
+  "pacing_spec": "v7.0 Anti-Landmine Standard: Anticipation keyframes + V04 tail-frame relay + NO composition handcuff + Wukong 4-beat impact mechanics (7 upgraded shots = 596 frames, ~29min/round on RTX 4090)",
+  "recommended_4090_24gb": {
+    "width": 704,
+    "height": 1248,
+    "fps": 24,
+    "ref_image_size": "match",
+    "standard_steps": 20,
+    "use_turbo": false,
+    "sampler": "res_multistep",
+    "scheduler": "simple"
+  },
+  "scenes": [
+    {
+      "shot": "V02_移焦激将",
+      "length_frames": 90,
+      "cut_sec": 2.9,
+      "ref_images": [
+        "inputs/v7_keyframes/V02_rack.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, dynamic cinematic rack-focus vertical short-drama shot in stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, stormy dark luxury penthouse with cold blue lightning flashing outside the tall glass window. From 0.0s to 0.7s the lens focuses razor-sharp on the sealed black sandalwood casket in the lower foreground as an eerie tendril of dark-crimson mist curls swiftly out of the lid seam; at 0.7s the camera smoothly racks focus deep onto the solitary crimson-gowned woman behind the pedestal while gliding briskly forward into a chest-up close-up. Breaking naturally out of her poised stillness at 0.8s, her cold amber eyes lift sharply toward the viewer, her chin tilts up slightly, and a razor-cold mocking smirk curves her lips as her single white-jade dragon hairpin tassels sway. Voice lock: icy, sharp, commanding low Mandarin female voice strictly matching <Audio 1>, every single Chinese syllable pronounced crisply and clearly at a brisk 5.0 characters per second. Starting at 0.9s she speaks forcefully with razor-sharp synchronized lip motion: <d>[Chinese] \"匣里封的不是血印，是怨煞。敢撕，请便！\"</d>.\noverall_soundscape: Eerie low hissing crimson mist leaking from the casket seam, crisp icy commanding Mandarin female voice matching <Audio 1>, storm rain drumming outside glass and distant low thunder rumble.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V04_尾帧接力破匣击飞",
+      "length_frames": 90,
+      "cut_sec": 2.8,
+      "ref_images": [
+        "inputs/v7_keyframes/V04_from_V03tail.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting seamlessly from <Picture 1>, explosive dynamic motion breaking violently out of the opening close-up of the wide-open glowing crimson sandalwood casket, stylized 2.5D semi-impasto 3D Chinese donghua battle cinematography, 9:16 vertical framing, blistering Time-Ramp speed bursts, heavy kinetic motion blur and violent 3A-game lag-tracking camera shake. Immediately at 0.05s the camera whips rapidly backward into an 18mm ultra-wide low-angle shot as a colossal roaring ink-black and crimson resentful dragon erupts straight out of the open casket in a towering vortex of black-red smoke, whipping its massive fanged head forward along a clear violent trajectory straight into the arrogant young man in a black tailored suit! At 1.1s heavy collision impact frame with radial shockwave burst and brief flash: the dragon slams like a cannonball into his chest, launching him completely off his feet with limbs splayed and spine arched backward like a bow through the air, trailing black-crimson shockwave smoke as two background black-suited bodyguards are hurled away, overhead lights explode in sparks, and massive spiderweb cracks shatter across the stormy glass windows; at 2.3s he slams brutally against the dark marble floor and skids backward. Voice lock: loud, clear, frantic panicked Mandarin male scream strictly matching <Audio 1>'s terrified timbre, shouting urgently at full volume: <d>[Chinese] \"啊——什么鬼东西！\"</d>.\noverall_soundscape: Thunderous black-dragon eruption roar bursting from the wooden casket, deafening shockwave blast, loud frantic terrified Mandarin male screaming matching <Audio 1>, shattering skyscraper window glass, heavy body slam skidding across marble, cracking thunder.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V05_绝境俯冲POV",
+      "length_frames": 73,
+      "cut_sec": 2.4,
+      "ref_images": [
+        "inputs/v7_keyframes/V05_pov_start.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, explosive dynamic motion breaking violently out of the opening pose, stylized 2.5D semi-impasto 3D Chinese donghua thriller cinematography, 9:16 vertical framing, cold blue lightning strobing through spiderweb-shattered skyscraper glass. Urgent high-velocity kinetic pacing with frantic handheld jolt. Immediately from 0.05s to 1.0s the terrified young man in a disheveled black suit frantically slaps the wet floor and scrambles violently backward on hands and knees across shattered glass until slamming hard against the broken glass corner, shoulders convulsing in raw mortal terror as he screams up at the ceiling. Voice lock: loud, clear, frantic panicked Mandarin male shouting strictly matching <Audio 1>'s terrified timbre, screaming loudly and distinctly with wide synchronized jaw motion: <d>[Chinese] \"滚开！救命啊——！\"</d>. From 1.0s to 2.8s the camera whips dramatically downward into his low-angle victim POV looking straight up as the colossal ferocious ink-black dragon coiled two meters overhead unleashes a deafening roar and dives straight down at blistering Time-Ramp speed directly into the camera lens, its massive crimson-eyed fanged jaws rapidly expanding to swallow the entire frame in suffocating darkness!\noverall_soundscape: Frantic hands scraping shattered glass, loud panicked terrified Mandarin male shouting matching <Audio 1>, ferocious roaring dragon diving down with roaring air rush and rattling cracked window glass.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V07A_蓄力横斩龙头",
+      "length_frames": 56,
+      "cut_sec": 1.9,
+      "ref_images": [
+        "inputs/v7_keyframes/V07A_anticipation.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, explosive dynamic anime sakuga battle motion breaking violently out of the crouched anticipation pose, stylized 2.5D semi-impasto 3D Chinese donghua movie frame, 9:16 vertical framing, extreme 18mm fisheye 40-degree Dutch tilt, razor-sharp kinetic motion blur and violent camera whip-shake. Four-beat physical force mechanics: from 0.0s to 0.35s as the colossal fanged black dragon lunges downward from upper-left, the crimson-gowned heroine drops her hips deeper on her bent knees, twists her torso powerfully like a coiled spring, and drives off her back stiletto heel; from 0.35s to 0.85s blistering Time-Ramp whip-acceleration as she explosively whips her hips and right arm forward in a full-body sweeping slash, launching a colossal blazing molten-gold sword arc across the entire frame straight into the dragon's open jaws! At 0.85s heavy collision impact frame with radial white flash and shockwave ring: the blazing jade-gold blade violently deforms and blasts the massive dragon head sideways and backward off balance, spraying shattered crimson-black dragon scales, golden lightning sparks, and broken glass everywhere; from 1.2s to 2.2s the shockwave blasts the cowering black-suited young man in the lower-right corner violently backward onto his back across the wet floor while the heroine's red silk skirt and jet-black hair whip fiercely in the storm blast.\noverall_soundscape: Sharp heel skid on wet marble, explosive metallic golden sword-slash roar, deafening thunderous lightning impact detonation, agonizing dragon shriek blasted backward, spraying shattered glass and heavy body tumble.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V07B_腾空踏裂镇匣",
+      "length_frames": 73,
+      "cut_sec": 2.2,
+      "ref_images": [
+        "inputs/v7_keyframes/V07B_anticipation.png"
+      ],
+      "ref_audios": [],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, explosive dynamic anime sakuga climax motion breaking violently out of the airborne anticipation pose, stylized 2.5D semi-impasto 3D Chinese donghua movie frame, 9:16 vertical framing, extreme worm's-eye low-angle upward tilt, visceral physical weight and thunderous camera quake. Four-beat physical destruction mechanics: immediately from 0.05s to 0.55s the crimson-gowned heroine plummets downward from mid-air with blistering gravity and STOMPS her black-gold stiletto heel ruthlessly down onto the intact dark marble floor — at 0.55s heavy impact shockwave blasts blazing molten-gold spiderweb cracks outward from beneath her heel as shattered marble slabs and glass shards rocket upward into the air and the camera jolts violently! From 0.55s to 1.2s using the landing recoil she drops her center of gravity and drives her raised glowing right palm ruthlessly straight downward while her red dress and jet-black hair billow skyward like flames; from 1.2s to 2.8s ultimate explosion impact frame with blinding golden flash: the colossal blazing molten-gold Bagua array overhead erupts into eight massive pillars of heavenly fire crashing down like a meteor, violently compressing and slamming the writhing shrieking black dragon headfirst straight back into the open black purple-sandalwood casket on the lower right, slamming the heavy wooden casket lid violently shut with a sweeping golden shockwave of embers and dust!\noverall_soundscape: Blistering downward air whoosh, thunderous marble floor stomp cracking stone slabs, roaring heavenly golden Bagua fire pillars crashing down, shrieking dragon violently compressed into wood, colossal heavy casket lid slamming shut with echoing boom, scattering stone and glass tinkles.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V08_高跟压手剧烈求饶",
+      "length_frames": 90,
+      "cut_sec": 3.1,
+      "ref_images": [
+        "inputs/v5_keyframes/M08.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_villain_lin_terrified.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, raw urgent dynamic acting breaking freely and violently out of the opening pose, stylized 2.5D semi-impasto 3D Chinese donghua aesthetic, 9:16 vertical framing, moody dark-blue rain light and pulsing golden floor-ring glow, tense handheld high-angle camera dropping sharply downward. Right foreground shows only the heroine's lower leg below the knee in a crimson high-slit dress and 10cm black-gold stiletto heel; immediately at 0.05s the stiletto heel snaps sharply down onto the dark marble inches from the young man's hand, rippling a bright golden spiritual ring across the floor. Breaking violently out of stillness from 0.25s to 1.3s, the terrified young man in a disheveled black suit slaps both palms hard onto the marble, frantically kicking and scrambling backward a full foot in raw panic with shoulders trembling violently; at 1.3s he desperately lunges forward slamming his forehead down toward the floor in a frantic kowtow before snapping his pale sweat-drenched bloodshot face sharply back up toward the heel, shouting frantically at full volume! Voice lock: loud, clear, frantic panicked trembling Mandarin male voice strictly matching <Audio 1>'s terrified timbre, every Chinese syllable shouted urgently and intelligibly at 4.8 characters per second with wide forceful jaw motion: <d>[Chinese] \"大师饶命！二十亿我都给，求您收手！\"</d>.\noverall_soundscape: Crisp hard stiletto heel click on marble, golden spiritual ripple hum, frantic palms slapping marble and shoes scraping floor, loud clear panicked trembling Mandarin male shouting desperately matching <Audio 1>, muffled storm rain.\nnon_diegetic_music: N/A"
+    },
+    {
+      "shot": "V09_过肩逼问横剑劈屏",
+      "length_frames": 124,
+      "cut_sec": 3.7,
+      "ref_images": [
+        "inputs/v5_keyframes/M09.png"
+      ],
+      "ref_audios": [
+        "inputs/h3_r2v_pack/REF_hero_jiangsha_voice.wav"
+      ],
+      "prompt": "integrated_multimodal_description: Starting from <Picture 1>, commanding dynamic climax acting breaking powerfully out of the opening pose, stylized 2.5D semi-impasto 3D Chinese donghua movie aesthetic, 9:16 vertical framing, backlit cold blue lightning outside shattered windows and drifting molten-gold embers, extreme low-angle over-the-shoulder camera pushing steadily upward past the kneeling man's trembling dark-haired head in the lower-left foreground. Immediately from 0.05s to 0.35s the towering crimson-gowned heroine takes a decisive predatory half-step forward, her cold amber eyes narrowing down with lethal dominance as her slender fingers briskly twirl the glowing white-jade dragon hairpin. Voice lock: icy, commanding, razor-sharp low Mandarin female voice strictly matching <Audio 1>, every Chinese syllable pronounced cleanly and forcefully at 4.8 characters per second. From 0.35s to 3.8s she delivers her ruthless verdict with exact synchronized lip motion, pausing sharply for 0.35s right before the final four words as her brow hardens: <d>[Chinese] \"留你一命不是救你——十年前偷走的真血印，在哪？\"</d>. Immediately at 3.85s as the final syllable lands, blazing molten-gold fire erupts in both her eyes — twisting her waist and shoulders with explosive Time-Ramp force, she whips her right arm violently across the camera in a devastating horizontal sword slash, sweeping a blinding razor-sharp arc of molten-gold blade light right across the lens with heavy kinetic motion blur and sharp camera jolt!\noverall_soundscape: Predatory heel step on glass dust, crisp commanding icy Mandarin female voice matching <Audio 1>, intensifying golden spiritual blade hum, distant thunder crack, culminating at 3.9s in a deafening lethal metallic sword-slash whoosh cleaving straight through the air.\nnon_diegetic_music: N/A"
+    }
+  ]
+}

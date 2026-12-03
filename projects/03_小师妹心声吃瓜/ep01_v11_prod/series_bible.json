@@ -1,0 +1,407 @@
+{
+  "schema_version": "v8.2",
+  "project": "03_小师妹心声吃瓜",
+  "series_title": "小师妹她表面乖巧，心里全在吃瓜",
+  "fps": 24,
+  "lead_character": "jiang_li",
+  "style_lock": "3D CG Chinese xianxia donghua animation",
+  "kf_style_lock": "UE5国漫3D影视光追质感",
+  "pending_assets": [
+    "CORR_180",
+    "CORR_90"
+  ],
+  "pronunciation_dict": {
+    "tone": [
+      "重查/(chong2)(cha2)",
+      "调入/(diao4)(ru4)",
+      "差评/(cha4)(ping2)",
+      "炉鼎/(lu2)(ding3)",
+      "长老/(zhang3)(lao3)",
+      "行礼/(xing2)(li3)",
+      "藏进/(cang2)(jin4)"
+    ]
+  },
+  "assets": {
+    "E0": "ENV_0_太清问心台_0度正向.png",
+    "E180": "ENV_180_太清问心台_180度反向.png",
+    "E90": "ENV_90_太清问心台_90度侧斜.png",
+    "CORR": "ENV_CORRIDOR_REF.png",
+    "CORR_180": "ENV_CORRIDOR_180_REF.png",
+    "CORR_90": "ENV_CORRIDOR_90_REF.png",
+    "JL": "CHAR_JL_姜离_四视图.png",
+    "SQH": "CHAR_SQH_沈清寒_四视图.png",
+    "SWE": "CHAR_SWE_苏婉儿_四视图.png",
+    "TEA_N": "PROP_01_墨玉茶盏_北向.png",
+    "TEA_S": "PROP_01_墨玉茶盏_南向.png",
+    "BOWL": "PROP_02_碎青玉药碗.png",
+    "WSTEPS_0": "ENV_WENXIN_STEPS_问心长阶与玉门拐角.png",
+    "WSTEPS_180": "ENV_WENXIN_STEPS_180_问心长阶反向.png",
+    "DUCK_PAPER": "PROP_03_烤鸭300油纸.png",
+    "IRON_TOKEN": "PROP_04_沾灰朱砂寒铁牌.png",
+    "OLD_LEDGER": "PROP_05_宗门旧账册.png",
+    "EXIT_CONTRACT": "PROP_06_退宗契纸.png",
+    "SPIRIT_BOX": "PROP_07_朱漆灵石匣.png",
+    "WHITE_JADE": "PROP_08_苏婉儿温润白玉佩.png",
+    "ABACUS": "PROP_09_旧木算盘.png",
+    "SILK_KERCHIEF": "PROP_10_苏婉儿素白丝帕.png"
+  },
+  "characters": {
+    "jiang_li": {
+      "name_cn": "姜离",
+      "asset_key": "JL",
+      "brief_desc": "高马尾红丝带、黑红劲装、狐狸眼",
+      "ots_fg_anti_bleed": "前景极度虚化仅见纯乌黑高马尾发顶与暗红丝带纯背影，人物完全背对镜头呈纯背面剪影",
+      "voice": {
+        "voice_id": "xsme_jiangli_01",
+        "minimax_preset": "lively_heroine",
+        "emotions": {
+          "sweet": {
+            "minimax_emotion": "happy",
+            "speed": 1.12,
+            "intensity": 54
+          },
+          "pleading": {
+            "minimax_emotion": "sad",
+            "speed": 1.14,
+            "intensity": 52
+          },
+          "greedy": {
+            "minimax_emotion": "happy",
+            "speed": 1.1,
+            "intensity": 60
+          },
+          "forced_smile": {
+            "minimax_emotion": "happy",
+            "speed": 0.9,
+            "intensity": 56
+          },
+          "smug_vo": {
+            "minimax_emotion": "happy",
+            "speed": 1.07,
+            "intensity": 56
+          },
+          "soft_vo": {
+            "minimax_emotion": "calm",
+            "speed": 0.92,
+            "intensity": 50
+          },
+          "angry_vo": {
+            "minimax_emotion": "angry",
+            "speed": 1.14,
+            "intensity": 62
+          },
+          "sly_vo": {
+            "minimax_emotion": "happy",
+            "speed": 1.08,
+            "intensity": 54
+          }
+        }
+      },
+      "pronoun": "she",
+      "who_en": "the young female disciple",
+      "traits": {
+        "base": "a high black ponytail tied by a red silk ribbon, bright expressive eyes, and a fitted black-and-red martial outfit with gold embroidery"
+      },
+      "voice_desc": "a girl of about eighteen with a bright, sweet, lively voice"
+    },
+    "shen_qinghan": {
+      "name_cn": "沈清寒",
+      "asset_key": "SQH",
+      "brief_desc": "银发玉冠、霜白银纹仙袍、冰蓝凤眸",
+      "ots_fg_anti_bleed": "前景极度奶油虚化裁入一角纯雪白暗银纹丝绸宽袖与高大雪白宽肩纯背影",
+      "voice": {
+        "minimax_preset": "badao_xianjun",
+        "emotions": {
+          "cold": {
+            "minimax_emotion": "disgusted",
+            "speed": 1.02,
+            "intensity": 65
+          }
+        }
+      },
+      "pronoun": "he",
+      "who_en": "the tall young immortal master",
+      "traits": {
+        "base": "long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery"
+      },
+      "voice_desc": "a man in his late twenties with a deep, cool, low-pitched voice"
+    },
+    "su_waner": {
+      "name_cn": "苏婉儿",
+      "asset_key": "SWE",
+      "brief_desc": "粉白莲花仙裙、珍珠粉钗",
+      "ots_fg_anti_bleed": "前景极度虚化仅见粉白轻纱肩背纯背影剪影",
+      "voice": {
+        "minimax_preset": "greentea_senior",
+        "emotions": {
+          "tearful": {
+            "minimax_emotion": "sad",
+            "speed": 1.13,
+            "intensity": 60
+          },
+          "eager": {
+            "minimax_emotion": "happy",
+            "speed": 0.98,
+            "intensity": 56
+          },
+          "shocked": {
+            "minimax_emotion": "angry",
+            "speed": 1.04,
+            "intensity": 74
+          }
+        }
+      },
+      "pronoun": "she",
+      "who_en": "the gentle senior female disciple",
+      "traits": {
+        "base": "soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist"
+      },
+      "voice_desc": "a young woman in her early twenties with a soft, delicate, sweet voice"
+    }
+  },
+  "env_zones": {
+    "plaza_N": {
+      "name_cn": "北向高台",
+      "asset_key": "E0",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "plaza_S": {
+      "name_cn": "南向广场",
+      "asset_key": "E180",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "plaza_side": {
+      "name_cn": "侧向广场",
+      "asset_key": "E90",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，宝石蓝晴空45度暖金斜阳，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "材质光线承<image1>，暖金斜阳与奶油虚化背景，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "wenxin_steps": {
+      "name_cn": "问心长阶与玉门拐角（0°正向）",
+      "asset_key": "WSTEPS_0",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，左侧汉白玉雕云栏杆与悬崖云海、右侧暗灰块石高墙与朱红玉门飞檐，青白拼色玉石长阶干爽下行，宝石蓝晴空左上45度暖金斜阳，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "材质光线承<image1>，左上45度暖金斜阳与青白玉阶奶油虚化背景，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "wenxin_steps_180": {
+      "name_cn": "问心长阶与玉门拐角（180°反向）",
+      "asset_key": "WSTEPS_180",
+      "is_indoor": false,
+      "style_wide": "材质光线承<image1>，青白玉石长阶自前景平台向上攀升，左侧暗灰块石高墙与朱红玉门飞檐、右侧汉白玉栏杆与山谷云海，宝石蓝晴空右上45度暖金侧逆光，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "材质光线承<image1>，右上45度暖金侧逆轮廓光与高墙玉门奶油虚化背景，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "corridor_interior": {
+      "name_cn": "大殿长廊",
+      "asset_key": "CORR",
+      "is_indoor": true,
+      "banned_outdoor_words": [
+        "青白玉砖广场",
+        "宝石蓝晴空",
+        "青白玉砖",
+        "青砖",
+        "玉阶"
+      ],
+      "banned_outdoor_asset_prefixes": [
+        "E0",
+        "E90",
+        "E180",
+        "WSTEPS_0",
+        "WSTEPS_180"
+      ],
+      "style_wide": "木构暗朱红廊柱建筑承<image1>，太清殿深幽木构室内长廊，侧方窗格暖金斜射光束清晰勾亮人物轮廓与衣纹质感，暗部层次通透，UE5国漫3D影视静帧，画面洁净清爽。",
+      "style_tight": "木构暗朱红廊柱建筑承<image1>，太清殿深幽木构室内长廊，侧方窗格暖金斜射光束清晰勾亮人物轮廓与衣纹质感，暗部层次通透，UE5国漫3D电影特写，画面洁净清爽。"
+    },
+    "corridor_interior_180": {
+      "name_cn": "大殿长廊（180°反打：左窗右柱）",
+      "asset_key": "CORR_180",
+      "is_indoor": true,
+      "banned_outdoor_words": [
+        "青白玉砖广场",
+        "宝石蓝晴空",
+        "青白玉砖",
+        "青砖",
+        "玉阶"
+      ],
+      "banned_outdoor_asset_prefixes": [
+        "E0",
+        "E90",
+        "E180",
+        "WSTEPS_0",
+        "WSTEPS_180"
+      ],
+      "style_wide": "太清殿木构室内长廊反打空景承<image1>，左侧雕花长窗暖金斜射光束与右侧暗朱红廊柱，深色木地板暗部通透，UE5国漫3D影视静帧。",
+      "style_tight": "太清殿木构室内长廊反打承<image1>，左侧窗格暖金斜光与暗部层次通透，UE5国漫3D电影特写。"
+    },
+    "corridor_interior_90": {
+      "name_cn": "大殿长廊（90°侧切：横向平行窗柱）",
+      "asset_key": "CORR_90",
+      "is_indoor": true,
+      "banned_outdoor_words": [
+        "青白玉砖广场",
+        "宝石蓝晴空",
+        "青白玉砖",
+        "青砖",
+        "玉阶"
+      ],
+      "banned_outdoor_asset_prefixes": [
+        "E0",
+        "E90",
+        "E180",
+        "WSTEPS_0",
+        "WSTEPS_180"
+      ],
+      "style_wide": "太清殿木构室内长廊侧切空景承<image1>，横向平行雕花长窗与暗朱红立柱，暖金光带落深色木地板，UE5国漫3D影视静帧。",
+      "style_tight": "太清殿木构室内长廊侧切承<image1>，横向平行窗格与暖金斜光，UE5国漫3D电影特写。"
+    },
+    "macro_clean": {
+      "name_cn": "纯虚微距",
+      "asset_key": "",
+      "is_indoor": false,
+      "style_wide": "背景极致奶油虚化，暖金斜阳写实PBR材质，UE5国漫3D电影微距，画面洁净清爽。",
+      "style_tight": "背景极致奶油虚化，暖金斜阳写实PBR材质，UE5国漫3D电影微距，画面洁净清爽。"
+    }
+  },
+  "props": {
+    "TEA_N": {
+      "asset_file": "PROP_01_墨玉茶盏_北向.png",
+      "keyword": "墨玉茶盏",
+      "clause_tpl": "（茶盏承{tag}）"
+    },
+    "TEA_S": {
+      "asset_file": "PROP_01_墨玉茶盏_南向.png",
+      "keyword": "",
+      "clause_tpl": ""
+    },
+    "BOWL": {
+      "asset_file": "PROP_02_碎青玉药碗.png",
+      "keyword": "",
+      "clause_tpl": ""
+    },
+    "DUCK_PAPER": {
+      "asset_file": "PROP_03_烤鸭300油纸.png",
+      "subject_key": "prop_duck_paper",
+      "keyword": "烤鸭油纸",
+      "aliases": [
+        "烤鸭",
+        "油纸",
+        "300"
+      ],
+      "clause_tpl": "（烤鸭300油纸承{tag}）"
+    },
+    "IRON_TOKEN": {
+      "asset_file": "PROP_04_沾灰朱砂寒铁牌.png",
+      "subject_key": "prop_iron_token",
+      "keyword": "寒铁牌",
+      "aliases": [
+        "铁牌",
+        "腰牌",
+        "令牌"
+      ],
+      "clause_tpl": "（沾灰朱砂寒铁牌承{tag}）"
+    },
+    "OLD_LEDGER": {
+      "asset_file": "PROP_05_宗门旧账册.png",
+      "subject_key": "prop_old_ledger",
+      "keyword": "旧账册",
+      "aliases": [
+        "账册",
+        "蓝布旧账"
+      ],
+      "clause_tpl": "（宗门旧账册承{tag}）"
+    },
+    "EXIT_CONTRACT": {
+      "asset_file": "PROP_06_退宗契纸.png",
+      "subject_key": "prop_exit_contract",
+      "keyword": "退宗契",
+      "aliases": [
+        "契纸",
+        "红泥指印"
+      ],
+      "clause_tpl": "（退宗契纸承{tag}）"
+    },
+    "SPIRIT_BOX": {
+      "asset_file": "PROP_07_朱漆灵石匣.png",
+      "subject_key": "prop_spirit_box",
+      "keyword": "灵石匣",
+      "aliases": [
+        "木匣",
+        "朱漆匣",
+        "灵石"
+      ],
+      "clause_tpl": "（朱漆灵石匣承{tag}）"
+    },
+    "WHITE_JADE": {
+      "asset_file": "PROP_08_苏婉儿温润白玉佩.png",
+      "subject_key": "prop_white_jade",
+      "keyword": "白玉佩",
+      "aliases": [
+        "玉佩"
+      ],
+      "clause_tpl": "（温润白玉佩承{tag}）"
+    },
+    "ABACUS": {
+      "asset_file": "PROP_09_旧木算盘.png",
+      "subject_key": "prop_abacus",
+      "keyword": "算盘",
+      "aliases": [
+        "旧木算盘"
+      ],
+      "clause_tpl": "（旧木算盘承{tag}）"
+    },
+    "SILK_KERCHIEF": {
+      "asset_file": "PROP_10_苏婉儿素白丝帕.png",
+      "subject_key": "prop_silk_kerchief",
+      "subject_aliases": [
+        "prop_silk_handkerchief",
+        "prop_silk_kerchief"
+      ],
+      "keyword": "丝帕",
+      "aliases": [
+        "白帕",
+        "素白丝帕",
+        "手帕"
+      ],
+      "clause_tpl": "（素白丝帕承{tag}）"
+    }
+  },
+  "state_visual_rules": {
+    "su_left_down": {
+      "subject": "su_waner",
+      "shot_sizes": [
+        "WS",
+        "MLS",
+        "MS",
+        "MCU"
+      ],
+      "clause": "苏婉儿左手自然贴身垂落。"
+    },
+    "jl_kneel": {
+      "subject": "jiang_li",
+      "shot_sizes": [
+        "WS",
+        "MLS",
+        "MS",
+        "MCU"
+      ],
+      "clause": "姜离双膝规矩跪在地面上，保持低姿跪立。"
+    }
+  },
+  "extra_unfilmable_words": [
+    "烤鸭梦碎",
+    "满脑烤鸭",
+    "满脑吃瓜",
+    "拍桌骂资本家",
+    "打工人反客为主",
+    "摩拳擦掌准备挖瓜",
+    "熊熊八卦战意",
+    "八卦之火",
+    "拿捏吃瓜主动权",
+    "审视小财迷"
+  ],
+  "assets_dir": "D:\\WorkSpace\\Video-Generation\\projects\\03_小师妹心声吃瓜\\assets"
+}

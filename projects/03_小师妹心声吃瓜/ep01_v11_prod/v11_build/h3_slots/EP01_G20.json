@@ -1,0 +1,28 @@
+{
+  "seg_id": "EP01_G20",
+  "summary": "In the sunlit wooden corridor, <Subject 1> springs up clutching <Subject 5> and glares after <Subject 2>, whose retreating figure abruptly freezes mid-stride.",
+  "env_details": {
+    "CORR_180": "reverse corridor archway, deep wooden eaves, carved side windows, warm golden side light",
+    "CORR_90": "side-angle dark wooden corridor planks, carved lattice windows, vermilion columns, warm golden light bands"
+  },
+  "line_tones": {
+    "L1": "indignant, fiery, bristling",
+    "L2": "pointed, cheeky, gossipy"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "framing": "An eye-level medium shot in <Subject 3> of <Subject 1> centered, facing three-quarter right, clutching <Subject 5>.",
+      "camera": "The camera shakes slightly.",
+      "beats": "Springing upright, <Subject 1> hugs <Subject 5> tight against her chest as her ponytail and red ribbons whip up. {{L1}} With cheeks puffed out, she knits her brows, glares fiercely toward frame right, and huffs her shoulders, creasing <Subject 5>."
+    },
+    {
+      "shot_index": 2,
+      "framing": "an eye-level medium long shot in <Subject 4> of <Subject 2> from behind, walking toward the inner palace exit at frame right.",
+      "camera": "The camera holds a static shot.",
+      "beats": "Hands clasped behind his back, <Subject 2> strides into golden window light. {{L2}} Mid-stride, his stepping foot halts abruptly on the wooden planks; his swaying wide sleeves and silver hair ends snap still, his shoulders stiffen taut, and his clasped fingers quietly clench."
+    }
+  ],
+  "soundscape": "Quiet sunlit wooden corridor ambience with a brisk robe rustle, a soft crinkle of the ledger, and a single boot step halting abruptly on wooden planks.",
+  "upstream_flags": []
+}

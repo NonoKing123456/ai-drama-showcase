@@ -1,0 +1,80 @@
+{
+  "project": "04_霸道总统特朗普爱上离异带娃在白宫干保洁的我",
+  "episode": "EP01",
+  "assets_dir": "D:/WorkSpace/Video-Generation/projects/04_霸道总统特朗普爱上离异带娃在白宫干保洁的我/assets",
+  "audio_dir": "D:/WorkSpace/Video-Generation/projects/04_霸道总统特朗普爱上离异带娃在白宫干保洁的我/assets/audio",
+  "prompts_dir": "D:/WorkSpace/Video-Generation/projects/04_霸道总统特朗普爱上离异带娃在白宫干保洁的我/prompts",
+  "outputs_dir": "D:/WorkSpace/Video-Generation/projects/04_霸道总统特朗普爱上离异带娃在白宫干保洁的我/outputs",
+  "clips": [
+    {
+      "id": "P01", "prompt": "clip01.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜01_椭圆形办公室_0度主空镜.png", "空镜03_椭圆形办公室_90度侧向空镜.png", "char_xiaofang_front.png", "char_doudou_front.png", "道具02_白宫保洁拖把.png", "道具04_白胖大肉包.png", "道具01_黄色WET警示牌.png"],
+      "auds": ["voice_xiaofang.wav"]
+    },
+    {
+      "id": "P02", "prompt": "clip02.txt", "frames": 141, "seconds": 5.88,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "道具02_白宫保洁拖把.png"],
+      "auds": ["voice_xiaofang.wav", "voice_trump.wav"]
+    },
+    {
+      "id": "P03", "prompt": "clip03.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜03_椭圆形办公室_90度侧向空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_trump_front.png", "char_xiaofang_front.png"],
+      "auds": ["voice_trump.wav"]
+    },
+    {
+      "id": "P04", "prompt": "clip04.txt", "frames": 175, "seconds": 7.29,
+      "refs": ["空镜03_椭圆形办公室_90度侧向空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_xiaofang_front.png", "char_trump_front.png"],
+      "auds": ["voice_xiaofang.wav"]
+    },
+    {
+      "id": "P05", "prompt": "clip05.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "道具02_白宫保洁拖把.png"],
+      "auds": ["voice_trump.wav"]
+    },
+    {
+      "id": "P06", "prompt": "clip06.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜01_椭圆形办公室_0度主空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "char_xiaofang_front.png", "char_trump_front.png", "道具02_白宫保洁拖把.png", "道具03_金边黑卡100.png"],
+      "auds": ["voice_xiaofang.wav"]
+    },
+    {
+      "id": "P07", "prompt": "clip07.txt", "frames": 141, "seconds": 5.88,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "道具03_金边黑卡100.png"],
+      "auds": ["voice_trump.wav", "voice_xiaofang.wav"]
+    },
+    {
+      "id": "P08", "prompt": "clip08.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "空镜03_椭圆形办公室_90度侧向空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "道具04_白胖大肉包.png"],
+      "auds": ["voice_trump.wav"]
+    },
+    {
+      "id": "P09", "prompt": "clip09.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜03_椭圆形办公室_90度侧向空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_doudou_front.png", "char_trump_front.png", "char_xiaofang_front.png", "道具04_白胖大肉包.png"],
+      "auds": ["voice_trump.wav", "voice_xiaofang.wav"]
+    },
+    {
+      "id": "P10", "prompt": "clip10.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜03_椭圆形办公室_90度侧向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "char_xiaofang_front.png", "char_doudou_front.png", "char_trump_front.png", "道具04_白胖大肉包.png"],
+      "auds": ["voice_doudou.wav"]
+    },
+    {
+      "id": "P11", "prompt": "clip11.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜01_椭圆形办公室_0度主空镜.png", "空镜02_椭圆形办公室_180度反向空镜.png", "char_xiaofang_front.png", "char_trump_front.png", "char_doudou_front.png", "道具04_白胖大肉包.png"],
+      "auds": ["voice_trump.wav", "voice_doudou.wav"]
+    },
+    {
+      "id": "P12", "prompt": "clip12.txt", "frames": 141, "seconds": 5.88,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "道具04_白胖大肉包.png"],
+      "auds": ["voice_trump.wav"]
+    },
+    {
+      "id": "P13", "prompt": "clip13.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "char_trump_front.png", "道具05_红印章与总统令YES.png", "道具06_咬过半个大肉包.png"],
+      "auds": ["voice_trump.wav"]
+    },
+    {
+      "id": "P14", "prompt": "clip14.txt", "frames": 158, "seconds": 6.58,
+      "refs": ["空镜02_椭圆形办公室_180度反向空镜.png", "空镜01_椭圆形办公室_0度主空镜.png", "空镜03_椭圆形办公室_90度侧向空镜.png", "char_trump_front.png", "char_xiaofang_front.png", "char_doudou_front.png", "道具06_咬过半个大肉包.png"],
+      "auds": ["voice_trump.wav", "voice_doudou.wav"]
+    }
+  ]
+}

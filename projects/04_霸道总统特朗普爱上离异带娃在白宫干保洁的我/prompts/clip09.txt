@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the side Oval Office in <Picture 1>, right sunset windows, dark parquet floor, oval rug, left desk edge.
+<Subject 2> is the reverse Oval Office in <Picture 2>, left window light, dark parquet floor, center-left arched double door, center-right side table.
+<Subject 3> is the Oval Office in <Picture 3>, golden right-window sunset light, dark parquet floor, oval rug, left Resolute Desk.
+<Subject 4> is the 5-year-old East Asian boy in <Picture 4>, short black hair, yellow sweatshirt, blue denim overalls.
+<Subject 5> is the heavyset older Western man in <Picture 5>, swept-back golden-blonde hair, dark navy suit, bright red tie.
+<Subject 6> is the young East Asian housekeeper in <Picture 6>, low dark ponytail, light-blue white uniform, yellow rubber gloves.
+<Subject 7> is the white steamed pork bun in <Picture 7>.
+<Audio 1> is <Subject 5> (S1)'s voice reference.
+<Audio 2> is <Subject 6> (S2)'s voice reference.
+
+summary:
+[reference generation + audio reference] <Subject 4> crawls out hugging <Subject 7>, shocking <Subject 5>, as <Subject 6> shields him.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 5> ([Shot 2]): fully_preserved.
+<Subject 6> ([Shot 3]): fully_preserved.
+<Subject 7> ([Shot 1], [Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre.
+
+detailed_description:
+The target video is in live-action 35mm ARRI Alexa Mini LF cinema film style with subtle grain. Warm golden sunset rays pour through tall arched windows, casting warm rim light and floor window-pane bands.
+[Shot 1] A child-height low-angle medium shot in <Subject 1>: <Subject 4> crawls from cool shadow under the left Resolute Desk into golden sunset light at center with small sneakers shuffling on parquet and soft denim rustle, hugging <Subject 7> with his left arm and pushing up with his right hand. The camera tilts up smoothly as he stands, big round eyes sparkling and curved brows lifting in cheerful curiosity toward upper right.
+[Shot 2] At 00:02.100, the camera cuts to a 15-degree low-angle close-up in <Subject 2> of <Subject 5> at upper right leaning down-left. The camera pushes in briskly. <Subject 5> (S1), whose timbre follows <Audio 1>, blurts in a shocked, voice-cracking tone at a fast pace, <d>[Chinese] 桌底下怎么长小孩？</d> Brows shooting up, jaw dropping in disbelief with a sharp startled gasp and brisk sleeve lift, he jabs his right forefinger down-left as his swept-back hair trembles.
+[Shot 3] At 00:04.400, the camera cuts to an eye-level medium shot in <Subject 3> of <Subject 6> shielding <Subject 4>, who clutches <Subject 7> to his chest. The camera tracks left. <Subject 6> (S2), whose timbre follows <Audio 2>, says in a firm, protective, dignified tone at a fast pace, <d>[Chinese] 别怕，我离异带的娃。</d> With brisk protective footsteps, <Subject 6> stoops, stepping in front of <Subject 4> and pulling him close to her left side while meeting the right with steady eyes.
+
+overall_soundscape:
+Small sneakers shuffling on parquet, denim rustle, startled gasp, sharp sleeve lift, brisk protective footsteps, calm room tone.
+
+non_diegetic_music:
+N/A

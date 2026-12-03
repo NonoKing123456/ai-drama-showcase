@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the gentle senior female disciple, as shown in <Picture 3>, with soft black hair pinned with pink pearl lotus hairpins, large watery eyes, a pale pink-and-white lotus silk immortal gown, and a warm white jade pendant at her waist.
+<Subject 2> is the tall young immortal master, as shown in <Picture 4>, with long silver hair held by a white jade lotus crown, pale cool eyes, and a frost-white wide-sleeved immortal robe with silver cloud embroidery.
+<Subject 3> is the wooden palace corridor environment shown in <Picture 1>, featuring dark planks, lattice windows, vermilion pillars.
+<Subject 4> is the reverse wooden palace corridor environment shown in <Picture 2>, featuring wooden archway, deep eaves, carved windows.
+<Subject 5> is the vermilion lacquer spirit-stone box, as shown in <Picture 5>.
+
+summary:
+[reference generation] <Subject 1> holds <Subject 5> smiling serenely as <Subject 2> suppresses shock, clenching his fist.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, hair, and outfit retained.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - identity, hair, and outfit retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - environment architecture and lighting retained.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - environment architecture and lighting retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - prop shape, color, and details retained.
+
+detailed_description:
+The target video is in 3D CG Chinese xianxia donghua animation style. Warm golden afternoon sunlight slants through the carved side lattice windows of the dark wooden palace corridor, illuminating faces and silk folds with crisp rim highlights.
+[Shot 1] An eye-level medium close-up in <Subject 3> of <Subject 1> centered, facing three-quarter left, left arm lowered, right hand lightly lifting <Subject 5>. The camera holds a static shot. <Subject 1> maintains a gentle, still smile with a composed jaw, gazing steadily toward frame left.
+[Shot 2] At 00:02.375, the camera cuts to a low-angle close-up in <Subject 4> of <Subject 2> centered, facing three-quarter right, lit by window light from frame left. The camera pushes in briskly. With a still, unmoving mouth, <Subject 2> narrows his brows sharply, jaw setting rigid as his gaze locks frame right.
+[Shot 3] At 00:05.708, the camera cuts to an eye-level macro extreme close-up in <Subject 4> solely on <Subject 2>'s hanging sleeve cuff and slender hand. The camera holds a static shot. Against the faintly blurred corridor floor, his relaxed fingers beneath the wide sleeve abruptly clench into a tight, white-knuckled fist, sleeve hem trembling.
+
+overall_soundscape:
+Quiet sunlit wooden corridor ambience with a gentle grip on the lacquer box and a crisp silk sleeve rustle.
+
+non_diegetic_music:
+N/A
