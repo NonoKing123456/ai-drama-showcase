@@ -3,16 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>两部短剧：白宫保洁，和没开成的烤鸭店</title>
+  <title>短剧：白宫保洁，和没开成的烤鸭店</title>
   <meta name="description" content="一部讲总统爱上白宫保洁，一部讲师尊听得见杂役的心声。各一集，两分钟左右。">
-  <meta property="og:title" content="两部短剧：白宫保洁，和没开成的烤鸭店">
+  <meta property="og:title" content="短剧：白宫保洁，和没开成的烤鸭店">
   <meta property="og:description" content="叔叔，你头发像烤玉米！">
   <meta property="og:image" content="https://nonoking123456.github.io/ai-drama-showcase/posters/trump_bao.jpg">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=8">
 </head>
 <body>
   <main>
-    <section class="film mop" id="trump" aria-labelledby="t1">
+    <!-- 加新片：这里加一块，下面加一个 section，id 对上就行 -->
+    <div class="wall" id="wall">
+      <header><h1>今天看哪部？</h1><p>都是竖屏短剧，一集两分钟上下。</p></header>
+      <ul class="cards">
+        <li><a class="card mop" href="#trump">
+          <img src="./posters/trump_bao.jpg" alt="">
+          <div>
+            <h2><span>霸道总统特朗普</span><span>爱上离异带娃</span><span>在白宫干保洁的<b>我</b></span></h2>
+            <p>孩子没处放，藏总统桌子底下了。地还没干，总统进来了。</p>
+            <small><b>第一集</b><span>1分32秒</span></small>
+          </div>
+          <div class="sign" aria-hidden="true"><b>小心地滑</b></div>
+        </a></li>
+        <li><a class="card duck" href="#xiaoshimei">
+          <img src="./posters/xiaoshimei_jiangli.jpg" alt="">
+          <div>
+            <h2><span>小师妹她</span><span>表面乖巧，</span><span>心里全在<b>吃瓜</b></span></h2>
+            <p>她只想攒钱下山开烤鸭店。她不知道，师尊听得见她的心声。</p>
+            <small><b>第一集</b><span>2分14秒</span></small>
+          </div>
+        </a></li>
+      </ul>
+      <h2 class="pick">先看一句也行</h2>
+      <ol class="quotes">
+        <li><a href="#trump" data-line="3"><i>1:00</i><span>叔叔，你头发像烤玉米！</span><em class="mop">霸道总统特朗普</em></a></li>
+        <li><a href="#xiaoshimei" data-line="1"><i>0:17</i><span>完了，洁癖师尊要把我片成烤鸭！</span><em class="duck">小师妹</em></a></li>
+        <li><a href="#trump" data-line="1"><i>0:26</i><span>刚才那是战术滑步！</span><em class="mop">霸道总统特朗普</em></a></li>
+        <li><a href="#xiaoshimei" data-line="3"><i>1:14</i><span>还沾新朱砂，栽赃不晾凉，差评！</span><em class="duck">小师妹</em></a></li>
+      </ol>
+    </div>
+
+    <section class="film mop" id="trump" aria-labelledby="t1" hidden>
+      <nav class="go"><a href="#">← 全部短剧</a><a class="next" href="#">下一部 →</a></nav>
       <div class="inner">
         <video controls playsinline preload="none" poster="./posters/trump_bao.jpg" src="./videos/trump_ep01_1080p.mp4" aria-label="霸道总统特朗普 第一集"></video>
         <div class="text">
@@ -32,10 +64,11 @@
       </div>
     </section>
 
-    <section class="film duck" id="xiaoshimei" aria-labelledby="t2">
+    <section class="film duck" id="xiaoshimei" aria-labelledby="t2" hidden>
+      <nav class="go"><a href="#">← 全部短剧</a><a class="next" href="#">下一部 →</a></nav>
       <div class="inner">
         <div class="text">
-          <h2 id="t2"><span>小师妹她</span><span>表面乖巧，</span><span>心里全在<b>吃瓜</b></span></h2>
+          <h1 id="t2"><span>小师妹她</span><span>表面乖巧，</span><span>心里全在<b>吃瓜</b></span></h1>
           <p class="say">姜离穿进一本虐文，当杂役。她只想攒够三百灵石，下山开烤鸭店。她不知道，师尊听得见她心里说的每一句话。</p>
           <ol class="lines menu">
             <li><button type="button" data-t="0"><span>三百灵石退休，下山开烤鸭店咯！</span><i>0:00</i></button></li>
@@ -54,11 +87,29 @@
     </section>
   </main>
   <footer>
-    <p>两部片都是用 AI 做的，剧情纯属瞎编。特朗普本人没有参演。</p>
+    <p>这些片都是用 AI 做的，剧情纯属瞎编。特朗普本人没有参演。</p>
     <p><a href="https://github.com/NonoKing123456/ai-drama-showcase">GitHub</a></p>
   </footer>
   <div class="toast" role="status"></div>
   <script>
+    const films = [...document.querySelectorAll(".film")];
+    const wall = document.getElementById("wall");
+    const siteTitle = document.title;
+    function show() {
+      const at = films.findIndex(f => "#" + f.id === location.hash);
+      wall.hidden = at >= 0;
+      films.forEach((f, i) => {
+        f.hidden = i !== at;
+        if (i !== at) f.querySelector("video").pause();
+        f.querySelector(".next").href = "#" + films[(i + 1) % films.length].id;
+      });
+      document.body.classList.toggle("home", at < 0);
+      document.title = at < 0 ? siteTitle : films[at].querySelector("h1,h2").textContent;
+      scrollTo(0, 0);
+    }
+    addEventListener("hashchange", show);
+    show();
+
     const videos = [...document.querySelectorAll("video")];
     videos.forEach(v => v.addEventListener("play", () => videos.forEach(o => o !== v && o.pause())));
 
@@ -70,6 +121,13 @@
       v.play().catch(() => {});
       const r = v.getBoundingClientRect();
       if (r.top < 0 || r.bottom > innerHeight) v.scrollIntoView({ block: "center" });
+    }));
+
+    document.querySelectorAll("[data-line]").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      location.hash = a.hash;
+      show();
+      document.querySelector(a.hash).querySelectorAll("[data-t]")[a.dataset.line].click();
     }));
 
     const toast = document.querySelector(".toast");
