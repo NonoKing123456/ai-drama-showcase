@@ -1,223 +1,92 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PRIVATE SCREENING · 双片放映室</title>
-  <meta name="description" content="原创 AI 竖屏短剧私人放映室：《霸道总统特朗普爱上离异带娃在白宫干保洁的我》&《小师妹她表面乖巧，心里全在吃瓜》" />
-  <link rel="stylesheet" href="./style.css?v=4" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>两部短剧：白宫保洁，和没开成的烤鸭店</title>
+  <meta name="description" content="一部讲总统爱上白宫保洁，一部讲师尊听得见杂役的心声。各一集，两分钟左右。">
+  <meta property="og:title" content="两部短剧：白宫保洁，和没开成的烤鸭店">
+  <meta property="og:description" content="叔叔，你头发像烤玉米！">
+  <meta property="og:image" content="https://nonoking123456.github.io/ai-drama-showcase/posters/trump_bao.jpg">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
-<body data-theme="trump">
-  <div class="ambient" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <div class="shell">
-    <header class="masthead">
-      <div class="masthead-left">
-        <span class="rec-dot"></span>
-        <span class="brand-full">PRIVATE SCREENING ROOM</span>
-        <span class="brand-short">SCREENING</span>
-        <span class="hide-sm">/</span>
-        <span class="hide-sm">NO.01 — 02</span>
+<body>
+  <main>
+    <section class="film mop" id="trump" aria-labelledby="t1">
+      <div class="inner">
+        <video controls playsinline preload="none" poster="./posters/trump_bao.jpg" src="./videos/trump_ep01_1080p.mp4" aria-label="霸道总统特朗普 第一集"></video>
+        <div class="text">
+          <h1 id="t1"><span>霸道总统特朗普</span><span>爱上离异带娃</span><span>在白宫干保洁的</span><b>我</b></h1>
+          <p class="say">林小芳带着儿子豆豆来白宫拖地，孩子没处放，藏总统桌子底下了。地还没干，总统进来了。</p>
+          <ol class="lines">
+            <li><button type="button" data-t="10.2"><i>0:10</i><span>没人比我更懂走路！</span><em>然后他滑倒了</em></button></li>
+            <li><button type="button" data-t="26.1"><i>0:26</i><span>刚才那是战术滑步！</span><em>嘴硬</em></button></li>
+            <li><button type="button" data-t="39.3"><i>0:39</i><span>这卡归你，别干了！</span><em>她有社保</em></button></li>
+            <li><button type="button" data-t="60.2"><i>1:00</i><span>叔叔，你头发像烤玉米！</span><em>豆豆，五岁</em></button></li>
+            <li><button type="button" data-t="73"><i>1:13</i><span>绝了！比汉堡还香！</span><em>说的是包子</em></button></li>
+          </ol>
+          <p class="get"><button type="button" class="share">把这部发给朋友</button>
+            <span>下载：<a href="./videos/trump_ep01_1080p.mp4" download="霸道总统特朗普_EP01_1080p.mp4">普通版</a>、<a href="https://github.com/NonoKing123456/ai-drama-showcase/releases/download/v1.0/EP01_4K_2160x3840.mp4">4K 版（217MB）</a></span></p>
+        </div>
+        <div class="sign" aria-hidden="true"><b>小心地滑</b>总统已经滑过了</div>
       </div>
-      <div class="masthead-right">
-        <button class="link-btn" id="copyTopBtn" type="button">[ 复制直链 ]</button>
-        <a class="link-btn" href="https://github.com/NonoKing123456/ai-drama-showcase" target="_blank" rel="noopener">GITHUB ↗</a>
+    </section>
+
+    <section class="film duck" id="xiaoshimei" aria-labelledby="t2">
+      <div class="inner">
+        <div class="text">
+          <h2 id="t2"><span>小师妹她</span><span>表面乖巧，</span><span>心里全在<b>吃瓜</b></span></h2>
+          <p class="say">姜离穿进一本虐文，当杂役。她只想攒够三百灵石，下山开烤鸭店。她不知道，师尊听得见她心里说的每一句话。</p>
+          <ol class="lines menu">
+            <li><button type="button" data-t="0"><span>三百灵石退休，下山开烤鸭店咯！</span><i>0:00</i></button></li>
+            <li><button type="button" data-t="17.1" class="heart"><span>完了，洁癖师尊要把我片成烤鸭！</span><i>0:17</i></button></li>
+            <li><button type="button" data-t="45.4" class="heart"><span>哇，师尊睫毛能荡秋千！</span><i>0:45</i></button></li>
+            <li><button type="button" data-t="74.1" class="heart"><span>还沾新朱砂，栽赃不晾凉，差评！</span><i>1:14</i></button></li>
+            <li><button type="button" data-t="102.3"><span>账目存疑，灵石暂扣。</span><i>1:42</i></button></li>
+          </ol>
+          <p class="note">黄字是心里话，师尊全听见了。</p>
+          <p class="get"><button type="button" class="share">把这部发给朋友</button>
+            <span>下载：<a href="./videos/xiaoshimei_ep01.mp4" download="小师妹她表面乖巧心里全在吃瓜_EP01.mp4">普通版</a>、<a href="https://github.com/NonoKing123456/ai-drama-showcase/releases/download/v1.0/EP01_xiaoshimei_jianying_master.mp4">高清版（143MB）</a></span></p>
+        </div>
+        <video controls playsinline preload="none" poster="./posters/xiaoshimei_jiangli.jpg" src="./videos/xiaoshimei_ep01.mp4?v=2" aria-label="小师妹她表面乖巧，心里全在吃瓜 第一集"></video>
       </div>
-    </header>
-
-    <main class="screening">
-      <section class="screen-col">
-        <div class="screen-frame">
-          <video id="player" controls playsinline preload="metadata" poster="./posters/trump_poster.jpg">
-            <source id="videoSource" src="./videos/trump_ep01_1080p.mp4" type="video/mp4" />
-          </video>
-          <button class="play-veil" id="playVeil" type="button" aria-label="开始放映">
-            <span class="play-ring"><span class="play-triangle"></span></span>
-            <span class="play-caption" id="veilCaption">REEL 01 · PLAY</span>
-          </button>
-        </div>
-        <div class="screen-foot">
-          <span id="footReel">REEL 01 / 02</span>
-          <span>9:16 VERTICAL · 24 FPS</span>
-        </div>
-      </section>
-
-      <section class="notes-col">
-        <div class="watermark" id="watermark" aria-hidden="true">01</div>
-
-        <nav class="program-index" role="tablist" aria-label="放映片单">
-          <button class="program-row active" data-id="trump" type="button" role="tab" aria-selected="true">
-            <span class="row-num">01</span>
-            <span class="row-name">霸道总统特朗普爱上离异带娃在白宫干保洁的我</span>
-            <span class="row-dur">01:32</span>
-          </button>
-          <button class="program-row" data-id="xiaoshimei" type="button" role="tab" aria-selected="false">
-            <span class="row-num">02</span>
-            <span class="row-name">小师妹她表面乖巧，心里全在吃瓜</span>
-            <span class="row-dur">02:14</span>
-          </button>
-        </nav>
-
-        <div>
-          <div class="kicker" id="kicker"></div>
-          <h1 class="film-title" id="filmTitle"></h1>
-          <div class="film-sub" id="filmSub"></div>
-        </div>
-
-        <p class="synopsis" id="synopsis"></p>
-
-        <div class="specs" id="specs"></div>
-
-        <div class="actions">
-          <button class="act-link primary" id="shareBtn" type="button">复制本片分享链接</button>
-          <a class="act-link" id="dlWeb" download>下载网页版</a>
-          <a class="act-link" id="dlMaster" target="_blank" rel="noopener">下载母版原片 ↗</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="foot-bar">
-      <span>KEYS: [1] [2] 切换片目 · [SPACE] 播停</span>
-      <span>NONOKING123456 · 2026</span>
-    </footer>
-  </div>
-
-  <div class="toast" id="toast">LINK COPIED</div>
-
+      <p class="closed">本店暂未开业。启动资金三百灵石，被师尊扣了。</p>
+    </section>
+  </main>
+  <footer>
+    <p>两部片都是用 AI 做的，剧情纯属瞎编。特朗普本人没有参演。</p>
+    <p><a href="https://github.com/NonoKing123456/ai-drama-showcase">GitHub</a></p>
+  </footer>
+  <div class="toast" role="status"></div>
   <script>
-    const FILMS = {
-      trump: {
-        num: "01",
-        watermark: "壹",
-        kicker: "PROGRAM 01 · 荒诞喜剧 / 白宫霸总甜宠 · EP01",
-        title: "霸道总统特朗普",
-        sub: "爱上离异带娃在白宫干保洁的我",
-        synopsis: "离异带娃的中国保洁员林小芳把五岁儿子豆豆偷藏在白宫坚毅桌下啃大肉包，却意外撞上霸道总统特朗普湿滑救驾——一场荒诞高能的白宫反差甜宠喜剧就此展开。",
-        specs: [
-          ["RUNTIME", "01 MIN 32 SEC"],
-          ["WEB STREAM", "1080×1920 H.264"],
-          ["MASTER", "4K 2160×3840"]
-        ],
-        src: "./videos/trump_ep01_1080p.mp4",
-        poster: "./posters/trump_poster.jpg",
-        dlWebName: "霸道总统特朗普_EP01_1080p.mp4",
-        dlWebLabel: "下载 1080P",
-        dlMasterUrl: "https://github.com/NonoKing123456/ai-drama-showcase/releases/download/v1.0/EP01_4K_2160x3840.mp4",
-        dlMasterLabel: "下载 4K 原片 (217MB) ↗"
-      },
-      xiaoshimei: {
-        num: "02",
-        watermark: "贰",
-        kicker: "PROGRAM 02 · 3D 仙侠 / 穿书读心吃瓜 · EP01 剪映精修",
-        title: "小师妹她表面乖巧",
-        sub: "心里全在吃瓜",
-        synopsis: "穿成虐文炮灰杂役的财迷小师妹姜离表面滑跪求生、心里狂曝全宗大瓜，却不知高冷霜华剑尊沈清寒能听见她全部心声，靠偷听剧透反杀绿茶、把她留在身边亲自“管教”。",
-        specs: [
-          ["RUNTIME", "02 MIN 14 SEC"],
-          ["WEB STREAM", "768×1344 H.264"],
-          ["MASTER", "剪映高码精修版"]
-        ],
-        src: "./videos/xiaoshimei_ep01.mp4?v=2",
-        poster: "./posters/xiaoshimei_poster.jpg?v=2",
-        dlWebName: "小师妹她表面乖巧心里全在吃瓜_EP01.mp4",
-        dlWebLabel: "下载网页版",
-        dlMasterUrl: "https://github.com/NonoKing123456/ai-drama-showcase/releases/download/v1.0/EP01_xiaoshimei_jianying_master.mp4",
-        dlMasterLabel: "下载剪映原片 (143MB) ↗"
+    const videos = [...document.querySelectorAll("video")];
+    videos.forEach(v => v.addEventListener("play", () => videos.forEach(o => o !== v && o.pause())));
+
+    document.querySelectorAll("[data-t]").forEach(b => b.addEventListener("click", () => {
+      const v = b.closest(".film").querySelector("video");
+      const go = () => { v.currentTime = +b.dataset.t; };
+      if (v.readyState) go();
+      else v.addEventListener("loadedmetadata", go, { once: true });
+      v.play().catch(() => {});
+      const r = v.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > innerHeight) v.scrollIntoView({ block: "center" });
+    }));
+
+    const toast = document.querySelector(".toast");
+    let timer;
+    document.querySelectorAll(".share").forEach(b => b.addEventListener("click", async () => {
+      const film = b.closest(".film");
+      const url = location.href.split("#")[0] + "#" + film.id;
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+        try { await navigator.share({ title: film.querySelector("h1,h2").textContent, url }); } catch {}
+        return;
       }
-    };
-
-    const player = document.getElementById("player");
-    const videoSource = document.getElementById("videoSource");
-    const playVeil = document.getElementById("playVeil");
-    const veilCaption = document.getElementById("veilCaption");
-    const footReel = document.getElementById("footReel");
-    const watermark = document.getElementById("watermark");
-    const kicker = document.getElementById("kicker");
-    const filmTitle = document.getElementById("filmTitle");
-    const filmSub = document.getElementById("filmSub");
-    const synopsis = document.getElementById("synopsis");
-    const specs = document.getElementById("specs");
-    const dlWeb = document.getElementById("dlWeb");
-    const dlMaster = document.getElementById("dlMaster");
-    const toast = document.getElementById("toast");
-    const rows = document.querySelectorAll(".program-row");
-    let currentId = "trump";
-
-    function showToast(msg) {
-      toast.textContent = msg;
+      try { await navigator.clipboard.writeText(url); } catch { prompt("复制这个链接：", url); return; }
+      toast.textContent = "链接复制好了，去粘贴吧";
       toast.classList.add("show");
-      clearTimeout(window.__t);
-      window.__t = setTimeout(() => toast.classList.remove("show"), 2000);
-    }
-
-    function selectFilm(id, autoplay = false) {
-      if (!FILMS[id]) id = "trump";
-      currentId = id;
-      const f = FILMS[id];
-      document.body.dataset.theme = id;
-
-      rows.forEach(r => {
-        const on = r.dataset.id === id;
-        r.classList.toggle("active", on);
-        r.setAttribute("aria-selected", on ? "true" : "false");
-      });
-
-      player.pause();
-      player.poster = f.poster;
-      videoSource.src = f.src;
-      player.load();
-      playVeil.classList.remove("hidden");
-
-      veilCaption.textContent = `REEL ${f.num} · PLAY`;
-      footReel.textContent = `REEL ${f.num} / 02`;
-      watermark.textContent = f.watermark;
-      kicker.textContent = f.kicker;
-      filmTitle.textContent = f.title;
-      filmSub.textContent = f.sub;
-      synopsis.textContent = f.synopsis;
-      specs.innerHTML = f.specs.map(([l, v]) => `<div><span class="spec-label">${l}</span><span class="spec-val">${v}</span></div>`).join("");
-
-      dlWeb.href = f.src;
-      dlWeb.download = f.dlWebName;
-      dlWeb.textContent = f.dlWebLabel;
-      dlMaster.href = f.dlMasterUrl;
-      dlMaster.textContent = f.dlMasterLabel;
-
-      document.title = `${f.title} · 私人放映室`;
-      if (location.hash !== `#${id}`) history.replaceState(null, "", `#${id}`);
-      if (autoplay) player.play().catch(() => {});
-    }
-
-    playVeil.addEventListener("click", () => {
-      playVeil.classList.add("hidden");
-      player.play().catch(() => {});
-    });
-    player.addEventListener("play", () => playVeil.classList.add("hidden"));
-    player.addEventListener("ended", () => playVeil.classList.remove("hidden"));
-
-    rows.forEach(r => r.addEventListener("click", () => selectFilm(r.dataset.id, true)));
-
-    async function copyLink() {
-      const url = `${location.origin}${location.pathname}#${currentId}`;
-      try { await navigator.clipboard.writeText(url); showToast("已复制当前影片直链"); }
-      catch { prompt("复制分享链接：", url); }
-    }
-    document.getElementById("copyTopBtn").addEventListener("click", copyLink);
-    document.getElementById("shareBtn").addEventListener("click", copyLink);
-
-    window.addEventListener("keydown", e => {
-      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
-      if (e.key === "1") selectFilm("trump", false);
-      if (e.key === "2") selectFilm("xiaoshimei", false);
-      if (e.code === "Space") {
-        e.preventDefault();
-        player.paused ? player.play().catch(() => {}) : player.pause();
-      }
-    });
-
-    const h = location.hash.replace("#", "");
-    selectFilm(FILMS[h] ? h : "trump", false);
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }));
   </script>
 </body>
 </html>
