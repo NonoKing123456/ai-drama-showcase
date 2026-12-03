@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 短剧展映室 · 在线观看</title>
+  <meta name="description" content="原创 AI 竖屏短剧在线观看：《霸道总统特朗普爱上离异带娃在白宫干保洁的我》&《小师妹她表面乖巧，心里全在吃瓜》" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>AI 短剧展映室</span>
+    </div>
+    <div class="top-actions">
+      <button class="btn" id="copyLinkBtn" type="button">🔗 复制分享链接</button>
+      <a class="btn" href="https://github.com/NonoKing123456/ai-drama-showcase" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stage-wrap">
+      <div class="phone-frame">
+        <video id="player" controls playsinline preload="metadata" poster="./posters/trump_poster.jpg">
+          <source id="videoSource" src="./videos/trump_ep01_1080p.mp4" type="video/mp4" />
+          您的浏览器暂不支持 HTML5 视频播放。
+        </video>
+      </div>
+    </section>
+
+    <section class="info-panel">
+      <div class="playlist-grid" role="tablist" aria-label="剧集列表">
+        <button class="ep-card active" data-id="trump" type="button" role="tab" aria-selected="true">
+          <img class="ep-thumb" src="./posters/trump_poster.jpg" alt="霸道总统特朗普封面" />
+          <div class="ep-meta">
+            <span class="ep-badge">最新 · EP01</span>
+            <div class="ep-title">霸道总统特朗普爱上离异带娃在白宫干保洁的我</div>
+            <div class="ep-sub">01:32 · 1080P / 4K</div>
+          </div>
+        </button>
+
+        <button class="ep-card" data-id="xiaoshimei" type="button" role="tab" aria-selected="false">
+          <img class="ep-thumb" src="./posters/xiaoshimei_poster.jpg" alt="小师妹心声吃瓜封面" />
+          <div class="ep-meta">
+            <span class="ep-badge">v11 成片 · EP01</span>
+            <div class="ep-title">小师妹她表面乖巧，心里全在吃瓜</div>
+            <div class="ep-sub">02:14 · 3D 仙侠喜剧</div>
+          </div>
+        </button>
+      </div>
+
+      <article class="detail-card">
+        <div class="tags" id="detailTags"></div>
+        <h1 class="detail-title" id="detailTitle"></h1>
+        <p class="detail-desc" id="detailDesc"></p>
+        <div class="spec-row" id="detailSpecs"></div>
+        <div class="action-row">
+          <button class="btn btn-primary" id="shareCurrentBtn" type="button">📤 分享这部短剧</button>
+          <a class="btn" id="downloadWebBtn" download>⬇ 下载当前视频</a>
+          <a class="btn" id="download4kBtn" target="_blank" rel="noopener" style="display:none;">🎬 下载 4K 原片 (217MB)</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    由 GitHub Pages 托管 · 支持手机与桌面浏览器直接观看
+  </footer>
+
+  <div class="toast" id="toast">已复制链接，快去分享吧</div>
+
+  <script>
+    const VIDEOS = {
+      trump: {
+        title: "《霸道总统特朗普爱上离异带娃在白宫干保洁的我》· 第 1 集",
+        desc: "离异带娃的中国保洁员林小芳把五岁儿子豆豆偷藏在白宫坚毅桌下啃大肉包，却意外撞上霸道总统特朗普湿滑救驾——一场荒诞高能的白宫反差甜宠喜剧就此展开。",
+        tags: ["荒诞喜剧", "霸总甜宠", "白宫职场", "竖屏 9:16"],
+        specs: ["时长 01:32", "网页版 1080×1920 H.264", "24 fps · 立体声"],
+        src: "./videos/trump_ep01_1080p.mp4",
+        poster: "./posters/trump_poster.jpg",
+        downloadName: "霸道总统特朗普_EP01_1080p.mp4",
+        release4k: "https://github.com/NonoKing123456/ai-drama-showcase/releases/download/v1.0/EP01_4K_2160x3840.mp4"
+      },
+      xiaoshimei: {
+        title: "《小师妹她表面乖巧，心里全在吃瓜》· 第 1 集",
+        desc: "穿成虐文炮灰杂役的财迷小师妹姜离表面滑跪求生、心里狂曝全宗大瓜，却不知高冷霜华剑尊沈清寒能听见她全部心声，靠偷听剧透反杀绿茶、把她留在身边亲自“管教”。",
+        tags: ["3D 仙侠", "穿书读心", "反差吃瓜", "竖屏 9:16"],
+        specs: ["时长 02:14", "原片 768×1344 H.264", "24 fps · 立体声"],
+        src: "./videos/xiaoshimei_ep01.mp4",
+        poster: "./posters/xiaoshimei_poster.jpg",
+        downloadName: "小师妹她表面乖巧心里全在吃瓜_EP01.mp4",
+        release4k: ""
+      }
+    };
+
+    const player = document.getElementById("player");
+    const videoSource = document.getElementById("videoSource");
+    const detailTags = document.getElementById("detailTags");
+    const detailTitle = document.getElementById("detailTitle");
+    const detailDesc = document.getElementById("detailDesc");
+    const detailSpecs = document.getElementById("detailSpecs");
+    const downloadWebBtn = document.getElementById("downloadWebBtn");
+    const download4kBtn = document.getElementById("download4kBtn");
+    const toast = document.getElementById("toast");
+    const cards = document.querySelectorAll(".ep-card");
+
+    let currentId = "trump";
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    function selectVideo(id, autoplay = false) {
+      if (!VIDEOS[id]) id = "trump";
+      currentId = id;
+      const item = VIDEOS[id];
+
+      cards.forEach(c => {
+        const active = c.dataset.id === id;
+        c.classList.toggle("active", active);
+        c.setAttribute("aria-selected", active ? "true" : "false");
+      });
+
+      player.pause();
+      player.poster = item.poster;
+      videoSource.src = item.src;
+      player.load();
+      if (autoplay) player.play().catch(() => {});
+
+      detailTitle.textContent = item.title;
+      detailDesc.textContent = item.desc;
+      detailTags.innerHTML = item.tags.map(t => `<span class="tag">${t}</span>`).join("");
+      detailSpecs.innerHTML = item.specs.map(s => `<span>${s}</span>`).join("");
+
+      downloadWebBtn.href = item.src;
+      downloadWebBtn.download = item.downloadName;
+
+      if (item.release4k) {
+        download4kBtn.href = item.release4k;
+        download4kBtn.style.display = "inline-flex";
+      } else {
+        download4kBtn.style.display = "none";
+      }
+
+      document.title = `${item.title} · AI 短剧展映室`;
+      if (location.hash !== `#${id}`) {
+        history.replaceState(null, "", `#${id}`);
+      }
+    }
+
+    async function copyShareUrl() {
+      const url = `${location.origin}${location.pathname}#${currentId}`;
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast("已复制当前作品分享链接");
+      } catch {
+        prompt("请复制以下分享链接：", url);
+      }
+    }
+
+    cards.forEach(card => {
+      card.addEventListener("click", () => selectVideo(card.dataset.id, true));
+    });
+
+    document.getElementById("copyLinkBtn").addEventListener("click", copyShareUrl);
+    document.getElementById("shareCurrentBtn").addEventListener("click", copyShareUrl);
+
+    const initHash = location.hash.replace("#", "");
+    selectVideo(VIDEOS[initHash] ? initHash : "trump", false);
+  </script>
+</body>
+</html>
