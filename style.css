@@ -77,6 +77,31 @@ h1 span, h2 span { display: block; }
 .duck .share { background: #ffe14d; color: #7a0d08; }
 .closed { width: 100%; max-width: 1180px; margin: 22px auto 0; font-size: 15px; }
 
+/* 校花：粉色裙子 + 系统面板 */
+.love { background: #ffc2d6; color: #2b0c1c; }
+.love h1 { font-size: clamp(34px, 4vw, 54px); }
+.love h1 b, .card.love h2 b { color: #c2185b; }
+.love video { height: auto; min-height: 0; width: min(640px, 55%); aspect-ratio: 1920/1096; box-shadow: 0 0 0 6px #0b1f2e; }
+.love .inner { align-items: center; }
+.hud { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin-top: 18px; padding: 10px 16px 12px; background: #0b1f2e; color: #66f2ff; font-variant-numeric: tabular-nums; }
+.hud b { font-size: 34px; line-height: 1; }
+.hud span:first-child { margin-right: 6px; }
+.hud em { margin-left: auto; font-style: normal; font-size: 15px; }
+.hud i { order: 9; flex-basis: 100%; height: 6px; margin-top: 6px; background: linear-gradient(90deg, #66f2ff 99%, #ffffff33 99%); }
+.hud.done { color: #ffe14d; }
+.hud.done i { background: #ffe14d; }
+.love .say { margin-top: 16px; }
+.love .lines { border-top: 3px solid #2b0c1c; }
+.love .lines li { border-bottom: 1px solid #2b0c1c55; }
+.love .lines button { font-size: 17px; }
+.love .lines button:hover { background: #0b1f2e; color: #66f2ff; padding-left: 10px; }
+.love .lines em { margin-left: auto; flex: none; font-style: normal; font-weight: 400; font-size: 14px; }
+.love .heart span { font-style: italic; color: #c2185b; }
+.love .lines button:hover span { color: inherit; }
+.love .share { background: #0b1f2e; color: #66f2ff; }
+.card.love small { border-top: 2px solid #2b0c1c; border-bottom: 1px solid #2b0c1c; }
+.quotes em.love { background: #ffc2d6; color: #2b0c1c; }
+
 footer { display: flex; justify-content: space-between; gap: 20px; padding: 20px 5vw; color: #ccc; font-size: 14px; }
 .toast { position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%); padding: 10px 20px; background: #111; color: #fff; visibility: hidden; white-space: nowrap; }
 .toast.show { visibility: visible; }
@@ -104,6 +129,10 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 20px
   .mop h1 { font-size: min(9.4vw, 50px); }
   .duck h1 { font-size: min(12vw, 64px); }
   .sign { display: none; }
+  .love .inner { align-items: stretch; }
+  .love .inner > video { width: 100%; height: auto; margin-top: 16px; }
+  .hud b { font-size: 28px; }
+  .love .lines em { display: none; }
   .lines button { font-size: 17px; padding: 11px 0; }
   .mop .lines em { font-size: 14px; flex: none; }
   footer { flex-direction: column; gap: 4px; }

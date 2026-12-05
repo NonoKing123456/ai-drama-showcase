@@ -56,3 +56,6 @@ projects/**/_archive*/
 projects/**/_bak/
 projects/**/_wf_test*/
 projects/**/_v*_retest/
+
+# 4K 原片太大（1.9GB），放在 GitHub Release，不进仓库
+videos/被校花拒绝一百次.mp4
