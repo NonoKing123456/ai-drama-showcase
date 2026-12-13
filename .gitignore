@@ -1,6 +1,7 @@
 # Local runtime, models, legacy archives & large binary directories
 ComfyUI/
 _archive_legacy/
+refs/official_refs/
 assets/
 tools/
 workflows/
