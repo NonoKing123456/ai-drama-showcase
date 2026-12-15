@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 26-year-old sharp-featured male CEO, as shown in <Picture 2>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a sleek wireless brushed-silver metal cooling pad with icy-blue trim, as shown in <Picture 4>.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 2> whips around to find <Subject 3> meekly ducked down, exhales anxiously, and turns blind to the eerie smile rising in shadow behind him.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+High-end 3D Chinese donghua style with expressive stylized faces and sharp dramatic lighting. Heavy encroaching shadow swallows the right half of the office while one razor-thin shaft of cold window light hits the bright red scarf.
+[Shot 1] A violent whip-pan medium close-up in <Subject 1> snaps from <Subject 2> whipping round on the left straight to <Subject 3> on the right and halts dead. Every trace of menace vanishes instantly: <Subject 3> stands meekly hunched, ducking deep into her bright red scarf hugging <Subject 4>, only the harmless crown of her hair visible.
+[Shot 2] At 00:02.200, a restrained close-up in <Subject 1> pans gently on <Subject 2> at left in cold side light. Staring hard as he swallows uneasily, his brow still knitted and mouth set in a grim, tight line, he turns halfway toward the window as his breath opens speech. <Subject 2> (S1), a hushed breathy baritone whose timbre follows <Audio 1>, mutters with lingering dread, <d>[Chinese] ……呼，差点以为要提前黑化了。</d>
+[Shot 3] At 00:04.700, a ghostly over-the-shoulder medium shot in <Subject 1> glides around <Subject 2>'s oblivious dark shoulder in the left foreground and pushes straight toward <Subject 3> bowed in deep right shadow, tightening into a close-up before holding dead still. Heavy shadow swallows her upper face as she grips <Subject 4>; a cold light shaft slices her vivid red scarf and lower face. Unseen behind him, the corners of her mouth curve upward slowly and quietly into an unsettling, sweet smile, freezing in chilling stillness.
+
+overall_soundscape:
+Sharp suit-cloth turn, abrupt silence, faint knit rustle, cold hushed office room tone.
+
+non_diegetic_music:
+N/A

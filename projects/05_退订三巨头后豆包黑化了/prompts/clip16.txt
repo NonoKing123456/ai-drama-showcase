@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is the sunlit top-floor CEO office environment shown in <Picture 2>, featuring left and front CBD windows, a central obsidian-walnut executive desk, a left-front black metal trash bin, and a right gray sofa.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 4> is a 19-year-old delicate young woman intern, as shown in <Picture 4>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 5> is a sleek wireless brushed-silver metal cooling pad with icy-blue trim, as shown in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] <Subject 3> gruffly shoves <Subject 5> into <Subject 4>'s arms, spins toward the windows making rapid excuses, and betrays himself with a bright scarlet-red ear.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 5> ([Shot 1], [Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+High-end 3D Chinese donghua style with expressive stylized faces and sharp dramatic lighting. Bright morning sunlight pours through the windows, glinting off brushed metal and rim-lighting backlit silhouettes.
+[Shot 1] A brisk medium close-up in <Subject 1> tracks <Subject 3> on the left grabbing <Subject 5> off the desk and gruffly shoving it into <Subject 4>'s startled arms on the right with a metallic thud. Avoiding her eyes, he pivots away fast, turning his back.
+[Shot 2] At 00:01.050, a steady medium shot in <Subject 2> frames <Subject 3> standing board-straight, hands clasped behind his back, facing the blinding windows, <Subject 4> holding <Subject 5> blurred in front. Stiffly backlit, <Subject 3> (S1), a crisp baritone whose timbre follows <Audio 1>, fires excuses in a stiffly clipped, over-fast bluster, <d>[Chinese] 哭什么！重招人太费成本，凑合用！这底座我淘汰的，</d> His rigid shoulders strain to sound calculating.
+[Shot 3] At 00:04.150, a playful rear-side extreme close-up in <Subject 2> focuses sharply on <Subject 3>'s clenched jawline and his ear, turning bright flushed scarlet-red and glowing warmly in the sunlight. Overcompensating, <Subject 3> (S1) bursts into a flustered, rising-pitch defensive snap rushing over his own words, <d>[Chinese] 你干活嗡嗡发烫，吵得我开会头疼！</d> His glowing ear betrays his awkward care.
+
+overall_soundscape:
+Light metallic thud against wool, brisk turning suit swish, leather pivot on marble, bright office room tone.
+
+non_diegetic_music:
+N/A

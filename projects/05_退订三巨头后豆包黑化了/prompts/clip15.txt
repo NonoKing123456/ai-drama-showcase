@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 26-year-old sharp-featured male CEO, as shown in <Picture 2>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+
+summary:
+[reference generation] <Subject 2> softens quietly over the worn binder, locks it safely inside his desk drawer, and drops the leftover iced coffee into the trash bin as <Subject 3> notices.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3], [Shot 4]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 4]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Angled morning sunlight cuts from the left windows across the dark desk, softening on frayed tape while leaving the right corner in deep shadow.
+[Shot 1] An intimate extreme close-up in <Subject 1> opens tight on the battered, cheap-tape-patched binder in <Subject 2>'s hands under clear left light, then tilts gently upward to his face in a close-up and holds dead still. His fingers tighten on the worn corners; his stern knitted brows unexpectedly soften and relax as his eyes drop downward in quiet, unmistakable compassion.
+[Shot 2] At 00:02.200, a low-angle side medium close-up in <Subject 1> opens right beside the already-open obsidian security drawer beneath the desk. Keeping a cold, guarded expression, <Subject 2> tucks the tape-patched binder steadily inside the drawer, then briskly slides it shut and turns the key with a crisp lock click as a cold glint flashes on the keyhole.
+[Shot 3] At 00:04.000, a fluid downward-tracking medium close-up in <Subject 1> follows <Subject 2> straightening up without a glance. Deadpan, he lifts the half-empty plastic cup of iced coffee off the desk edge and drops it straight into the black metal trash bin beside the desk with a hollow thump and clinking ice.
+[Shot 4] At 00:05.900, a tight side-profile close-up in <Subject 1> frames <Subject 3> in deep right-side shadow with her head bowed. Her chin angles subtly leftward above the bright red scarf as her dark eyes cut sharply down toward the bottom-left trash bin, catching a cold gleam of window light.
+
+overall_soundscape:
+Faint binder rustle, smooth heavy drawer slide, crisp metal key click, hollow thump of a plastic cup hitting a metal bin with clinking ice, quiet room tone.
+
+non_diegetic_music:
+N/A

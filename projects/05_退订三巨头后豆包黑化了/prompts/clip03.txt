@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the apocalyptic crimson CBD street environment shown in <Picture 1>, featuring cracked asphalt, stalled cars, red haze, and towering skyscrapers with glowing red screens.
+<Subject 2> is the sunlit top-floor CEO office environment shown in <Picture 2>, featuring left and front CBD windows, a central obsidian-walnut executive desk, a left-front black metal trash bin, and a right gray sofa.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a 26-year-old sharp-featured male CEO, as shown in <Picture 4>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+
+summary:
+[reference generation] An apocalyptic flashback of the intern floating god-like over burning towers ends in a blinding white explosion that snaps the CEO awake in his sunlit office.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 2], [Shot 3]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Blinding apocalyptic crimson backlight and burning red billboards tear through choking red haze before snapping into dazzling morning sunlight flooding from the left and front office windows.
+[Shot 1] Extreme low-angle canyon wide shot in <Subject 1>, pulling rapidly upward to magnify crushing scale: skyscrapers wrapped in blazing crimson screens tower inward on both sides, framing <Subject 3> hovering high in churning red smoke. Searing crimson backlight rims her silhouette like divine wrath as gale winds whip her hair and snap her bright red scarf like a blood banner while she gazes down with cold, hollowed-out eyes.
+[Shot 2] At 00:02.000, a ground-level fallen point-of-view medium close-up with a twenty-degree off-kilter tilt in <Subject 1>: cracked asphalt and overturned cars crowd the frame as <Subject 4> slams onto the street with a violent camera jolt and roaring rubble. Throwing one trembling hand upward toward the fiery sky, his wide terrified eyes reflect crimson flames before a blinding nuclear-white blast detonates overhead, expanding fast until pure white glare engulfs the entire screen.
+[Shot 3] At 00:03.800, the white flash hard-cuts into a front-facing medium close-up in <Subject 2> facing the wide sunlit windows and intact blue-sky skyscrapers. Pushing briskly inward and locking steady, <Subject 4> bolts ramrod upright in his executive chair with a ragged gasp and sharp leather thud, sweat darkening his collar and chest heaving as his startled eyes sweep frantically across the bright undamaged skyline.
+
+overall_soundscape:
+Howling apocalyptic gale, blaring distant air-raid sirens, collapsing concrete rumble, sharp ringing blast, then crisp leather chair thud in quiet sunlit office room tone.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 25-year-old aloof orange-haired noblewoman, as shown in <Picture 2>, with an orange sunburst hair bow, a cream-black-orange Victorian corset dress, and a dark-brown gold-embossed hardcover book.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 3> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 2> folds her handkerchief with a livid threat; <Subject 3> mocks her sanctimonious catchphrase and waves her out.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 1]): fully_preserved.
+<Subject 3> ([Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh morning sunlight slashes from the left corner windows across the dark marble, bisecting faces along stark shadow lines.
+[Shot 1] A subtle low-angle off-center medium close-up in <Subject 1> frames <Subject 2> on the right facing left, a stark shadow line splitting her pale, livid face as the camera creeps slowly inward. Crisply folding a white lace handkerchief against the hardcover book already pressed to her chest, <Subject 2> tilts her chin up in brittle arrogance. <Subject 2> (S1), a frosty noblewoman whose timbre follows <Audio 1>, delivers a clenched, icy threat through a tight smirk, <d>[Chinese] 代码报错，你会回来求我。</d> Her eyes narrow venomously as her knuckles whiten on the embossed cover.
+[Shot 2] At 00:02.500, a low-angle, off-axis close-up in <Subject 1> locks tightly onto <Subject 3> on the left facing right, driving forward briskly and snapping cleanly on his wave. Letting out a sharp derisive scoff, <Subject 3> (S2), a sharp-featured young man with a biting baritone whose timbre follows <Audio 2>, fires back rapidly, briefly mimicking a prim, pretentious tone for the quoted refusal before snapping into ruthless mockery, <d>[Chinese] 问啥都‘抱歉我拒绝’，请尊圣母供着？滚！</d> One brow arches in disdain as he disgustedly sweeps one hand across the frame like shooing away a fly, his sleeve slicing through the air.
+
+overall_soundscape:
+Crisp fabric fold, subtle book spine creak, brisk suit-sleeve swoosh, quiet office room tone.
+
+non_diegetic_music:
+N/A

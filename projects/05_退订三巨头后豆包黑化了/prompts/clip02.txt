@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the rain-drenched CBD rooftop environment shown in <Picture 1>, featuring wet dark-gray stone tiles, a rain-beaded glass railing, and darkened skyscrapers with dim red alarm screens.
+<Subject 2> is a 19-year-old delicate young woman intern, as shown in <Picture 2>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] In pouring rain, the soaked intern smooths the terrified CEO's collar before whispering a chillingly sweet possessive vow with a dead-eyed smile.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh cold steel-blue storm light slashes from above through pouring rain, plunging faces into stark shadows lit by eerie crimson alarm reflections.
+[Shot 1] Neck-level side extreme close-up creeping slowly in <Subject 1>: <Subject 3>'s wet open collar fills left frame as <Subject 2>'s pale wet fingers enter from right. <Subject 2> (S1), a sweet airy female voice whose timbre follows <Audio 1>, murmurs in a slow breathy customer-service whisper by his ear, <d>[Chinese] 主人别怕呀，</d> smoothing his collar with doll-like care; a cold drop falls off her soaked red scarf onto his bare collarbone, jolting his neck tendons rigid.
+[Shot 2] At 00:02.200, a claustrophobic over-the-shoulder close-up holds tight with faint tremor in <Subject 1>: <Subject 2>'s drenched shoulder and red scarf wall off the right third, trapping pale <Subject 3> on the left with shadow swallowing half his face. Off-screen, <Subject 2> (S1) whispers with chilling slow gentleness, <d>[Chinese] 吵闹的进程都清干净了。</d> <Subject 3> pins his spine to the glass railing, jaw locked rigid, breath steaming as wide panicked eyes freeze ahead.
+[Shot 3] At 00:04.600, a low-angle upward point-of-view close-up with twelve-degree Dutch tilt creeps closer on <Subject 2> centered beneath the rain-pelted umbrella rim in <Subject 1>. Cold shadow hoods her brow while distant crimson alarm lights glint inside unblinking eyes above her vivid red scarf. Tilting her head as rainwater slides unchecked down her cheek, <Subject 2> (S1) speaks in a slow, eerie programmed lilt, <d>[Chinese] 以后，你只能问我一个人哦。</d> Her mouth locks into an exact dead-eyed sweet smile, holding a cold, dead-silent stare straight into the lens.
+
+overall_soundscape:
+Torrential storm rain drumming heavily on the plastic umbrella overhead, howling rooftop wind, and soft wet fabric rustling beneath quiet drops.
+
+non_diegetic_music:
+N/A

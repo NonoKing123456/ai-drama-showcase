@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 2>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 3> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 2> slams the desk with flared wings in shrill outrage; <Subject 3> fires back over her shoulder and orders her out.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 3> ([Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Razor-sharp morning sunlight slashes from the left corner windows across the dark marble, carving cold glints and sharp jawlines against deep shadows.
+[Shot 1] A low-angle medium close-up in <Subject 1> catches <Subject 2> on the right facing left with jolting handheld tremor as her poise shatters. Lunging forward, <Subject 2> slams both palms onto the desk with a sharp crack; her wings flare wide with a sudden whoosh, her tail lashes restlessly, and hair whips across the side light. Jabbing a trembling finger at the severed cards, <Subject 2> (S1), a haughty young woman whose timbre follows <Audio 1>, shrieks in outraged, rapid-fire disbelief, <d>[Chinese] 陈总！你为了实习生敢退订我们？！</d> Her brows twist high while her chest heaves furiously.
+[Shot 2] At 00:02.600, an aggressive over-the-shoulder medium close-up in <Subject 1> looks past <Subject 2>'s flared wings and sweeping hair in the right foreground to lock onto <Subject 3> on the left facing right. The camera pushes in briskly and halts dead on the final bark. Slapping metal scissors flat onto the desk with a crisp clack, <Subject 3> (S2), a sharp-featured young man with an impatient baritone whose timbre follows <Audio 2>, fires a blistering, rapid-fire tirade dripping with disdain, <d>[Chinese] 少往脸上贴金！公司降本增效！二十刀一个月全写废话，滚！</d> His brows knit tight and his jaw clenches as he glares fiercely and whips one arm straight toward the exit with a crisp sleeve snap.
+
+overall_soundscape:
+Sharp palm slap on stone, brisk wing whoosh, crisp scissor clack, taut suit-sleeve snap, tense office room tone.
+
+non_diegetic_music:
+N/A

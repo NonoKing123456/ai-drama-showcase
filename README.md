@@ -36,7 +36,9 @@ cd ai-drama-showcase
 │       ├── 通用审片排雷卡.md         # 编剧 / 分镜 / H3 技术三合一排雷
 │       ├── H3_舞蹈换人卡.md
 │       ├── 产品展示_四宫格轻转卡.md
-│       └── 达芬奇剪辑卡.md
+│       ├── 通用剪辑心法卡.md         # 软件无关：Murch 六法则 + 声画桥接 + 混音规范
+│       ├── 达芬奇剪辑卡.md           # DaVinci Resolve 21+ MCP 执行角色卡
+│       └── 剪映5.9_MCP剪辑卡.md      # 剪映 5.9 MCP 草稿执行角色卡
 ├── refs/
 │   └── H3_提示词正反示范与自查手册.md # H3 写词正反案例速查
 ├── docs/同事上手/                    # 新手教程、写词参考包与画布脚本
@@ -58,7 +60,9 @@ cd ai-drama-showcase
 - **客观审片排雷（3 合 1）**：[`standards/playbooks/通用审片排雷卡.md`](standards/playbooks/通用审片排雷卡.md)
 - **舞蹈视频换人**：[`standards/playbooks/H3_舞蹈换人卡.md`](standards/playbooks/H3_舞蹈换人卡.md)
 - **产品展示四宫格轻转**：[`standards/playbooks/产品展示_四宫格轻转卡.md`](standards/playbooks/产品展示_四宫格轻转卡.md)
-- **达芬奇后期剪辑**：[`standards/playbooks/达芬奇剪辑卡.md`](standards/playbooks/达芬奇剪辑卡.md)
+- **通用剪辑心法（软件无关）**：[`standards/playbooks/通用剪辑心法卡.md`](standards/playbooks/通用剪辑心法卡.md)
+- **达芬奇 MCP 后期剪辑**：[`standards/playbooks/达芬奇剪辑卡.md`](standards/playbooks/达芬奇剪辑卡.md)
+- **剪映 5.9 MCP 后期剪辑**：[`standards/playbooks/剪映5.9_MCP剪辑卡.md`](standards/playbooks/剪映5.9_MCP剪辑卡.md)
 
 ---
 

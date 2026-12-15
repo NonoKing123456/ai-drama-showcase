@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is the apocalyptic crimson CBD street environment shown in <Picture 2>, featuring cracked asphalt, stalled cars, red haze, and towering skyscrapers with glowing red screens.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a 26-year-old sharp-featured male CEO, as shown in <Picture 4>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 5> is a red-lacquered mahogany office stamp marked with "删", as shown in <Picture 5>.
+
+summary:
+[reference generation] Watching the intern reach for dirty coffee, the CEO whips to the skyline, endures a crimson apocalypse flash, and steadies his stamp.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3], [Shot 5], [Shot 6]): fully_preserved.
+<Subject 2> ([Shot 4]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 4]): fully_preserved.
+<Subject 4> ([Shot 3], [Shot 5], [Shot 6]): fully_preserved.
+<Subject 5> ([Shot 6]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Stark left window light cuts across the dark floor, violently shattered by a crimson apocalyptic flash.
+[Shot 1] Reverse medium close-up in <Subject 1>: <Subject 3> bows on the shadowy right behind the foreground dirty iced Americano rim, jaw clenched rigid, shoulders shuddering as her left arm hugs her tape-patched binder and her shaking right hand lifts reflexively toward the cup.
+[Shot 2] At 00:01.300, a rapid subjective whip-pan swings right to left across <Subject 1> onto sunlit windows framing pristine blue-sky CBD towers.
+[Shot 3] At 00:02.500, the whip-pan snaps back onto <Subject 4>'s shocked profile close-up in <Subject 1>, wide eyes flashing sclera right, neck tendons clenching.
+[Shot 4] At 00:03.500, a sudden flash cut erupts into <Subject 2> on the same right-side silhouette in a stark crimson close-up on <Subject 3>: exploding red haze blazes behind her as her bright red scarf whips wildly in the gale and her ice-cold eyes stab straight into the lens.
+[Shot 5] At 00:04.450, sunlit reality snaps back in a pushing extreme close-up on <Subject 4>'s taut profile in <Subject 1>, cold sweat streaking down his jaw as dark eyes turn razor-sharp.
+[Shot 6] At 00:06.200, a high-angle close-up in <Subject 1> frames <Subject 4>'s hand gripping <Subject 5> above red-crossed paper; his trembling wrist locks steady, knuckles whitening, tilting swiftly up onto cold calculating eyes.
+
+overall_soundscape:
+Quiet tense office room tone, faint knit rustle, glass resonance, sudden tearing low-frequency rumble impact, and tight creaking wooden stamp grip.
+
+non_diegetic_music:
+N/A

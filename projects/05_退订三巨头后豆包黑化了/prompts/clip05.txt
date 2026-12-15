@@ -1,0 +1,24 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring right CBD windows, a left ink-painting sofa wall, central black-framed double glass doors, and a foreground executive chair.
+<Subject 2> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 2>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+
+summary:
+[reference generation + audio reference] The haughty dragon executive steps forward, jabs a red-crossed report with contempt, and coldly pronounces that the intern must be wiped today.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh high-contrast morning sunlight slashes diagonally from the right floor-to-ceiling windows across the dark marble, gilding bright silhouettes against cold foreground shadows.
+[Shot 1] Low-angle upward medium shot from the seated CEO's perspective in <Subject 1>, pushing slowly inward and upward: <Subject 2> glides forward into center frame, silver tail swaying arrogantly as bright right-side sunlight lights her translucent dragon wings. Raising a wide sleeve dismissively without glancing aside, <Subject 2> (S1), a polished haughty female voice whose timbre follows <Audio 1>, speaks in a patronizing corporate drawl, <d>[Chinese] 陈总，这种连《红楼梦》都能编出</d> talking down over the camera with effortless condescension.
+[Shot 2] At 00:02.450, a locked vertical top-down extreme close-up over the dark desk in <Subject 1>: a white report covered in bold crimson X marks fills the frame as <Subject 2>'s slender forefinger darts in from frame right under sharp side light. <Subject 2> (S1) bites out with dripping contempt, <d>[Chinese] ‘林黛玉倒拔垂杨柳’的废料，</d> stabbing the red X marks twice hard, crisply denting the paper with sharp snaps.
+[Shot 3] At 00:04.400, a tight oppressive close-up pushes slowly onto <Subject 2> slightly right of center in <Subject 1>. Right window light cuts cleanly across half her face while deep shadow grazes her cool, haughty eyes. Folding her arms gracefully, <Subject 2> (S1) slows into a frigid absolute verdict, <d>[Chinese] 今天必须清空。</d> She flicks a freezing sidelong glance off-screen and holds a smug, certain smirk.
+
+overall_soundscape:
+Quiet high-rise office room tone, soft rustling silk sleeves, and two crisp sharp fingernail taps denting thick paper across the polished dark desk.
+
+non_diegetic_music:
+N/A

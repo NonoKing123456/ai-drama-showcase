@@ -1,0 +1,624 @@
+{
+  "clip01": {
+    "frames": 175,
+    "expected_dur": 7.29,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.4,
+      4.6
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 7.86,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -19.4,
+        "speech_start": 0.3,
+        "speech_end": 6.2
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 8.41,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -21.8,
+        "speech_start": 0.5,
+        "speech_end": 6.35
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip01_compare.jpg"
+  },
+  "clip02": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.2,
+      4.6
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 3.93,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -17.5,
+        "speech_start": 0.8,
+        "speech_end": 7.55
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 4.59,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -17.0,
+        "speech_start": 0.9,
+        "speech_end": 7.65
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip02_compare.jpg"
+  },
+  "clip03": {
+    "frames": 141,
+    "expected_dur": 5.88,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.0,
+      3.8
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.89,
+        "has_audio": true,
+        "dur": 5.888,
+        "rms_db": -14.1,
+        "speech_start": 0.0,
+        "speech_end": 5.89
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 5.85,
+        "has_audio": true,
+        "dur": 5.888,
+        "rms_db": -14.1,
+        "speech_start": 0.0,
+        "speech_end": 5.89
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip03_compare.jpg"
+  },
+  "clip04": {
+    "frames": 124,
+    "expected_dur": 5.17,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.4
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 2.18,
+        "has_audio": true,
+        "dur": 5.184,
+        "rms_db": -30.5,
+        "speech_start": 0.85,
+        "speech_end": 1.95
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 2.34,
+        "has_audio": true,
+        "dur": 5.184,
+        "rms_db": -30.1,
+        "speech_start": 0.1,
+        "speech_end": 2.4
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip04_compare.jpg"
+  },
+  "clip05": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.45,
+      4.4
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.23,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -16.9,
+        "speech_start": 0.3,
+        "speech_end": 6.4
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.73,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -16.7,
+        "speech_start": 0.25,
+        "speech_end": 6.4
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip05_compare.jpg"
+  },
+  "clip06": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      3.65
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 2.21,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -19.5,
+        "speech_start": 0.2,
+        "speech_end": 6.1
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 1.76,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -18.4,
+        "speech_start": 0.25,
+        "speech_end": 6.3
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip06_compare.jpg"
+  },
+  "clip07": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.35,
+      4.15,
+      6.1
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 7.47,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -18.2,
+        "speech_start": 0.25,
+        "speech_end": 7.85
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 7.3,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -18.4,
+        "speech_start": 0.2,
+        "speech_end": 7.9
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip07_compare.jpg"
+  },
+  "clip08": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      1.3,
+      2.5,
+      3.5,
+      4.45,
+      6.2
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 5.22,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -14.0,
+        "speech_start": 0.85,
+        "speech_end": 8.0
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 5.89,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -14.0,
+        "speech_start": 0.85,
+        "speech_end": 8.0
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip08_compare.jpg"
+  },
+  "clip09": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      1.1,
+      2.0,
+      6.35
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.51,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -17.0,
+        "speech_start": 0.2,
+        "speech_end": 7.8
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 5.04,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -17.7,
+        "speech_start": 0.2,
+        "speech_end": 7.8
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip09_compare.jpg"
+  },
+  "clip10": {
+    "frames": 175,
+    "expected_dur": 7.29,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      1.9,
+      3.5,
+      5.4
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 6.25,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -16.7,
+        "speech_start": 1.15,
+        "speech_end": 6.75
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 5.32,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -18.6,
+        "speech_start": 1.1,
+        "speech_end": 6.35
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip10_compare.jpg"
+  },
+  "clip11": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.6
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.13,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -14.7,
+        "speech_start": 0.1,
+        "speech_end": 6.45
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 4.56,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -14.4,
+        "speech_start": 0.1,
+        "speech_end": 6.45
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip11_compare.jpg"
+  },
+  "clip12": {
+    "frames": 141,
+    "expected_dur": 5.88,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.5
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 3.75,
+        "has_audio": true,
+        "dur": 5.888,
+        "rms_db": -16.8,
+        "speech_start": 0.1,
+        "speech_end": 5.75
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.96,
+        "has_audio": true,
+        "dur": 5.888,
+        "rms_db": -16.5,
+        "speech_start": 0.2,
+        "speech_end": 5.75
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip12_compare.jpg"
+  },
+  "clip13": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.0,
+      4.6
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 5.11,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -17.5,
+        "speech_start": 0.25,
+        "speech_end": 6.45
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 5.28,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -17.2,
+        "speech_start": 0.2,
+        "speech_end": 6.55
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip13_compare.jpg"
+  },
+  "clip14": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.2,
+      4.0,
+      5.2
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 3.58,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -23.2,
+        "speech_start": 2.4,
+        "speech_end": 7.8
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.97,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -22.6,
+        "speech_start": 2.4,
+        "speech_end": 7.95
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip14_compare.jpg"
+  },
+  "clip15": {
+    "frames": 175,
+    "expected_dur": 7.29,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.2,
+      4.0,
+      5.9
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 3.48,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -33.5,
+        "speech_start": 2.55,
+        "speech_end": 5.8
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 4.07,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -32.8,
+        "speech_start": 2.85,
+        "speech_end": 5.6
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip15_compare.jpg"
+  },
+  "clip16": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      1.05,
+      4.15
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 3.22,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -14.9,
+        "speech_start": 0.3,
+        "speech_end": 6.4
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.5,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -14.9,
+        "speech_start": 0.25,
+        "speech_end": 6.45
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip16_compare.jpg"
+  },
+  "clip17": {
+    "frames": 158,
+    "expected_dur": 6.58,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.4,
+      4.4
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 2.26,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -31.3,
+        "speech_start": 0.05,
+        "speech_end": 2.7
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 2.2,
+        "has_audio": true,
+        "dur": 6.592,
+        "rms_db": -26.4,
+        "speech_start": 0.05,
+        "speech_end": 6.05
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip17_compare.jpg"
+  },
+  "clip18a": {
+    "frames": 124,
+    "expected_dur": 5.17,
+    "has_voice": false,
+    "shot_starts": [
+      0.0,
+      2.4
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.02,
+        "has_audio": true,
+        "dur": 5.184,
+        "rms_db": -45.9,
+        "speech_start": 4.8,
+        "speech_end": 4.9
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 2.91,
+        "has_audio": true,
+        "dur": 5.184,
+        "rms_db": -51.9,
+        "speech_start": null,
+        "speech_end": null
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip18a_compare.jpg"
+  },
+  "clip18b": {
+    "frames": 175,
+    "expected_dur": 7.29,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      4.6
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 2.72,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -16.7,
+        "speech_start": 0.4,
+        "speech_end": 6.95
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.21,
+        "has_audio": true,
+        "dur": 7.296,
+        "rms_db": -17.8,
+        "speech_start": 0.4,
+        "speech_end": 7.3
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip18b_compare.jpg"
+  },
+  "clip19": {
+    "frames": 192,
+    "expected_dur": 8.0,
+    "has_voice": true,
+    "shot_starts": [
+      0.0,
+      2.2,
+      4.7
+    ],
+    "takes": {
+      "v1": {
+        "exists": true,
+        "size_mb": 4.27,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -27.3,
+        "speech_start": 0.4,
+        "speech_end": 5.55
+      },
+      "v2": {
+        "exists": true,
+        "size_mb": 3.73,
+        "has_audio": true,
+        "dur": 8.0,
+        "rms_db": -28.2,
+        "speech_start": 0.3,
+        "speech_end": 6.55
+      }
+    },
+    "compare_sheet": "d:\\workspace\\AI视频\\ai-drama-showcase\\projects\\05_退订三巨头后豆包黑化了\\renders\\qa_sheets\\clip19_compare.jpg"
+  }
+}

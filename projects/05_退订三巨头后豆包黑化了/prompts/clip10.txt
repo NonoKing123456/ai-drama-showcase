@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 26-year-old sharp-featured male CEO, as shown in <Picture 2>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 3> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 3>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 4> is a matte black-and-gold subscription card marked with "$20", as shown in <Picture 4>.
+
+summary:
+[reference generation] The CEO rises coldly to shear the $20 black card cleanly in half with scissors, freezing the dragon executive's smug sneer into shock before three severed cards litter the desk.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3], [Shot 4]): fully_preserved.
+<Subject 2> ([Shot 1]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 1], [Shot 2], [Shot 4]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Razor-sharp side sunlight from the left windows carves cold metallic glints off blades and jawlines against deep dramatic shadow contrast.
+[Shot 1] Low oblique medium shot pushing diagonally in <Subject 1>: <Subject 2> rises unhurriedly behind the left desk, left light glinting off silver office scissors snatched in his right hand with a sharp metallic clack as his left hand slides <Subject 4> smoothly from a desktop slot; blurred right background shows <Subject 3> folding arms with a smug sneer.
+[Shot 2] At 00:01.900, an ultra-tight macro extreme close-up in <Subject 1> at full kinetic speed: <Subject 4> spans center frame as heavy gleaming steel scissor blades clamp violently from both sides. One brutal snap and explosive crisp shear slices dead-center through the golden "$20" emblem, bisecting <Subject 4> cleanly as both halves spin briskly downward.
+[Shot 3] At 00:03.500, a lightning whip-push-in slams to a dead-stop close-up on <Subject 3> filling the frame in <Subject 1>: harsh side light catches her mocking sneer freezing stiff and dying awkwardly across her pale face and rigid jaw as her wide, stunned eyes flash stark sclera and silver brows jerk high in silent disbelief while plastic clatters off-screen.
+[Shot 4] At 00:05.400, a vertical top-down extreme close-up over the dark obsidian desk in <Subject 1> pulls slightly back: three matte black-and-gold cards matching <Subject 4> lie cleanly sheared across their "$20" emblems on polished stone, the final two halves clattering sharply down.
+
+overall_soundscape:
+Crisp sliding card draw, sharp metallic scissor click, explosive plastic shear snap, two rapid follow-up snips, and severed plastic halves clattering across dark stone.
+
+non_diegetic_music:
+N/A

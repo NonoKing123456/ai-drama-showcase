@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 26-year-old sharp-featured male CEO, as shown in <Picture 2>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 4>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 5> is a red-lacquered mahogany office stamp marked with "删", as shown in <Picture 5>.
+
+summary:
+[reference generation] The CEO's trembling grip halts a deletion stamp inches from a red-crossed report before a wide shot reveals the cowering intern surrounded by bullies in the dark right zone.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 3> ([Shot 2]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Subject 5> ([Shot 1]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh high-contrast morning sunlight slashes diagonally from the left floor-to-ceiling windows across the dark marble, plunging the shaded right corner into heavy oppressive shadow.
+[Shot 1] Desk-skimming ultra-low side extreme close-up in <Subject 1> hovering taut with visibly straining tremor: <Subject 2>'s right hand fills upper center, clutching <Subject 5> halted barely a finger's width above white reports slashed with red X marks along the bottom edge. Harsh diagonal light from the left windows rakes across white knuckles and bulging wrist veins as <Subject 5> casts a guillotine-dark shadow across the red-crossed page, quivering on the razor brink of slamming down.
+[Shot 2] At 00:02.400, a power-imbalanced side wide shot in <Subject 1> glides smoothly sideways to establish the stark divide: in the sunlit left power zone behind the obsidian desk sits rigid <Subject 2>; across the shadow line on the gloomy right crouches tiny <Subject 3>, shoulders hunched inward, chin buried in her bright red scarf, hugging a thick tape-patched chat-log binder tight against her chest. Towering over <Subject 3> from the right stands <Subject 4>, her silver tail sweeping slowly behind her as she tilts her chin up to look down in cold disdain, flanked behind by two sharp-dressed female coworkers in heavy shadow shifting subtly with folded arms like a hunting pack.
+
+overall_soundscape:
+Tense quiet office room tone, subtle creaking of strained wooden stamp handle, faint crisp paper rustle, and distant heels settling across polished dark marble.
+
+non_diegetic_music:
+N/A

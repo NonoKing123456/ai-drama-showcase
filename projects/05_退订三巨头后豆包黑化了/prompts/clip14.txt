@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring right CBD windows, a left ink-painting sofa wall, central black-framed double glass doors, and a foreground executive chair.
+<Subject 2> is the sunlit top-floor CEO office environment shown in <Picture 2>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 4> is a 19-year-old delicate young woman intern, as shown in <Picture 4>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 4> (S2).
+
+summary:
+[reference generation + audio reference] Behind the door <Subject 3> exhales, then pulls a binder from <Subject 4>, crushing her.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2], [Shot 3], [Shot 4]): fully_preserved.
+<Subject 3> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 2], [Shot 4]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Stark angled sunlight divides the dark marble office into bright glare and heavy oppressive shadow.
+[Shot 1] A quiet side medium close-up in <Subject 1> drifts silently. Back against the closed black-framed glass doors in right light, <Subject 3> slumps his shoulders and exhales heavily, glancing warily off-screen toward the desk. Instantly his jaw locks, tugging his collar into a cold scowl.
+[Shot 2] At 00:02.200, the camera cuts to a tense two-shot medium close-up in <Subject 2> framing <Subject 3> left pulling the battered tape-patched binder clutched tightly by <Subject 4> right along the sharp shadow line. Hugging it desperately, <Subject 4> snaps her wide terrified eyes up; <Subject 3> freezes mid-pull.
+[Shot 3] At 00:04.000, the camera cuts to a close-up in <Subject 2> framing <Subject 3> in harsh left light. Fleeting pity softens his brows before a clenched jaw snaps back his cold mask. <Subject 3> (S1), a male CEO whose timbre follows <Audio 1>, falters softly for a beat then snaps harshly, <d>[Chinese] 撒手！</d>
+[Shot 4] At 00:05.200, the camera cuts to a high-angle medium close-up in <Subject 2> sinking down over <Subject 4> swallowed in heavy shadow save her bright red scarf. Arms drop limp, pale face bowed as her shoulders collapse and her torso dips unsteadily. <Subject 4> (S2), a delicate young woman whose timbre follows <Audio 2>, whispers in a broken, trembling, resigned voice laced with tiny choked breaths, <d>[Chinese] 对不起陈总，我这就自己去碎纸机……</d>
+
+overall_soundscape:
+Heavy sigh, collar rustle, strained binder creak, trembling fabric rub, hushed office room tone.
+
+non_diegetic_music:
+N/A

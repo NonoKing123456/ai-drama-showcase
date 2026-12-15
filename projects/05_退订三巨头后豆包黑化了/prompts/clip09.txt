@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring right CBD windows, a left ink-painting sofa wall, central black-framed double glass doors, and a foreground executive chair.
+<Subject 2> is a 26-year-old sharp-featured male CEO, as shown in <Picture 2>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 4>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 5> is a red-lacquered mahogany office stamp marked with "删", as shown in <Picture 5>.
+<Audio 1> is the voice-timbre reference for <Subject 4> (S1).
+
+summary:
+[reference generation + audio reference] The CEO hurls the deletion stamp across the desk, terrifying the intern, as the dragon executive flares her wings and threatens him while he smirks.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3], [Shot 4]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 4]): fully_preserved.
+<Subject 3> ([Shot 2]): fully_preserved.
+<Subject 4> ([Shot 3]): fully_preserved.
+<Subject 5> ([Shot 1]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh morning sunlight slashes diagonally from right windows across dark marble against deep shadows.
+[Shot 1] Explosive whip-tracking medium close-up in <Subject 1>: foreground <Subject 2> hurls <Subject 5> sideways in a red blur; camera whips and jolts violently as <Subject 5> smashes the far desk corner with a thunderous slam, bouncing loud.
+[Shot 2] At 00:01.100, an instant jolting close-up on <Subject 3> crouched beside the desk in <Subject 1>, backlit harshly from the right window, her hunched face plunged into dark cast shadow: startled hard, she flinches into her red scarf, squeezing her eyes shut with a sharp suppressed gasp.
+[Shot 3] At 00:02.000, a low-angle medium shot pushes slowly up in <Subject 1>: <Subject 4> towers center, flanked by dark silhouetted figures deep in the shadows. Right sunlight backlights her white wings flaring proudly as her tail taps the floor; <Subject 4> (S1), a haughty female voice whose timbre follows <Audio 1>, folds her arms and speaks with a smug, taunting scoff and brisk patronizing cadence, <d>[Chinese] 陈总，为了个免费实习生甩脸子？公司核心业务离了我们三个，</d> chin raised arrogantly.
+[Shot 4] At 00:06.350, a backlit reverse close-up pushes subtly onto <Subject 2> front-left in <Subject 1>, side light bisecting his face. Off-screen, <Subject 4> (S1) finishes smugly, <d>[Chinese] 你明天就得停摆。</d> Silent, <Subject 2> flicks a fast downward glance, snaps eyes up, jaw locking into a predatory smirk.
+
+overall_soundscape:
+Crashing mahogany stamp bouncing across polished obsidian stone, sweeping fabric and wing rustle, and quiet tense office room tone.
+
+non_diegetic_music:
+N/A

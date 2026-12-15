@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 19-year-old delicate young woman intern, as shown in <Picture 2>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 3> is a sleek wireless brushed-silver metal cooling pad with icy-blue trim, as shown in <Picture 3>.
+
+summary:
+[reference generation] After an unbroken overhead gaze into the trash bin at the discarded iced coffee melting in a shaft of light, <Subject 2> loosens her pale fingers and pulls <Subject 3> tightly against her chest.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 2]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Deep oppressive shadows dominate the shaded office corner while a single razor-thin shaft of cool morning sunlight pierces into the dark bin and catches cold brushed metal against vivid red wool.
+[Shot 1] A hypnotic vertical top-down extreme close-up in <Subject 1> looks straight down into the black metal trash bin beside the executive desk, creeping steadily inward in total, breathless stillness. Resting quietly at the shadowed bottom of the bin lies the discarded half-full plastic cup of iced Americano; half-melted ice cubes shift faintly inside the dark coffee as a thin shaft of window light ripples coldly across the liquid surface, suspending time as a silent turning point settles.
+[Shot 2] At 00:02.400, an intimate close-up in <Subject 1> locks tightly onto <Subject 2>'s pale, bluish-knuckled hands gripping the metallic corners of <Subject 3>, pushing slowly closer while tilting gently upward to include the vibrant edge of her bright red scarf. In an unhurried, measured movement, her rigid, trembling fingers uncurl bit by bit from the silver rim, pause briefly for a hushed beat, and then wrap back around <Subject 3> with startling, obsessive strength. Drawing her arms tightly inward, <Subject 2> hugs the cold brushed metal hard against her chest right beneath the vivid red wool like a drowning figure refusing to let go of her sole lifeline.
+
+overall_soundscape:
+Single soft ice cube clink and faint liquid ripple inside a hollow metal bin, delicate fingertip rub on cold brushed aluminum, soft knit-wool compression, dead-quiet room tone.
+
+non_diegetic_music:
+N/A

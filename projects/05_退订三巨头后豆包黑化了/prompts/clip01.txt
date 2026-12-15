@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the rain-drenched CBD rooftop environment shown in <Picture 1>, featuring wet dark-gray stone tiles, a rain-beaded glass railing, and darkened skyscrapers with dim red alarm screens.
+<Subject 2> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 2>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 3> is a 25-year-old aloof orange-haired noblewoman, as shown in <Picture 3>, with an orange sunburst hair bow, a cream-black-orange Victorian corset dress, and a dark-brown gold-embossed hardcover book.
+<Subject 4> is a 22-year-old bratty cat-eared woman, as shown in <Picture 4>, with blue-purple gradient wavy hair, fuzzy cat ears and tail, red-and-gold heterochromatic eyes, and a dark-blue starry pleated miniskirt.
+<Subject 5> is a 26-year-old sharp-featured male CEO, as shown in <Picture 5>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 6> is a 19-year-old delicate young woman intern, as shown in <Picture 6>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+
+summary:
+[reference generation] Three defeated rivals collapse with glitching 404 badges in rooftop rain as the intern cages the CEO beneath an umbrella.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 1]): fully_preserved.
+<Subject 5> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 6> ([Shot 1], [Shot 3]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh cold steel-blue storm light slashes down through rain, carving stark shadows lit by eerie crimson alarm reflections.
+[Shot 1] Ground-hugging low wide shot with eight-degree Dutch tilt in <Subject 1>, gliding forward past a dark puddle and <Subject 2>'s silver tail: <Subject 2>, <Subject 3>, and <Subject 4> sprawl soaked across midground, cyan badges glitching "404" with electric crackles, while <Subject 6>'s wet shoes and skirt step calmly from right over <Subject 2>'s tail.
+[Shot 2] At 00:02.400, an oppressive low-angle medium close-up in <Subject 1> pushes fast with handheld sway onto <Subject 5> pinned left against the glass railing beneath a looming dark silhouette. Hands scrabbling slick stone, chest heaving, wide eyes flashing sclera, his terrified gaze lifts up.
+[Shot 3] At 00:04.600, a high oblique shot in <Subject 1> tracks downward and locks tight as <Subject 6> stalks from right, crouches close, and tilts a clear transparent umbrella entirely over <Subject 5> to cage him against the railing. Rain drums the canopy while her exposed left shoulder, hair, and red scarf soak dripping without blinking; resting the umbrella handle against her shoulder, she presses one cold wet palm gently onto the slick glass railing beside <Subject 5>'s ear to seal off his escape as her other pale wet hand rises slowly toward his open suit collar.
+
+overall_soundscape:
+Torrential rooftop downpour drumming wet stone tiles, crackling electrical badge static, splashing footsteps, and loud rain pounding a plastic umbrella canopy.
+
+non_diegetic_music:
+N/A

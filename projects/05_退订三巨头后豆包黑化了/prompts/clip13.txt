@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring right CBD windows, a left ink-painting sofa wall, central black-framed double glass doors, and a foreground executive chair.
+<Subject 2> is a 22-year-old bratty cat-eared woman, as shown in <Picture 2>, with blue-purple gradient wavy hair, fuzzy cat ears and tail, red-and-gold heterochromatic eyes, and a dark-blue starry pleated miniskirt.
+<Subject 3> is a 26-year-old sharp-featured male CEO, as shown in <Picture 3>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Subject 4> is a 26-year-old haughty silver-haired dragon woman, as shown in <Picture 4>, with white spiral dragon horns, translucent white dragon wings, a silver-scaled tail, and a flowing white silver-trimmed gown.
+<Subject 5> is a 25-year-old aloof orange-haired noblewoman, as shown in <Picture 5>, with an orange sunburst hair bow, a cream-black-orange Victorian corset dress, and a dark-brown gold-embossed hardcover book.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 3> (S2).
+
+summary:
+[reference generation + audio reference] <Subject 2> stomps threateningly; <Subject 3> expels all three, slamming the doors.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 3]): fully_preserved.
+<Subject 3> ([Shot 2], [Shot 3]): fully_preserved.
+<Subject 4> ([Shot 3]): fully_preserved.
+<Subject 5> ([Shot 3]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Strong right sunlight backlights the black-framed glass doors, carving stark dramatic silhouettes across the dark marble.
+[Shot 1] A low-angle floor-skimming full-body shot in <Subject 1> tracks <Subject 2> with snappy jitter in strong right rim-light. Cat ears flat, bristling tail lashing wildly, she stomps her platform shoes twice hard on marble and jabs a finger. <Subject 2> (S1), a young woman whose timbre follows <Audio 1>, delivers a shrill, petulant bratty snap, voice pitching up in tantrum, <d>[Chinese] 我很记仇的，你等着！</d> She glares, whipping away.
+[Shot 2] At 00:02.000, the camera cuts to a fast tracking medium shot in <Subject 1> following <Subject 3> striding into stark right backlight at the glass doors, flinging one open and pointing outside. <Subject 3> (S2), a sharp male CEO whose timbre follows <Audio 2>, barks a clipped, resonant command dropping decisively on each order, <d>[Chinese] 全给我退订！保安，送客！</d>
+[Shot 3] At 00:04.600, the camera cuts to a symmetrical wide shot in <Subject 1> framing <Subject 3>'s foreground silhouette coldly slamming the glass door shut with a bang and camera jolt. Outside, flustered hems of <Subject 4>'s gown and dragon tail, <Subject 5>'s dress, and <Subject 2>'s bristling tail are sealed out and scatter.
+
+overall_soundscape:
+Platform stomps, brisk footsteps, door latch, resonant glass slam, hushed room tone.
+
+non_diegetic_music:
+N/A

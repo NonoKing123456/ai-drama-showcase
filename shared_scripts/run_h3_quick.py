@@ -54,7 +54,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True, help="输出 MP4 路径")
     ap.add_argument("--width", type=int, default=768)
     ap.add_argument("--height", type=int, default=1344)
-    ap.add_argument("--steps", type=int, default=20)
+    ap.add_argument("--steps", type=int, default=8, help="默认 H3 Turbo 8 步（标准非 Turbo 才传 20）")
     ap.add_argument("--scheduler", choices=["simple", "normal", "beta"], default="simple")
     ap.add_argument("--ref-image-size", choices=["match", "max"], default="match")
     ap.add_argument("--seed", type=int, default=301100)

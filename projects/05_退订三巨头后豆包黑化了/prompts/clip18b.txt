@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is the sunlit top-floor CEO office environment shown in <Picture 2>, featuring left and front CBD windows, a central obsidian-walnut executive desk, a left-front black metal trash bin, and a right gray sofa.
+<Subject 3> is a 19-year-old delicate young woman intern, as shown in <Picture 3>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 4> is a 26-year-old sharp-featured male CEO, as shown in <Picture 4>, with messy dark-brown parted hair, a tailored double-breasted black jacquard suit, a silver sword lapel pin, and a white open-collar shirt.
+<Audio 1> is the voice-timbre reference for <Subject 3> (S1).
+
+summary:
+[reference generation + audio reference] From deep shadow <Subject 3> speaks with eerie customer-service sweetness, stiffening <Subject 4>'s sunlit back as his hands clench into white-knuckled fists behind his waist.
+
+retention_analysis:
+<Subject 1> ([Shot 1]): fully_preserved.
+<Subject 2> ([Shot 2]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 2]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Heavy encroaching shadow swallows the upper half of the face while a single razor-thin shaft of cold window light catches the bright red scarf and gleaming unblinking eyes.
+[Shot 1] An eerie, slow-creeping lateral close-up in <Subject 1> glides steadily toward <Subject 3> at frame right, the silver cooling pad's edge pressed against her chest below. Dense black shadow swallows her brow and upper face while one cold light shaft pierces her vivid red scarf and unblinking eyes staring straight toward frame left. Raising her gaze as a chillingly sweet smile forms quietly above the red wool, <Subject 3> (S1), a delicate young woman with a honeyed customer-service cadence whose timbre follows <Audio 1>, speaks slowly in a velvety, clingily gentle tone with a deliberate hush mid-sentence, <d>[Chinese] 好的呢，陈总……如果这不是新惩罚的话……</d> Her dark eyes never blink once.
+[Shot 2] At 00:04.600, a low-angle rear medium close-up in <Subject 2> looks up at <Subject 4>'s broad backlit back facing the blinding windows, focus locked on his hands behind his waist. Glaring daylight darkens his silhouette as <Subject 3> (S1) speaks off-screen in a slow, feather-soft voice lilting upward like an ice needle, <d>[Chinese] 以后，千万别删掉豆包了哦。</d> On those words, the camera snaps sharply inward toward his hands; <Subject 4>'s shoulders jolt rigid as iron and both hands crush instantly into tight, white-knuckled fists with taut suit creases.
+
+overall_soundscape:
+Taut suit-fabric crease, faint knuckle tension click, muted high-rise wind against glass, chillingly still room tone.
+
+non_diegetic_music:
+N/A

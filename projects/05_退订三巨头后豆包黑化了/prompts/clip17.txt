@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring left corner CBD windows, a left-foreground obsidian-walnut executive desk with a black trash bin beside it, and a far ink-painting sofa.
+<Subject 2> is a 19-year-old delicate young woman intern, as shown in <Picture 2>, with dark-brown side-parted chin-length bob hair, a cream cable-knit cardigan, a bright red knit scarf, and a dark-gray pleated skirt.
+<Subject 3> is a sleek wireless brushed-silver metal cooling pad with icy-blue trim, as shown in <Picture 3>.
+<Subject 4> is a matte black-and-gold subscription card marked with "$20", as shown in <Picture 4>.
+
+summary:
+[reference generation] Clenching <Subject 3> with trembling white-knuckled fingers in deep shadow, <Subject 2> fixates on the locked obsidian drawer keyhole and three severed copies of <Subject 4>.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3]): fully_preserved.
+<Subject 2> ([Shot 1]): fully_preserved.
+<Subject 3> ([Shot 1]): fully_preserved.
+<Subject 4> ([Shot 3]): fully_preserved.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Stark angled window light cuts hard across the dark marble floor from the left, swallowing the shaded right zone in dense, claustrophobic shadows.
+[Shot 1] A heavy, claustrophobic medium close-up in <Subject 1> pushes slowly inward toward <Subject 2> submerged in deep shadow at frame right while a faint, heavily blurred dark silhouette stands far back in the blinding left window glare. Completely cut off from the sunlight, <Subject 2> stands rigid with her head bowed low, clutching the cold, heavy weight of <Subject 3> tight against her chest. Her face turns pale as her visibly trembling white-knuckled fingers clamp tightly around the cold metal edges in the dark.
+[Shot 2] At 00:02.400, an eerie, dead-still extreme close-up in <Subject 1> creeps subtly closer to the locked obsidian security drawer beneath the executive desk. Centering squarely on the cold metallic keyhole surrounded by suffocating dark shadows, a single razor-thin sliver of angled morning light glints harshly across the sealed metal lock like the bolt of a prison cell.
+[Shot 3] At 00:04.400, a subtly tilted 8-degree Dutch-angle extreme close-up in <Subject 1> glides slowly across the polished obsidian desktop. Three severed copies of <Subject 4>, each sliced cleanly straight down the middle, lie scattered across the dark stone like executed remains; harsh cold side light rakes mercilessly along the sharp plastic cut edges and the broken gold markings, radiating a chilling sense of impending doom.
+
+overall_soundscape:
+Faint trembling knit-fabric rub against brushed aluminum, low subtle air-conditioning hum, distant muted city wind on glass, and heavy silent office room tone.
+
+non_diegetic_music:
+N/A

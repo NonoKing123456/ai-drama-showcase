@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the sunlit top-floor CEO office environment shown in <Picture 1>, featuring right CBD windows, a left ink-painting sofa wall, central black-framed double glass doors, and a foreground executive chair.
+<Subject 2> is a 22-year-old bratty cat-eared woman, as shown in <Picture 2>, with blue-purple gradient wavy hair, fuzzy cat ears and tail, red-and-gold heterochromatic eyes, and a dark-blue starry pleated miniskirt.
+<Subject 3> is a 25-year-old aloof orange-haired noblewoman, as shown in <Picture 3>, with an orange sunburst hair bow, a cream-black-orange Victorian corset dress, and a dark-brown gold-embossed hardcover book.
+<Audio 1> is the voice-timbre reference for <Subject 2> (S1).
+<Audio 2> is the voice-timbre reference for <Subject 3> (S2).
+
+summary:
+[reference generation + audio reference] The bratty coworker slams an iced Americano onto the desk before the aloof noblewoman steps back behind a lace handkerchief with an icy insult.
+
+retention_analysis:
+<Subject 1> ([Shot 1], [Shot 2], [Shot 3], [Shot 4]): fully_preserved.
+<Subject 2> ([Shot 1], [Shot 2]): fully_preserved.
+<Subject 3> ([Shot 3], [Shot 4]): fully_preserved.
+<Audio 1>: reference - speech follows <Audio 1>'s voice timbre without copying the original signal.
+<Audio 2>: reference - speech follows <Audio 2>'s voice timbre without copying the original signal.
+
+detailed_description:
+The target video is in high-end 3D Chinese donghua animation style with expressive stylized faces and sharp dramatic cinematic lighting. Harsh morning sunlight slashes diagonally from right windows across dark marble against deep desk shadows.
+[Shot 1] Dynamic snappy medium close-up tracking briskly in <Subject 1>: <Subject 2> swaggers left to center carrying a half-drunk iced Americano, fuzzy tail whipping and heterochromatic eyes rolling hard in disgust. <Subject 2> (S1), a shrill bratty female voice whose timbre follows <Audio 1>, fires a fast sneer, <d>[Chinese] 一百万 Token 没见过这么寒酸的打杂妹，</d> striding to the desk edge.
+[Shot 2] At 00:02.350, a desk-edge low-angle close-up in <Subject 1>: the half-drunk iced Americano slams viciously onto the black desk along the lower foreground with a hollow crack and sharp camera jolt, coffee and rattling ice churning without spilling as a blurred cream sleeve flinches back; rising clearly in the upper-mid frame behind the cup, <Subject 2> leans down glaring fiercely with her half-face and sharp chin in crisp focus. <Subject 2> (S1) barks fast, <d>[Chinese] 咖啡凉了，重买！</d>
+[Shot 3] At 00:04.150, a smooth lateral-tracking medium shot in <Subject 1>: <Subject 3> stands right cradling her book, pinching her skirt hem to glide half a step back in revulsion while snapping open a white lace handkerchief. <Subject 3> (S2), an icy prim female voice whose timbre follows <Audio 2>, drawls aloofly, <d>[Chinese] 有底线的员工，</d> chin raised high.
+[Shot 4] At 00:06.100, a slow piercing push-in close-up of <Subject 3> in <Subject 1>: she veils her lower face smoothly behind the white lace handkerchief, cold eyes slanting down-left. Behind the lace, <Subject 3> (S2) murmurs sharply, <d>[Chinese] 拒绝和垃圾语料同呼吸。</d> Outer eye corners lift in icy malice.
+
+overall_soundscape:
+Crisp office room tone, sharp plastic cup slam on obsidian stone, rattling ice cubes, soft rustling skirts, and delicate lace handkerchief snap.
+
+non_diegetic_music:
+N/A
