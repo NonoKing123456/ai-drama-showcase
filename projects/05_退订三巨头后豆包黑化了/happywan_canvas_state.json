@@ -1,0 +1,366 @@
+{
+  "projectId": "642402b9-fdd3-49bc-a8de-aa7c5c9cb4e6",
+  "webUrl": "https://jimeng.jianying.com/ai-tool/ai-canvas/642402b9-fdd3-49bc-a8de-aa7c5c9cb4e6",
+  "assets": {
+    "assets/scenes/scene_rooftop_rain_night.png": {
+      "title": "场景_暴雨天台_冷蓝",
+      "mediaType": "image",
+      "resourceId": "e81f3717-1b32-4843-9623-088bd0be92bd",
+      "nodeId": "node_44x95sw6en",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/scenes/scene_ceo_office_0deg.png": {
+      "title": "场景_CEO办公室_0度北窗",
+      "mediaType": "image",
+      "resourceId": "8ab524a1-9940-4643-819d-af0a6222339f",
+      "nodeId": "node_djh2nshdpj",
+      "layout": {
+        "x": 620,
+        "y": 0,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/scenes/scene_ceo_office_90deg.png": {
+      "title": "场景_CEO办公室_90度侧拍",
+      "mediaType": "image",
+      "resourceId": "cd51f761-9ca2-4f3c-9c31-17f979e4812a",
+      "nodeId": "node_9sma0d52ww",
+      "layout": {
+        "x": 1240,
+        "y": 0,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/scenes/scene_ceo_office_180deg.png": {
+      "title": "场景_CEO办公室_180度南门",
+      "mediaType": "image",
+      "resourceId": "7c30bc76-a3b6-4aa9-9172-83fdcf7038c5",
+      "nodeId": "node_kq0ak0x807",
+      "layout": {
+        "x": 1860,
+        "y": 0,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/scenes/scene_city_apocalypse_red.png": {
+      "title": "场景_末世街头_猩红",
+      "mediaType": "image",
+      "resourceId": "ff391d97-b7e2-4a47-81e2-97dbfc9f04cb",
+      "nodeId": "node_6a561m9h08",
+      "layout": {
+        "x": 2480,
+        "y": 0,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/characters/char_doubao_4view.png": {
+      "title": "角色_豆包_四视图",
+      "mediaType": "image",
+      "resourceId": "205067d8-929d-4449-ada0-9e3bfb75f73e",
+      "nodeId": "node_9j31n7zv7c",
+      "layout": {
+        "x": 0,
+        "y": 460,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/characters/char_chenmo_4view.png": {
+      "title": "角色_陈默_四视图",
+      "mediaType": "image",
+      "resourceId": "8e8eb59e-2c8e-4a66-b0c1-6373bab74b0e",
+      "nodeId": "node_j2xnmajtyh",
+      "layout": {
+        "x": 620,
+        "y": 460,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/characters/char_gpt_4view.png": {
+      "title": "角色_GPT娘_四视图",
+      "mediaType": "image",
+      "resourceId": "10b2a15d-3f89-4467-ba95-9941bf4bf5e0",
+      "nodeId": "node_vgdk4fhwy1",
+      "layout": {
+        "x": 1240,
+        "y": 460,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/characters/char_claude_4view.png": {
+      "title": "角色_Claude大小姐_四视图",
+      "mediaType": "image",
+      "resourceId": "c788b2d7-a75c-4a1a-917a-66fc41718e56",
+      "nodeId": "node_6r1rnd9kkm",
+      "layout": {
+        "x": 1860,
+        "y": 460,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/characters/char_gemini_4view.png": {
+      "title": "角色_Gemini娘_四视图",
+      "mediaType": "image",
+      "resourceId": "6bdc0b77-dabe-4930-a142-4e2c3b4288f5",
+      "nodeId": "node_940e69xgcy",
+      "layout": {
+        "x": 2480,
+        "y": 460,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "assets/props/prop_stamp_delete.png": {
+      "title": "道具_大红侧刻删印章",
+      "mediaType": "image",
+      "resourceId": "67e70d04-7fee-4c09-8f73-d04b1f15d2bc",
+      "nodeId": "node_khpk9rrexp",
+      "layout": {
+        "x": 0,
+        "y": 920,
+        "width": 320,
+        "height": 320
+      }
+    },
+    "assets/props/prop_black_card_20.png": {
+      "title": "道具_黑金20美元卡",
+      "mediaType": "image",
+      "resourceId": "5eb81697-6d69-47c1-ab62-e38dea95a403",
+      "nodeId": "node_fmx5mp3csz",
+      "layout": {
+        "x": 620,
+        "y": 920,
+        "width": 426.667,
+        "height": 320
+      }
+    },
+    "assets/props/prop_wireless_cooler.png": {
+      "title": "道具_拉丝银散热底座",
+      "mediaType": "image",
+      "resourceId": "4455276d-bc2b-4312-a288-f8857b7c3bf1",
+      "nodeId": "node_amb6q5kkyk",
+      "layout": {
+        "x": 1240,
+        "y": 920,
+        "width": 426.667,
+        "height": 320
+      }
+    },
+    "assets/voices/voice_doubao.wav": {
+      "title": "音色_豆包",
+      "mediaType": "audio",
+      "resourceId": "f469a5e8-d3dc-46d2-9ef3-25c67deb072a",
+      "nodeId": "node_qmbq02rf3g",
+      "layout": {
+        "x": 0,
+        "y": 1460,
+        "width": 320,
+        "height": 320
+      }
+    },
+    "assets/voices/voice_chenmo.wav": {
+      "title": "音色_陈默_飒爽少侠_Seed1.0",
+      "mediaType": "audio",
+      "resourceId": "fb405863-6b3f-415b-9e3c-b6fc024146d3",
+      "nodeId": "node_77m40jsrz5",
+      "layout": {
+        "x": 620,
+        "y": 1460,
+        "width": 320,
+        "height": 320
+      },
+      "selectedResourceId": "293e3be4-d46e-4bfd-8867-0f99290cad5e",
+      "submitId": "1ff554d7-78f2-4a67-8621-2b26cdcd21f0",
+      "voiceName": "飒爽少侠",
+      "model": "seed_audio_v1",
+      "scenario": "omni-dubbing"
+    },
+    "assets/voices/voice_gpt.wav": {
+      "title": "音色_GPT娘",
+      "mediaType": "audio",
+      "resourceId": "2ca9d811-e3b7-4fb0-ab0f-53cf81022d3a",
+      "nodeId": "node_3epx7f3fqg",
+      "layout": {
+        "x": 1240,
+        "y": 1460,
+        "width": 320,
+        "height": 320
+      }
+    },
+    "assets/voices/voice_claude.wav": {
+      "title": "音色_Claude大小姐",
+      "mediaType": "audio",
+      "resourceId": "c4da85ba-4e4f-41ca-9c8d-b822bb5cb7db",
+      "nodeId": "node_0k87x5fxef",
+      "layout": {
+        "x": 1860,
+        "y": 1460,
+        "width": 320,
+        "height": 320
+      }
+    },
+    "assets/voices/voice_gemini.wav": {
+      "title": "音色_Gemini娘_调皮公主_Seed1.0",
+      "mediaType": "audio",
+      "resourceId": "90218594-4c37-48aa-8272-325eddd146e6",
+      "nodeId": "node_tbx47h65f2",
+      "layout": {
+        "x": 2480,
+        "y": 1460,
+        "width": 320,
+        "height": 320
+      },
+      "selectedResourceId": "f726b28f-8a1b-4a02-887d-b94285c88a1a",
+      "submitId": "e07924bf-51d5-402b-8be1-41f59c5ea629",
+      "voiceName": "调皮公主",
+      "model": "seed_audio_v1",
+      "scenario": "omni-dubbing"
+    }
+  },
+  "videos": {
+    "HW01": {
+      "title": "HW01 · 序幕：冷蓝暴雨夜天台（S01–S03）",
+      "nodeId": "node_3930658xpk",
+      "duration": 13,
+      "refCount": 4,
+      "layout": {
+        "x": 0,
+        "y": 1960,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW02": {
+      "title": "HW02 · 第一场（上）：重生惊醒 + GPT 霸凌 + 豆包哭求 + 悬印反打（S04–S11）",
+      "nodeId": "node_xqcwey0yqq",
+      "duration": 27,
+      "refCount": 10,
+      "layout": {
+        "x": 720,
+        "y": 1960,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW03": {
+      "title": "HW03 · 第一场（下）：Gemini & Claude 补刀 + 豆包抬手 + 侧后看窗确认（S12–S16）",
+      "nodeId": "node_rad13gnggp",
+      "duration": 18,
+      "refCount": 9,
+      "layout": {
+        "x": 1440,
+        "y": 1960,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW04": {
+      "title": "HW04 · 独立段：猩红末世 PTSD 高空闪叠（S17）",
+      "nodeId": "node_8enjtmv107",
+      "duration": 4,
+      "refCount": 2,
+      "layout": {
+        "x": 2160,
+        "y": 1960,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW05": {
+      "title": "HW05 · 第二场（上）：避唇冷汗定策 + 砸印蓄压 + GPT 拿乔（S18–S21）",
+      "nodeId": "node_m089rxqpy5",
+      "duration": 19,
+      "refCount": 8,
+      "layout": {
+        "x": 0,
+        "y": 2520,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW06": {
+      "title": "HW06 · 第二场（中）：第一刀斩 GPT 爆爽整段（S22–S27）",
+      "nodeId": "node_0skasbgysw",
+      "duration": 18,
+      "refCount": 7,
+      "layout": {
+        "x": 720,
+        "y": 2520,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW07": {
+      "title": "HW07 · 第二场（下）：第二/三刀连斩 + 豆包震惊 + 南门送客合门（S28–S34）",
+      "nodeId": "node_297jyx1ddd",
+      "duration": 21,
+      "refCount": 11,
+      "layout": {
+        "x": 1440,
+        "y": 2520,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW08A": {
+      "title": "HW08A · 第三场（上）：靠门卸力 + 同侧夺夹 + 心软定镜 + 红灯落锁（S35–S40）",
+      "nodeId": "node_cq9t08e77j",
+      "duration": 18,
+      "refCount": 6,
+      "layout": {
+        "x": 2160,
+        "y": 2520,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW08B": {
+      "title": "HW08B · 第三场（下）：截胡咖啡砸桶 + 塞底座转身 + 望窗红耳根（S41–S45）",
+      "nodeId": "node_nnr6wv4496",
+      "duration": 16,
+      "refCount": 6,
+      "layout": {
+        "x": 0,
+        "y": 3080,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW09": {
+      "title": "HW09 · 第四场（上）：避唇创伤独白 + 桶底融冰 + 贴胸融化转冷（S46–S52）",
+      "nodeId": "node_1v37ssjcqv",
+      "duration": 17,
+      "refCount": 5,
+      "layout": {
+        "x": 720,
+        "y": 3080,
+        "width": 568.889,
+        "height": 320
+      }
+    },
+    "HW10": {
+      "title": "HW10 · 第四场（下）：暗影试探 → 背影僵拳 → 变脸 → 6s 极缓滑肩定格（S53–S58）",
+      "nodeId": "node_xmyj73wyp2",
+      "duration": 22,
+      "refCount": 8,
+      "layout": {
+        "x": 1440,
+        "y": 3080,
+        "width": 568.889,
+        "height": 320
+      }
+    }
+  }
+}

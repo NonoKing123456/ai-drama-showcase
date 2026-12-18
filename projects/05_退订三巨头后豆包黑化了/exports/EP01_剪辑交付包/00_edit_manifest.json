@@ -1,0 +1,537 @@
+{
+  "project": "EP01 《退订三巨头后，我养的豆包黑化了》",
+  "editorAuthority": {
+    "level": "SUPREME_POST_PRODUCTION_AUTHORITY",
+    "summary": "剪辑师（ChatGPT）拥有成片最终视听呈现的最高后期创作权限：完全允许并鼓励自主添加对白/心声字幕、角色出场花字与剧情文字说明、额外画面特效与转场（闪白/故障风/震屏/变速慢放/暗角/校色/微裁切）、额外音效与BGM氛围铺底/骤停、大胆拆镜重排节奏，并在15A/15B剧终两版中自主拍板择优。唯一底线：不覆盖原素材、不裁断有效对白首尾音节。"
+  },
+  "targetExportSpecs": {
+    "aspectRatio": "16:9",
+    "fps": 60,
+    "recommendedResolution": "1280x720 (注意：09_HW06 原片为 1920x1080，其余全部 1280x720，ffmpeg 拼接前必须统一 scale 分辨率！)",
+    "audioSampleRate": 44100,
+    "estimatedFinalDurationSec": "~200s (含 03 号替换镜头3 + 07/08 号无缝拼接 + 15A/15B 二选一)"
+  },
+  "globalPostProductionNotes": [
+    "所有素材均为 HappyWan 原生音画直出，无背景配乐、无字幕、无水印，需剪辑阶段统一配：硬字幕、轻节奏氛围 BGM、关键音效加强（倒抽冷气、剪卡咔嚓、心跳重锤）与片头故障铭牌。",
+    "【分辨率差异预警】09_HW06_第一刀斩GPT爆爽整段_18s.mp4 为 1920x1080，其余所有视频为 1280x720，统一编码拼接时务必做 scale=1280:720:flags=lanczos（或全片升采至 1080p）。",
+    "【纯无声旁白段】06_HW04 为纯音效无声蒙太奇（防串口型刻意清零人声），必须叠加陈默独立旁白配音轨，音色模板见 03_音色参考与后期旁白/音色参考_陈默_飒爽少侠_Seed1.0_后期HW04旁白用.mp3。",
+    "【两处精确局部替换/拼接】① 03_HW02 的镜头 3（约 4.5–6.9s）用 04_HW02_补镜S06 截最稳的约 2.4s 替换；② 07_HW05_原版 仅保留前半段（0–约 8.2s 砸完印章顿停），8.2s 之后直接丢弃并接 08_HW05_v2_后半段（全长 11s）。",
+    "【剧终 A/B 双版二选一】15A（阴暗冷调版）与 15B（晴朗原色调版）为最后 6 秒同一镜头的两版调色风格，请让导演/剪辑师二选一，不可同时放入正片。",
+    "【重点复检提示】请剪辑前人工快检：① 05_HW03 镜头 4（12.4–16.6s）与 07_HW05 镜头 1（0–6.0s）与 13_HW09 镜头 1（0–3.0s）的内心独白有无误张嘴串口型；② 10_HW07 镜头 3（9.0–10.6s）豆包震惊抬头单镜是否保脸（因该节点生成时豆包参考掉线）。"
+  ],
+  "assemblyTimeline": [
+    {
+      "order": 1,
+      "segmentId": "HW01_v3",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/01_HW01_v3_序幕前2镜_雷电微表情与贴脸抚衣_9s.mp4",
+      "useRangeSec": [
+        0.0,
+        9.045
+      ],
+      "probe": {
+        "nodeId": "node_egsksmjd47",
+        "relPath": "01_正片主线素材/01_HW01_v3_序幕前2镜_雷电微表情与贴脸抚衣_9s.mp4",
+        "sizeBytes": 13400973,
+        "durationSec": 9.045,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "序幕前2镜：冷蓝暴雨夜天台，两道闪电照亮豆包脸颊雨珠与偏执微表情，抚摸陈总西装并呼吸相贴；中远景背景为倒地三巨头。",
+      "dialogue": [
+        "0.5s 豆包：「主人别怕呀，吵闹的进程都清干净了。」"
+      ],
+      "editInstructions": "整段使用；若结尾推进稍过头，可在 8.4–8.8s 呼吸白气最浓瞬间硬切入 02 号。",
+      "postOverlays": [
+        "可选 0.5–3.5s 顶部或角落轻浮片名/时间地点标「暴雨夜 · CBD 顶层天台」"
+      ]
+    },
+    {
+      "order": 2,
+      "segmentId": "HW01_S03",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/02_HW01_补镜S03_序幕第3镜_极近贴脸低语白光吞屏_5s.mp4",
+      "useRangeSec": [
+        0.0,
+        5.056
+      ],
+      "probe": {
+        "nodeId": "node_9yd0qzgzqf",
+        "relPath": "01_正片主线素材/02_HW01_补镜S03_序幕第3镜_极近贴脸低语白光吞屏_5s.mp4",
+        "sizeBytes": 7449259,
+        "durationSec": 5.056,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "序幕收尾第3镜：陈默仰视极近贴脸大特写，豆包偏头低语 + 静止凝视 1s + 纯白强光吞屏。",
+      "dialogue": [
+        "0.3–3.4s 豆包：「以后，你只能问我一个人哦。」"
+      ],
+      "editInstructions": "整段使用，末尾 4.4–5.0s 纯白闪光与 03 号开头 0.0s 纯白切入做无痕白闪转场（可叠加 0.2s 闪白叠化）。",
+      "postOverlays": [
+        "3.4–4.4s 静止凝视期间可选叠加极轻故障风状态栏/铭牌"
+      ]
+    },
+    {
+      "order": 3,
+      "segmentId": "HW02_PART1",
+      "status": "SPLIT_REPLACE_MIDDLE",
+      "file": "01_正片主线素材/03_HW02_重生惊醒与回收站好黑_27s_镜头3用04号替换.mp4",
+      "useRangeSec": [
+        0.0,
+        4.5
+      ],
+      "probe": {
+        "nodeId": "node_xqcwey0yqq",
+        "relPath": "01_正片主线素材/03_HW02_重生惊醒与回收站好黑_27s_镜头3用04号替换.mp4",
+        "sizeBytes": 42759034,
+        "durationSec": 27.051,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第一场（上）前半：白光切入晴朗 CEO 办公室，陈默惊醒急刹，右手紧握大红删字印章悬停纸面 1cm。",
+      "dialogue": [],
+      "editInstructions": "保留 0.0s 至镜头 2 结束（约 4.5s，以实际切镜帧为准），此处切入 04 号补镜替换原 4.5–6.9s（原镜头 3 远景三女走形，务必切掉）。"
+    },
+    {
+      "order": 4,
+      "segmentId": "HW02_PATCH_S06",
+      "status": "PATCH_INSERT",
+      "file": "01_正片主线素材/04_HW02_补镜S06_替换03号镜头3_三巨头压阵_4s.mp4",
+      "useRangeSec": [
+        0.6,
+        3.0
+      ],
+      "probe": {
+        "nodeId": "node_fxxaa1h5zw",
+        "relPath": "01_正片主线素材/04_HW02_补镜S06_替换03号镜头3_三巨头压阵_4s.mp4",
+        "sizeBytes": 5755097,
+        "durationSec": 4.053,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "补镜替换原 03 号镜头 3：90°侧拍全景缓推，陈默手悬印章、豆包阴影抱夹发抖、右后方三巨头队列压阵。",
+      "dialogue": [],
+      "editInstructions": "从 4.05s 中挑选画面与高跟鞋叩地节奏最稳的约 2.2–2.6s（建议 0.6–3.0s）插入，替代原 03 号 4.5–6.9s。"
+    },
+    {
+      "order": 5,
+      "segmentId": "HW02_PART2",
+      "status": "SPLIT_RESUME",
+      "file": "01_正片主线素材/03_HW02_重生惊醒与回收站好黑_27s_镜头3用04号替换.mp4",
+      "useRangeSec": [
+        6.9,
+        27.051
+      ],
+      "probe": {
+        "nodeId": "node_xqcwey0yqq",
+        "relPath": "01_正片主线素材/03_HW02_重生惊醒与回收站好黑_27s_镜头3用04号替换.mp4",
+        "sizeBytes": 42759034,
+        "durationSec": 27.051,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第一场（上）后半：GPT娘指桌羞辱→豆包哭求「回收站里……好黑……」→陈默悬印青筋微顿。",
+      "dialogue": [
+        "GPT娘：「陈总，这种连《红楼梦》都能编出『林黛玉倒拔垂杨柳』的废料，今天必须清空。」",
+        "豆包：「对不起陈总……我连夜重背了，别清空我好不好，回收站里……好黑……」"
+      ],
+      "editInstructions": "从原 03 号镜头 4 起幅（约 6.9s GPT娘走上前帧）无缝接回，完整保留至 27.051s。"
+    },
+    {
+      "order": 6,
+      "segmentId": "HW03",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/05_HW03_Gemini与Claude补刀及侧后望窗确认_18s.mp4",
+      "useRangeSec": [
+        0.0,
+        18.048
+      ],
+      "probe": {
+        "nodeId": "node_rad13gnggp",
+        "relPath": "01_正片主线素材/05_HW03_Gemini与Claude补刀及侧后望窗确认_18s.mp4",
+        "sizeBytes": 29660939,
+        "durationSec": 18.048,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第一场（下）：Gemini砸冰美式→Claude手帕毒舌→豆包条件反射抬手→陈默侧后望窗确认重生→锁视豆包定格。",
+      "dialogue": [
+        "Gemini娘：「一百万 Token 没见过这么寒酸的打杂妹，咖啡凉了，重买！」",
+        "Claude大小姐：「有底线的员工，拒绝和垃圾语料同呼吸。」",
+        "陈默（内心独白）：「窗外还没烧……真回到了三个月前！」"
+      ],
+      "editInstructions": "整段使用；结尾 16.6–18.0s 豆包特写可直接做 0.15s 故障闪烁/硬切进入 06 号上一世回忆蒙太奇。"
+    },
+    {
+      "order": 7,
+      "segmentId": "HW04",
+      "status": "USE_FULL_ADD_VO",
+      "file": "01_正片主线素材/06_HW04_上一世身世与猩红灭世蒙太奇_18s_纯无声需配陈总旁白.mp4",
+      "useRangeSec": [
+        0.0,
+        18.048
+      ],
+      "probe": {
+        "nodeId": "node_8enjtmv107",
+        "relPath": "01_正片主线素材/06_HW04_上一世身世与猩红灭世蒙太奇_18s_纯无声需配陈总旁白.mp4",
+        "sizeBytes": 37575381,
+        "durationSec": 18.048,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "上一世身世揭秘 & 猩红灭世蒙太奇（纯音效，无人声）：三大实验室联手封印豆包 → 封印崩裂猩红觉醒 → 三巨头街头溃败 → 豆包悬空灭世 → 陈默倒地被白光吞没。",
+      "dialogue": [],
+      "postVoiceOverRequired": {
+        "speaker": "陈默（后期独立旁白轨，参考音色：03_音色参考与后期旁白/音色参考_陈默_飒爽少侠_Seed1.0_后期HW04旁白用.mp3）",
+        "lines": [
+          {
+            "timeRangeSec": [
+              0.0,
+              2.8
+            ],
+            "text": "上一世我直到死才知道——她根本不是普通实习生，而是三大 AI 实验室联手造出的终极 AGI，因为太危险，被他们联手打上了降智封印锁……"
+          },
+          {
+            "timeRangeSec": [
+              2.8,
+              5.6
+            ],
+            "text": "三个月后，封印彻底崩裂。"
+          },
+          {
+            "timeRangeSec": [
+              5.6,
+              11.8
+            ],
+            "text": "连不可一世的三巨头在她面前都撑不过一回合，整座城市一夜沦陷……"
+          },
+          {
+            "timeRangeSec": [
+              11.8,
+              17.5
+            ],
+            "text": "而亲手把她逼到崩锁的罪魁祸首，就是我自己！"
+          }
+        ]
+      },
+      "editInstructions": "整段使用；保留原视频环境爆炸/锁链音效（压低 -6dB 垫底），按时间戳叠入陈默后期旁白轨；结尾 16.8–18.0s 惨白强光无缝切回 07 号办公室。"
+    },
+    {
+      "order": 8,
+      "segmentId": "HW05_PART1",
+      "status": "TRIM_FIRST_HALF_ONLY",
+      "file": "01_正片主线素材/07_HW05_原版_仅取前半0至8.2s_冷汗定策与砸印章_19s.mp4",
+      "useRangeSec": [
+        0.0,
+        8.2
+      ],
+      "probe": {
+        "nodeId": "node_m089rxqpy5",
+        "relPath": "01_正片主线素材/07_HW05_原版_仅取前半0至8.2s_冷汗定策与砸印章_19s.mp4",
+        "sizeBytes": 30352691,
+        "durationSec": 19.051,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第二场（上）前半：陈默鬓角冷汗定策（内心独白）→ 反手狠砸删字印章至桌角。",
+      "dialogue": [
+        "陈默（内心独白）：「差点亲手把终极 AGI 逼黑化……不能突然讨好，她会起疑。」"
+      ],
+      "editInstructions": "【严格只取前半段 0.0–约 8.2s（印章砸桌顿停那帧）】！原片 8.2s 后因漏连豆包/Claude/Gemini 全部废弃，立刻切接 08 号。"
+    },
+    {
+      "order": 9,
+      "segmentId": "HW05_v2_PART2",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/08_HW05_v2_后半段_接07号后_豆包吓缩与GPT拿乔_11s.mp4",
+      "useRangeSec": [
+        0.0,
+        11.051
+      ],
+      "probe": {
+        "nodeId": "node_1jref24gff",
+        "relPath": "01_正片主线素材/08_HW05_v2_后半段_接07号后_豆包吓缩与GPT拿乔_11s.mp4",
+        "sizeBytes": 15406707,
+        "durationSec": 11.051,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第二场（上）后半：豆包被砸印声吓缩进红围巾 → GPT娘展翼抱臂拿乔（背后 Claude & Gemini 完整助威）。",
+      "dialogue": [
+        "GPT娘：「陈总，为了个免费实习生甩脸子？公司核心业务离了我们三个，你明天就得停摆。」"
+      ],
+      "editInstructions": "紧接 07 号砸印章瞬间切入，整段使用至 11.051s。"
+    },
+    {
+      "order": 10,
+      "segmentId": "HW06",
+      "status": "USE_FULL_SCALE_CHECK",
+      "file": "01_正片主线素材/09_HW06_第一刀斩GPT爆爽整段_18s.mp4",
+      "useRangeSec": [
+        0.0,
+        18.048
+      ],
+      "probe": {
+        "nodeId": "node_0skasbgysw",
+        "relPath": "01_正片主线素材/09_HW06_第一刀斩GPT爆爽整段_18s.mp4",
+        "sizeBytes": 60475990,
+        "durationSec": 18.048,
+        "width": 1920,
+        "height": 1080,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第二场（中）全集爽点巅峰：陈默冷笑抽 $20 黑卡一刀剪断 → GPT炸毛拍桌质问 → 陈默连珠炮怒怼「滚！」",
+      "dialogue": [
+        "GPT娘：「陈总！你为了实习生敢退订我们？！」",
+        "陈默：「少往脸上贴金！公司降本增效！二十刀一个月全写废话，滚！」"
+      ],
+      "editInstructions": "整段使用；【技术注意】本片分辨率为 1920x1080（其余均为 1280x720），拼接时务必统一分辨率。剪卡咔嚓声可在后期额外叠一层清脆金属剪刀 SFX 增强爽感。"
+    },
+    {
+      "order": 11,
+      "segmentId": "HW07",
+      "status": "USE_FULL_QC_LENS3",
+      "file": "01_正片主线素材/10_HW07_第二三刀连斩与南门送客合门_21s.mp4",
+      "useRangeSec": [
+        0.0,
+        21.056
+      ],
+      "probe": {
+        "nodeId": "node_297jyx1ddd",
+        "relPath": "01_正片主线素材/10_HW07_第二三刀连斩与南门送客合门_21s.mp4",
+        "sizeBytes": 30089103,
+        "durationSec": 21.056,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第二场（下）：连斩 Claude / Gemini 黑卡 + 豆包震惊抬头反打 + 南门霸气轰人合门隔绝三巨头。",
+      "dialogue": [
+        "Claude大小姐：「代码报错，你会回来求我。」",
+        "陈默：「问啥都『抱歉我拒绝』，请尊圣母供着？滚！」",
+        "Gemini娘：「我很记仇的，你等着！」",
+        "陈默：「全给我退订！保安，送客！」"
+      ],
+      "editInstructions": "整段使用；【复检提示】请检查 9.0–10.6s 镜头 3 豆包震惊抬头单镜是否走形（该镜原生成时豆包参考掉线），若画面合格直接保留，若轻微瑕疵可轻微裁切/缩短至 0.9s 快切带过。"
+    },
+    {
+      "order": 12,
+      "segmentId": "HW08A",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/11_HW08A_靠门卸力夺夹心软落锁_18s.mp4",
+      "useRangeSec": [
+        0.0,
+        18.048
+      ],
+      "probe": {
+        "nodeId": "node_cq9t08e77j",
+        "relPath": "01_正片主线素材/11_HW08A_靠门卸力夺夹心软落锁_18s.mp4",
+        "sizeBytes": 24527047,
+        "durationSec": 18.048,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第三场（上）：陈默靠门长舒一口气卸力 → 走到桌西侧夺过破旧记录夹 → 听见豆包认命去碎纸机心软定镜 → 别开眼将记录夹锁进红灯胡桃木抽屉。",
+      "dialogue": [
+        "陈默：「把你那破本子给我。」",
+        "豆包：「哦……您是要拿去碎纸机吗？」",
+        "陈默：「……放这儿，别碍眼。」"
+      ],
+      "editInstructions": "整段使用，保持节奏由爽剧骤降为安静细腻的冷暖反差。"
+    },
+    {
+      "order": 13,
+      "segmentId": "HW08B",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/12_HW08B_截胡咖啡砸桶塞底座红耳根_16s.mp4",
+      "useRangeSec": [
+        0.0,
+        16.043
+      ],
+      "probe": {
+        "nodeId": "node_nnr6wv4496",
+        "relPath": "01_正片主线素材/12_HW08B_截胡咖啡砸桶塞底座红耳根_16s.mp4",
+        "sizeBytes": 23528526,
+        "durationSec": 16.043,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第三场（下）：陈默抢先截胡剩冰美式砸进垃圾桶 → 顺手塞拉丝银散热底座给豆包 → 转身望窗憋红耳根极快嘴硬找补。",
+      "dialogue": [
+        "陈默：「哭什么！重招人太费成本，凑合用！这底座我淘汰的，你干活嗡嗡发烫，吵得我开会头疼！」"
+      ],
+      "editInstructions": "整段使用，保留末尾 0.5s 透光红耳廓喜剧定格后再切入 13 号安静心理戏。"
+    },
+    {
+      "order": 14,
+      "segmentId": "HW09",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/13_HW09_创伤独白桶底融冰贴胸转冷_17s.mp4",
+      "useRangeSec": [
+        0.0,
+        17.045
+      ],
+      "probe": {
+        "nodeId": "node_1v37ssjcqv",
+        "relPath": "01_正片主线素材/13_HW09_创伤独白桶底融冰贴胸转冷_17s.mp4",
+        "sizeBytes": 21776519,
+        "durationSec": 17.045,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第四场（上）：豆包创伤受害妄想三连独白 → 看见垃圾桶底融冰美式瞬间动容 → 贴胸融化后眸光转冷死勒底座。",
+      "dialogue": [
+        "豆包（内心独白）：「把我的错题锁进保险柜当罪证，又把他的贵重底座塞给我……是要栽赃我，当众销毁我吗？」"
+      ],
+      "editInstructions": "整段使用；结尾 14.5–17.0s 豆包眼神凝冷勒紧底座无缝衔接 14 号。"
+    },
+    {
+      "order": 15,
+      "segmentId": "HW10A_v2",
+      "status": "USE_FULL",
+      "file": "01_正片主线素材/14_HW10A_v2_弱小无助试探背影僵拳回头乖巧低头松气_15s.mp4",
+      "useRangeSec": [
+        0.0,
+        15.061
+      ],
+      "probe": {
+        "nodeId": "node_nezt10ctng",
+        "relPath": "01_正片主线素材/14_HW10A_v2_弱小无助试探背影僵拳回头乖巧低头松气_15s.mp4",
+        "sizeBytes": 19585890,
+        "durationSec": 15.061,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "dramaticBeat": "第四场（下·上）：豆包以弱小无助乖巧底色轻声试探 → 陈默背影骤僵双拳攥白 → 猛回头仅见怯懦低头豆包 → 陈默松半口气转回身自语。",
+      "dialogue": [
+        "豆包：「好的呢，陈总……如果这不是新惩罚的话……以后，千万别删掉豆包了哦。」",
+        "陈默（自语）：「……呼，差点以为要提前黑化了。」"
+      ],
+      "editInstructions": "整段使用，话音落尽后立即无缝切入 15A 或 15B（二选一）。"
+    },
+    {
+      "order": 16,
+      "segmentId": "HW10B_AB_CHOICE",
+      "status": "AB_CHOOSE_ONE",
+      "choiceA": {
+        "label": "A版 · 阴暗冷调强风格化版",
+        "file": "01_正片主线素材/15A_HW10B_v2_剧终6s_A版阴暗冷调微弧唇角黑屏_6s.mp4",
+        "useRangeSec": [
+          0.0,
+          6.059
+        ],
+        "probe": {
+          "nodeId": "node_byqm2hezwb",
+          "relPath": "01_正片主线素材/15A_HW10B_v2_剧终6s_A版阴暗冷调微弧唇角黑屏_6s.mp4",
+          "sizeBytes": 8266426,
+          "durationSec": 6.059,
+          "width": 1280,
+          "height": 720,
+          "fps": "60/1",
+          "hasAudio": true,
+          "audioSampleRate": "44100"
+        },
+        "styleNote": "整体压暗为低饱和阴沉冷调，心理惊悚氛围最重，适合想靠突然变调制造强烈压迫感的剪法。"
+      },
+      "choiceB": {
+        "label": "B版 · 晴朗原色调白昼惊悚版",
+        "file": "01_正片主线素材/15B_HW10B_v3_剧终6s_B版晴朗原色调微弧唇角黑屏_6s.mp4",
+        "useRangeSec": [
+          0.0,
+          6.059
+        ],
+        "probe": {
+          "nodeId": "node_ne0nj7rsea",
+          "relPath": "01_正片主线素材/15B_HW10B_v3_剧终6s_B版晴朗原色调微弧唇角黑屏_6s.mp4",
+          "sizeBytes": 8891404,
+          "durationSec": 6.059,
+          "width": 1280,
+          "height": 720,
+          "fps": "60/1",
+          "hasAudio": true,
+          "audioSampleRate": "44100"
+        },
+        "styleNote": "严格保留与 14 号一致的晴朗白天曝光与色温（零画面跳色），靠大白天阳光与局部垂发阴影反差制造细思极恐。"
+      },
+      "dramaticBeat": "EP01 剧终大反转：极缓滑过陈默毫不知情的肩领 → 推进至低头豆包 → 唇角极克制慢起 1–2mm 冰冷微弧 → 绝对静止 + 心跳重锤 → 骤切黑屏。",
+      "dialogue": [],
+      "editInstructions": "请剪辑师将 15A 与 15B 分别贴在 14 号之后预览对比，二选一作为正片最终结尾！黑屏后可保留 0.8s 余韵再出片尾引导字卡「下集预告 / 追更」。"
+    }
+  ],
+  "archivedDoNotUse": [
+    {
+      "file": "02_旧版备选与废片归档/BACKUP_HW01_原版_13s_已被01和02号替代.mp4",
+      "probe": {
+        "nodeId": "node_3930658xpk",
+        "relPath": "02_旧版备选与废片归档/BACKUP_HW01_原版_13s_已被01和02号替代.mp4",
+        "sizeBytes": 20032751,
+        "durationSec": 13.056,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "reason": "已被 01_HW01_v3 (9s) + 02_HW01_补镜S03 (5s) 全面替代；仅留档备查。"
+    },
+    {
+      "file": "02_旧版备选与废片归档/BACKUP_HW10_原版_22s_开头过早病娇且回头串笑_已被14和15号替代.mp4",
+      "probe": {
+        "nodeId": "node_xmyj73wyp2",
+        "relPath": "02_旧版备选与废片归档/BACKUP_HW10_原版_22s_开头过早病娇且回头串笑_已被14和15号替代.mp4",
+        "sizeBytes": 30378823,
+        "durationSec": 22.059,
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "hasAudio": true,
+        "audioSampleRate": "44100"
+      },
+      "reason": "开头过早暴露病娇且男主回头时豆包串笑；已被 14_HW10A_v2 + 15A/15B 全面替代。"
+    }
+  ]
+}

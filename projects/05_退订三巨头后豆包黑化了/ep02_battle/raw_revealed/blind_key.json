@@ -1,0 +1,32 @@
+{
+  "A": {
+    "label": "Astra 6.3 High",
+    "model": "gpt-6.3-astra (high)",
+    "rc": 0,
+    "timeSec": 625.8,
+    "chars": 21989,
+    "detectedShots": 57,
+    "blindPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\blind_submissions\\盲评稿_A.md",
+    "rawPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\raw_revealed\\raw_astra63_high.md"
+  },
+  "B": {
+    "label": "Neon High",
+    "model": "gemini-4-neon-high",
+    "rc": 0,
+    "timeSec": 321.6,
+    "chars": 21327,
+    "detectedShots": 51,
+    "blindPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\blind_submissions\\盲评稿_B.md",
+    "rawPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\raw_revealed\\raw_neon_high.md"
+  },
+  "C": {
+    "label": "Opus 5.5 High",
+    "model": "claude-opus-5-5-high",
+    "rc": 0,
+    "timeSec": 558.3,
+    "chars": 18498,
+    "detectedShots": 52,
+    "blindPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\blind_submissions\\盲评稿_C.md",
+    "rawPath": "d:\\WorkSpace\\Video-Generation\\projects\\05_退订三巨头后豆包黑化了\\ep02_battle\\raw_revealed\\raw_opus55_high.md"
+  }
+}
