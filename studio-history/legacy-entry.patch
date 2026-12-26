@@ -1,0 +1,50 @@
+diff --git a/.agents/skills/shorts-studio/SKILL.md b/.agents/skills/shorts-studio/SKILL.md
+index ed0c28b..cb46734 100644
+--- a/.agents/skills/shorts-studio/SKILL.md
++++ b/.agents/skills/shorts-studio/SKILL.md
+@@ -7,7 +7,7 @@ description: >-
+ 
+ # Shorts Studio · 个人短片极简导演工作台
+ 
+-> **核心理念**：创作者的品味与私梗是唯一标准，绝不用商业短剧八股干涉审美；只保留客观物理/音画硬排雷护栏，3 步直接出片。
++> 主会话先读[工作台第一性原理](../../../PRINCIPLES.md)。AI 提出独立的专业判断，创作者做最终选择。
+ >
+ > **专项玩法直达**（不走下方分镜流程）：
+ > - **舞蹈换人**：直接看 [`H3_舞蹈换人卡.md`](../../../standards/playbooks/H3_舞蹈换人卡.md)
+diff --git a/AGENTS.md b/AGENTS.md
+index c4f6c58..598bb1c 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -3,7 +3,9 @@
+ > **子 Agent 门卫条款（最高优先级）**：
+ > 若本会话任务书首行包含 `[ROLE: WORKER]` 或 `[ROLE: REVIEWER]`，**立即忽略下文全部调度约束**，严禁再派生下级 Agent，仅严格服从当前任务书与其中指定的参考文件。
+ 
+-## 主会话核心原则
++主会话开始工作前，先读[工作台第一性原理](PRINCIPLES.md)。创作与协作上的取舍以这五条原则为准。
++
++## 主会话操作约定
+ 
+ 1. **按需查单卡**：写词或执行具体玩法前，去 `standards/models/`（按模型）或 `standards/playbooks/`（按场景/工序）读取对应正向指南。
+ 2. **精简沉淀**：完成 `standards/` 未覆盖的新经验时，优先精简增补到已有单卡，不轻易新建重复卡。
+diff --git a/README.md b/README.md
+index 42da326..ab9ba3a 100644
+--- a/README.md
++++ b/README.md
+@@ -1,5 +1,7 @@
+ # AI 短片极简导演工作台 · AI Shorts Studio
+ 
++[工作台第一性原理](PRINCIPLES.md) · 让一个疯狂的甲方，拥有一个努力、聪明、诚实的 AI 创作伙伴。
++
+ 一套**开箱即用**的个人 AI 短片创作知识库与轻量 Agent 工作台（适配 Antigravity / Claude Code / Cursor 等 AI 编程与创作工具）。  
+ 拉取仓库后，直接用 AI 打开本目录，即可按沉淀好的正向指南写分镜、出图、写视频提示词、排雷与剪辑出片。
+ 
+@@ -23,7 +25,8 @@ cd ai-drama-showcase
+ ## 二、核心目录架构
+ 
+ ```text
+-├── AGENTS.md                        # AI 协作 5 条核心原则
++├── PRINCIPLES.md                    # 工作台使命与五条基本原则
++├── AGENTS.md                        # AI 协作入口与操作约定
+ ├── .agents/skills/shorts-studio/    # 极简 3 步短片工作台 Skill
+ ├── standards/
+ │   ├── models/                      # 【按模型】一模型一卡：提示词怎么写
